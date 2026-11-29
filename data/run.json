@@ -1,7 +1,7 @@
 {
- "datum": "2026-11-28",
- "gestartet": "2026-11-28T06:11:28+01:00",
- "dauerSekunden": 109,
+ "datum": "2026-11-29",
+ "gestartet": "2026-11-29T06:15:51+01:00",
+ "dauerSekunden": 322,
  "offen": 17,
  "neuHeute": 0,
  "geschlossenHeute": 0,
@@ -30,7 +30,6 @@
   "BR",
   "BR Karriere-Feed",
   "Banijay Germany (mit Brainpool, Good Times)",
-  "DWDL.de",
   "Deutschlandradio",
   "EndemolShine Germany",
   "Hessischer Rundfunk",
@@ -55,16 +54,16 @@
  ],
  "quellen": {
   "firmen_und_feeds": {
-   "stellen": 14,
-   "aufrufe": 68,
+   "stellen": 11,
+   "aufrufe": 72,
    "pro_quelle": {
     "newsroom.de": {
      "gesamt": 1000,
      "passend": 3,
      "beispiele": [
-      "Praktikant Marktforschung - Business Intelligence & Analytics (w/m/d) | newsroom.de | Frankfurt am Main",
-      "Praktikant:in Marktforschung (m/w/d) | newsroom.de | Stuttgart",
-      "Leitung Marketing & Kommunikation (m/w/d) – Achern | newsroom.de | Achern"
+      "Global Logistics Transformation Manager – AI & Analytics (f/m/x) | newsroom.de | Hamburg, Norderstedt",
+      "Market Analytics Specialist | newsroom.de | Heidelberg",
+      "Praktikum Employer Branding - Content Creation (m/w/d) | newsroom.de | Kuenzelsau"
      ]
     },
     "RADIOSZENE": {
@@ -77,13 +76,7 @@
      ]
     },
     "DWDL.de": {
-     "gesamt": 99,
-     "passend": 3,
-     "beispiele": [
-      "Programmliche Referent:in der Geschäftsführung (m/w/d) | ARD Degeto Film GmbH | Frankfurt am Main",
-      "Business Development Manager Brands & Content Creator (m/w/d) | AlwaysOn Production GmbH | Hamburg",
-      "Senior Sales Manager VoD (m/w/d) | ARD Plus GmbH | Köln"
-     ]
+     "status": "Fehler"
     },
     "rbb": {
      "gesamt": 37,
@@ -221,21 +214,21 @@
      ]
     },
     "ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven)": {
-     "gesamt": 41,
+     "gesamt": 38,
      "passend": 0,
      "beispiele": [
       "IT Support Specialist (w/m/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Freiburg im Breisgau, DE, 79100",
-      "Senior Warehouse Technology Specialist (m/f/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Berlin, DE, 10117",
-      "Business Automation Developer (m/f/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Berlin, DE, 10117"
+      "Director Account Management (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Berlin, DE, 10117",
+      "Praktikum Content & Channel Operations (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | "
      ]
     },
     "RTL Deutschland": {
      "gesamt": 40,
      "passend": 0,
      "beispiele": [
-      "Digital Pricing Specialist | RTL Deutschland | Budapest, Dózsa György út 84/A, Hungary",
-      "Solution Consultant (m/f/d) | RTL Deutschland | Milan, Viale Luigi Majno, 17, Italy",
-      "Personaldisponent (w/m/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany"
+      "Rechtsreferendare (w/m/d) Schwerpunkt Arbeitsrecht | RTL Deutschland | Köln, Picassoplatz 1, Germany",
+      "Ausbildung Kaufleute für audiovisuelle Medien (w/m/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany",
+      "Digital Pricing Specialist | RTL Deutschland | Budapest, Dózsa György út 84/A, Hungary"
      ]
     },
     "UFA (mit UFA Show & Factual)": {
@@ -290,25 +283,26 @@
     }
    },
    "aussortiert": {
-    "ausgeschlossen (Titel: praktik)": 177,
-    "titel passt zu keiner rolle": 1019,
-    "ausgeschlossen (Titel: ausbildung)": 58,
-    "ausgeschlossen (Titel: social media manager)": 18,
-    "ausgeschlossen (Titel: online marketing)": 24,
+    "titel passt zu keiner rolle": 941,
+    "ausgeschlossen (Titel: praktik)": 167,
+    "ausgeschlossen (Titel: ausbildung)": 61,
+    "ausgeschlossen (Titel: social media manager)": 19,
+    "ausgeschlossen (Titel: azubi)": 1,
+    "ausgeschlossen (Titel: performance marketing)": 10,
+    "ort passt nicht": 8,
+    "ausgeschlossen (Titel: online marketing)": 22,
     "ausgeschlossen (Titel: online-marketing)": 5,
-    "ausgeschlossen (Titel: performance marketing)": 9,
-    "ort passt nicht": 10,
-    "ausgeschlossen (Titel: werkstudent)": 35,
-    "ausgeschlossen (Titel: working student)": 3,
-    "ausgeschlossen (Titel: trainee)": 8,
-    "ausgeschlossen (Titel: volontär)": 18,
+    "ausgeschlossen (Titel: werkstudent)": 29,
+    "ausgeschlossen (Titel: working student)": 2,
+    "ausgeschlossen (Titel: trainee)": 6,
+    "ausgeschlossen (Titel: volontär)": 15,
     "ausgeschlossen (Titel: influencer marketing)": 8,
     "ausgeschlossen (Titel: social media marketing)": 4,
     "ausgeschlossen (Titel: volontariat)": 14,
     "ausgeschlossen (Titel: content-marketing)": 1,
     "ausgeschlossen (Titel: content marketing)": 2,
     "ausgeschlossen (Titel: studentische)": 10,
-    "ausgeschlossen (Titel: auszubildende)": 5,
+    "ausgeschlossen (Titel: auszubildende)": 4,
     "ausgeschlossen (Titel: social-media-manager)": 1,
     "älter als 60 Tage": 36,
     "ausgeschlossen (Titel: wahlstation)": 7,
@@ -324,21 +318,23 @@
    "gefunden": 804,
    "aufrufe": 75,
    "aussortiert": {
-    "titel passt zu keiner rolle oder ausgeschlossen": 665,
-    "ausgeschlossen (Beruf: helfer)": 28,
-    "ausgeschlossen (Beruf: ingenieur)": 59,
-    "ausgeschlossen (Beruf: schausteller)": 1,
+    "titel passt zu keiner rolle oder ausgeschlossen": 663,
+    "ausgeschlossen (Beruf: helfer)": 29,
+    "ausgeschlossen (Beruf: ingenieur)": 60,
+    "ausgeschlossen (Beruf: schausteller)": 2,
     "ausgeschlossen (Beruf: hausmeister)": 1,
     "ausgeschlossen (Beruf: animateur)": 3,
     "minijob": 3,
     "ausgeschlossen (Beruf: hostess)": 1,
     "ausgeschlossen (Beruf: fmea)": 1,
     "ausgeschlossen (Beruf: verkäufer)": 21,
-    "ausgeschlossen (Beruf: informatiker)": 12,
+    "ausgeschlossen (Beruf: informatiker)": 11,
     "ort passt nicht": 3,
     "ausgeschlossen (Beruf: kundendienstberater)": 1
    }
   }
  },
- "fehler": []
+ "fehler": [
+  "DWDL.de: Abruf fehlgeschlagen: HTTPSConnectionPool(host='www.dwdl.de', port=443): Max retries exceeded with url: /jobboerse/alle-anzeigen.html?typ=alle (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.dwdl.de', port=443) at 0x7301dd5a1bb0>, 'Connection to www.dwdl.de timed out. (connect timeout=30)'))"
+ ]
 }
