@@ -1,23 +1,22 @@
 {
- "datum": "2026-11-29",
- "gestartet": "2026-11-29T06:15:51+01:00",
- "dauerSekunden": 322,
- "offen": 17,
+ "datum": "2026-11-30",
+ "gestartet": "2026-11-30T06:24:09+01:00",
+ "dauerSekunden": 104,
+ "offen": 16,
  "neuHeute": 0,
- "geschlossenHeute": 0,
- "geschlossenInDatei": 12,
+ "geschlossenHeute": 1,
+ "geschlossenInDatei": 13,
  "offenProQuelle": {
   "Arbeitsagentur": 5,
   "RADIOSZENE": 4,
   "DWDL.de": 3,
   "newsroom.de": 1,
-  "BR": 1,
   "Hessischer Rundfunk": 1,
   "NDR Karriere-Feed": 1,
   "Deutschlandradio": 1
  },
  "offenProRolle": {
-  "host": 8,
+  "host": 7,
   "leitung": 4,
   "format": 2,
   "casting": 2,
@@ -30,6 +29,7 @@
   "BR",
   "BR Karriere-Feed",
   "Banijay Germany (mit Brainpool, Good Times)",
+  "DWDL.de",
   "Deutschlandradio",
   "EndemolShine Germany",
   "Hessischer Rundfunk",
@@ -54,16 +54,16 @@
  ],
  "quellen": {
   "firmen_und_feeds": {
-   "stellen": 11,
-   "aufrufe": 72,
+   "stellen": 13,
+   "aufrufe": 66,
    "pro_quelle": {
     "newsroom.de": {
      "gesamt": 1000,
      "passend": 3,
      "beispiele": [
       "Global Logistics Transformation Manager – AI & Analytics (f/m/x) | newsroom.de | Hamburg, Norderstedt",
-      "Market Analytics Specialist | newsroom.de | Heidelberg",
-      "Praktikum Employer Branding - Content Creation (m/w/d) | newsroom.de | Kuenzelsau"
+      "Praktikant:in Social Media Management (all genders) – SPARKD – Universal Music GmbH | newsroom.de | 10245 Berlin",
+      "Communication & Integration Specialist (m/w/d) | newsroom.de | Frankfurt"
      ]
     },
     "RADIOSZENE": {
@@ -76,7 +76,13 @@
      ]
     },
     "DWDL.de": {
-     "status": "Fehler"
+     "gesamt": 99,
+     "passend": 3,
+     "beispiele": [
+      "Programmliche Referent:in der Geschäftsführung (m/w/d) | ARD Degeto Film GmbH | Frankfurt am Main",
+      "Business Development Manager Brands & Content Creator (m/w/d) | AlwaysOn Production GmbH | Hamburg",
+      "Senior Sales Manager VoD (m/w/d) | ARD Plus GmbH | Köln"
+     ]
     },
     "rbb": {
      "gesamt": 37,
@@ -88,7 +94,7 @@
      ]
     },
     "NDR": {
-     "gesamt": 23,
+     "gesamt": 19,
      "passend": 0,
      "beispiele": [
       "Praktikum für Erwachsene in der Redaktion Visite/ARD Gesund | NDR | Hamburg",
@@ -97,8 +103,8 @@
      ]
     },
     "BR": {
-     "gesamt": 41,
-     "passend": 1,
+     "gesamt": 40,
+     "passend": 0,
      "beispiele": [
       "Assistenz (m/w/d) in der Redaktion Digitales und Dialog (Elternzeitvertretung) | BR | München - Freimann",
       "Programmassistenz (m/w/d) im Internationalen Programmaustausch (Elternzeitvertretung) | BR | München - Funkhaus",
@@ -106,11 +112,11 @@
      ]
     },
     "ZDF": {
-     "gesamt": 26,
+     "gesamt": 23,
      "passend": 0,
      "beispiele": [
-      "Praktikum Redaktion Das kleine Fernsehspiel (03/2027-04/2027) | ZDF | Mainz",
       "SAP Softwareentwickler*in FI / ABAP | ZDF | Mainz",
+      "Systemingenieur*in Broadcast-IT | ZDF | Mainz",
       "Werkstudent*in Ereignisred (Bonn) | ZDF | Bonn"
      ]
     },
@@ -226,8 +232,8 @@
      "gesamt": 40,
      "passend": 0,
      "beispiele": [
-      "Rechtsreferendare (w/m/d) Schwerpunkt Arbeitsrecht | RTL Deutschland | Köln, Picassoplatz 1, Germany",
       "Ausbildung Kaufleute für audiovisuelle Medien (w/m/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany",
+      "Rechtsreferendare (w/m/d) Schwerpunkt Arbeitsrecht | RTL Deutschland | Köln, Picassoplatz 1, Germany",
       "Digital Pricing Specialist | RTL Deutschland | Budapest, Dózsa György út 84/A, Hungary"
      ]
     },
@@ -244,9 +250,9 @@
      "gesamt": 24,
      "passend": 0,
      "beispiele": [
-      "Praktikum (w/m/d) Requisite | Banijay Germany (mit Brainpool, Good Times) | Köln",
-      "Assistant Artist Manager (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Münster",
-      "Initiativbewerbung (w/m/d) | Banijay Germany (mit Brainpool, Good Times) | Köln"
+      "Initiativbewerbung | Banijay Germany (mit Brainpool, Good Times) | Köln",
+      "Freelancer (Licht/Ton/Rigging) im Bereich Veranstaltungstechnik (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
+      "Praktikum (w/m/d) Requisite | Banijay Germany (mit Brainpool, Good Times) | Köln"
      ]
     },
     "EndemolShine Germany": {
@@ -283,26 +289,26 @@
     }
    },
    "aussortiert": {
-    "titel passt zu keiner rolle": 941,
-    "ausgeschlossen (Titel: praktik)": 167,
-    "ausgeschlossen (Titel: ausbildung)": 61,
-    "ausgeschlossen (Titel: social media manager)": 19,
-    "ausgeschlossen (Titel: azubi)": 1,
-    "ausgeschlossen (Titel: performance marketing)": 10,
-    "ort passt nicht": 8,
+    "titel passt zu keiner rolle": 1020,
+    "ausgeschlossen (Titel: praktik)": 176,
     "ausgeschlossen (Titel: online marketing)": 22,
-    "ausgeschlossen (Titel: online-marketing)": 5,
-    "ausgeschlossen (Titel: werkstudent)": 29,
+    "ausgeschlossen (Titel: werkstudent)": 33,
+    "ausgeschlossen (Titel: performance marketing)": 12,
+    "ausgeschlossen (Titel: ausbildung)": 60,
+    "ausgeschlossen (Titel: social media manager)": 16,
+    "ausgeschlossen (Titel: azubi)": 1,
+    "ort passt nicht": 7,
+    "ausgeschlossen (Titel: online-marketing)": 4,
     "ausgeschlossen (Titel: working student)": 2,
     "ausgeschlossen (Titel: trainee)": 6,
-    "ausgeschlossen (Titel: volontär)": 15,
-    "ausgeschlossen (Titel: influencer marketing)": 8,
+    "ausgeschlossen (Titel: volontär)": 16,
+    "ausgeschlossen (Titel: influencer marketing)": 7,
     "ausgeschlossen (Titel: social media marketing)": 4,
     "ausgeschlossen (Titel: volontariat)": 14,
     "ausgeschlossen (Titel: content-marketing)": 1,
     "ausgeschlossen (Titel: content marketing)": 2,
     "ausgeschlossen (Titel: studentische)": 10,
-    "ausgeschlossen (Titel: auszubildende)": 4,
+    "ausgeschlossen (Titel: auszubildende)": 5,
     "ausgeschlossen (Titel: social-media-manager)": 1,
     "älter als 60 Tage": 36,
     "ausgeschlossen (Titel: wahlstation)": 7,
@@ -315,12 +321,12 @@
   },
   "arbeitsagentur": {
    "stellen": 5,
-   "gefunden": 804,
+   "gefunden": 803,
    "aufrufe": 75,
    "aussortiert": {
-    "titel passt zu keiner rolle oder ausgeschlossen": 663,
-    "ausgeschlossen (Beruf: helfer)": 29,
-    "ausgeschlossen (Beruf: ingenieur)": 60,
+    "titel passt zu keiner rolle oder ausgeschlossen": 659,
+    "ausgeschlossen (Beruf: helfer)": 30,
+    "ausgeschlossen (Beruf: ingenieur)": 63,
     "ausgeschlossen (Beruf: schausteller)": 2,
     "ausgeschlossen (Beruf: hausmeister)": 1,
     "ausgeschlossen (Beruf: animateur)": 3,
@@ -328,13 +334,11 @@
     "ausgeschlossen (Beruf: hostess)": 1,
     "ausgeschlossen (Beruf: fmea)": 1,
     "ausgeschlossen (Beruf: verkäufer)": 21,
-    "ausgeschlossen (Beruf: informatiker)": 11,
+    "ausgeschlossen (Beruf: informatiker)": 10,
     "ort passt nicht": 3,
     "ausgeschlossen (Beruf: kundendienstberater)": 1
    }
   }
  },
- "fehler": [
-  "DWDL.de: Abruf fehlgeschlagen: HTTPSConnectionPool(host='www.dwdl.de', port=443): Max retries exceeded with url: /jobboerse/alle-anzeigen.html?typ=alle (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.dwdl.de', port=443) at 0x7301dd5a1bb0>, 'Connection to www.dwdl.de timed out. (connect timeout=30)'))"
- ]
+ "fehler": []
 }
