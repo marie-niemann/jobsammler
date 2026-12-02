@@ -1,24 +1,26 @@
 {
- "datum": "2026-12-01",
- "gestartet": "2026-12-01T07:32:15+01:00",
- "dauerSekunden": 108,
+ "datum": "2026-12-02",
+ "gestartet": "2026-12-02T07:15:11+01:00",
+ "dauerSekunden": 106,
  "offen": 16,
  "neuHeute": 1,
  "geschlossenHeute": 1,
- "geschlossenInDatei": 14,
+ "geschlossenInDatei": 15,
  "offenProQuelle": {
   "Arbeitsagentur": 5,
   "RADIOSZENE": 4,
-  "DWDL.de": 3,
   "newsroom.de": 2,
+  "DWDL.de": 2,
+  "BR": 1,
   "Hessischer Rundfunk": 1,
   "NDR Karriere-Feed": 1
  },
  "offenProRolle": {
   "host": 7,
-  "leitung": 4,
+  "leitung": 3,
   "format": 2,
   "casting": 2,
+  "radio": 1,
   "musik": 1
  },
  "zusammengefuehrt": 1,
@@ -75,16 +77,16 @@
      ]
     },
     "DWDL.de": {
-     "gesamt": 100,
-     "passend": 3,
+     "gesamt": 93,
+     "passend": 2,
      "beispiele": [
+      "Sales & Partnership Manager - Social Media (m/w/d) | spin tv, special interest GmbH | Köln, remote",
       "Programmliche Referent:in der Geschäftsführung (m/w/d) | ARD Degeto Film GmbH | Frankfurt am Main",
-      "Business Development Manager Brands & Content Creator (m/w/d) | AlwaysOn Production GmbH | Hamburg",
-      "Senior Sales Manager VoD (m/w/d) | ARD Plus GmbH | Köln"
+      "Business Development Manager Brands & Content Creator (m/w/d) | AlwaysOn Production GmbH | Hamburg"
      ]
     },
     "rbb": {
-     "gesamt": 31,
+     "gesamt": 30,
      "passend": 0,
      "beispiele": [
       "PROJEKTPORTFOLIOMANAGER*IN | rbb | IVZ ARD",
@@ -93,7 +95,7 @@
      ]
     },
     "NDR": {
-     "gesamt": 19,
+     "gesamt": 16,
      "passend": 0,
      "beispiele": [
       "Praktikum für Erwachsene in der Redaktion Visite/ARD Gesund | NDR | Hamburg",
@@ -102,12 +104,12 @@
      ]
     },
     "BR": {
-     "gesamt": 30,
-     "passend": 0,
+     "gesamt": 32,
+     "passend": 1,
      "beispiele": [
-      "Assistenz (m/w/d) in der Redaktion Digitales und Dialog (Elternzeitvertretung) | BR | München - Freimann",
-      "Programmassistenz (m/w/d) im Internationalen Programmaustausch (Elternzeitvertretung) | BR | München - Funkhaus",
-      "Redakteur (m/w/d) in der Redaktion Dokumentationen | BR | München - Freimann"
+      "Redaktionelle Mitarbeit (w/m/d) in der Community Redaktion von Bayern 1 und Bayern 3 | BR | München - Freimann",
+      "Redaktionelle Mitarbeit (w/m/d) für Bayern 3 Morningshow & Tagesprogramm | BR | München - Freimann",
+      "Realisator (w/m/d) für ein neues TikTok-Format von Bayern 3 | BR | München - Freimann"
      ]
     },
     "ZDF": {
@@ -165,7 +167,7 @@
      ]
     },
     "NDR Karriere-Feed": {
-     "gesamt": 12,
+     "gesamt": 11,
      "passend": 1,
      "beispiele": [
       "Wir machen Medien. Gemeinsam mit dir. | NDR Karriere-Feed | Hamburg",
@@ -219,25 +221,25 @@
      ]
     },
     "ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven)": {
-     "gesamt": 43,
-     "passend": 0,
-     "beispiele": [
-      "Reisekoordinator (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Unterföhring, DE, 85774",
-      "Praktikum Marketing & Content Management (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
-      "Praktikum Projektmanagement Werbekampagnen (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802"
-     ]
-    },
-    "RTL Deutschland": {
      "gesamt": 41,
      "passend": 0,
      "beispiele": [
+      "Praktikum Redaktion Galileo (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
+      "Reisekoordinator (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Unterföhring, DE, 85774",
+      "Werkstudent Content Controlling & Analytics (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802"
+     ]
+    },
+    "RTL Deutschland": {
+     "gesamt": 40,
+     "passend": 0,
+     "beispiele": [
+      "Praktikum Produktmanagement für digitale Medien | RTL Deutschland | Hamburg, Koreastrasse 7, Germany",
       "Payroll Officer (m/f) | RTL Deutschland | Luxembourg, 43, Boulevard Pierre Frieden, Luxembourg",
-      "Praktikum Digital Design und Animation | RTL Deutschland | Hamburg, Koreastrasse 7, Germany",
-      "Ausbildung Kaufleute für audiovisuelle Medien (w/m/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany"
+      "Ausbildung Medienkaufleute Digital und Print | RTL Deutschland | Hamburg, Koreastrasse 7, Germany"
      ]
     },
     "UFA (mit UFA Show & Factual)": {
-     "gesamt": 8,
+     "gesamt": 7,
      "passend": 0,
      "beispiele": [
       "Ausbildung Mediengestaltende Bild & Ton (all genders) | UFA Serial Drama | Potsdam",
@@ -246,12 +248,12 @@
      ]
     },
     "Banijay Germany (mit Brainpool, Good Times)": {
-     "gesamt": 24,
+     "gesamt": 25,
      "passend": 0,
      "beispiele": [
-      "Ausbildung zum/zur Mediengestalter/in Digital und Print (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
-      "Initiativbewerbung | Banijay Germany (mit Brainpool, Good Times) | Köln",
-      "Freelancer (Licht/Ton/Rigging) im Bereich Veranstaltungstechnik (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Köln"
+      "Brand Manager:in (w/m/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
+      "Initiativbewerbung (w/m/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
+      "Ausbildung zum/zur Mediengestalter/in Digital und Print (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Köln"
      ]
     },
     "EndemolShine Germany": {
@@ -264,9 +266,10 @@
      ]
     },
     "Seapoint Productions": {
-     "gesamt": 2,
+     "gesamt": 3,
      "passend": 0,
      "beispiele": [
+      "AUSBILDUNG KAUFFRAU/- MANN FÜR AUDIOVISUELLE MEDIEN (m/w/d) | Seapoint Productions | Köln",
       "PRAKTIKANT:IN POSTPRODUKTION SHOW (m/w/d) | Seapoint Productions | Köln",
       "JOIN TEAM SEAPOINT (m/w/d) | Seapoint Productions | Köln"
      ]
@@ -290,13 +293,13 @@
    },
    "aussortiert": {
     "ausgeschlossen (Titel: praktik)": 187,
-    "titel passt zu keiner rolle": 1006,
-    "ausgeschlossen (Titel: ausbildung)": 55,
-    "ausgeschlossen (Titel: volontariat)": 14,
-    "ausgeschlossen (Titel: trainee)": 9,
+    "titel passt zu keiner rolle": 999,
+    "ausgeschlossen (Titel: ausbildung)": 54,
+    "ausgeschlossen (Titel: volontariat)": 13,
+    "ausgeschlossen (Titel: trainee)": 7,
     "ausgeschlossen (Titel: online-marketing)": 5,
     "ausgeschlossen (Titel: online marketing)": 22,
-    "ausgeschlossen (Titel: werkstudent)": 32,
+    "ausgeschlossen (Titel: werkstudent)": 31,
     "ausgeschlossen (Titel: performance marketing)": 12,
     "ausgeschlossen (Titel: social media manager)": 12,
     "ausgeschlossen (Titel: azubi)": 1,
@@ -320,21 +323,22 @@
   },
   "arbeitsagentur": {
    "stellen": 5,
-   "gefunden": 807,
-   "aufrufe": 76,
+   "gefunden": 809,
+   "aufrufe": 77,
    "aussortiert": {
-    "titel passt zu keiner rolle oder ausgeschlossen": 657,
-    "ausgeschlossen (Beruf: helfer)": 31,
-    "ausgeschlossen (Beruf: ingenieur)": 62,
+    "titel passt zu keiner rolle oder ausgeschlossen": 656,
+    "ausgeschlossen (Beruf: helfer)": 32,
+    "ausgeschlossen (Beruf: ingenieur)": 63,
     "ausgeschlossen (Beruf: schausteller)": 2,
     "ausgeschlossen (Beruf: hausmeister)": 2,
     "ausgeschlossen (Beruf: animateur)": 3,
+    "ausgeschlossen (Beruf: barmeister)": 1,
     "minijob": 3,
-    "ort passt nicht": 4,
+    "ort passt nicht": 5,
     "ausgeschlossen (Beruf: hostess)": 1,
     "ausgeschlossen (Beruf: fmea)": 1,
-    "ausgeschlossen (Beruf: verkäufer)": 21,
-    "ausgeschlossen (Beruf: informatiker)": 14,
+    "ausgeschlossen (Beruf: verkäufer)": 16,
+    "ausgeschlossen (Beruf: informatiker)": 18,
     "ausgeschlossen (Beruf: kundendienstberater)": 1
    }
   }

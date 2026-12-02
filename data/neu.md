@@ -1,12 +1,12 @@
-# Neue Stellen vom 01.12.2026
+# Neue Stellen vom 02.12.2026
 
 **1 neue Stelle** (insgesamt 16 offene Stellen in [alle.md](alle.md)).
 
-## Leitung Redaktion / Show (1)
+## Radio & Stimme (1)
 
-- **[Redaktionsleitung Social Media (m/w/d)](https://www.newsroom.de/jobs/aktuelle-jobs/journalistische-stellen-mit-leitungsfunktion-2/redaktionsleitung-social-media-mwd-571565/)**  
-  newsroom.de · Berlin
-  <sub>Quelle: newsroom.de · veröffentlicht 2026-11-10 · gefunden am 2026-12-01</sub>
+- **[Redaktionelle Mitarbeit (w/m/d) für Bayern 3 Morningshow & Tagesprogramm](https://jobs.br.de/Vacancies/1470/Description/1)**  
+  BR · München · Befristung: befristet
+  <sub>Quelle: BR · gefunden am 2026-12-02</sub>
 
 ---
 

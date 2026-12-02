@@ -1,8 +1,8 @@
 # Alle offenen Stellen (16)
 
-Stand: 01.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
+Stand: 02.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
 
-**Rollen:** [Moderation & Host vor der Kamera (7)](#moderation--host-vor-der-kamera-7) · [Castings, Werbung & Model (2)](#castings-werbung--model-2) · [Musik & Performance (1)](#musik--performance-1) · [Shows & Formate entwickeln (2)](#shows--formate-entwickeln-2) · [Leitung Redaktion / Show (4)](#leitung-redaktion--show-4)
+**Rollen:** [Moderation & Host vor der Kamera (7)](#moderation--host-vor-der-kamera-7) · [Castings, Werbung & Model (2)](#castings-werbung--model-2) · [Musik & Performance (1)](#musik--performance-1) · [Radio & Stimme (1)](#radio--stimme-1) · [Shows & Formate entwickeln (2)](#shows--formate-entwickeln-2) · [Leitung Redaktion / Show (3)](#leitung-redaktion--show-3)
 
 ## Moderation & Host vor der Kamera (7)
 
@@ -32,7 +32,7 @@ Stand: 01.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.m
 
 - **[Künstler/Darsteller (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-HO4EHC-X2J-S)**  
   Movie Park Germany GmbH · Bottrop
-  <sub>Quelle: Arbeitsagentur · veröffentlicht 2026-11-17 · gefunden am 2026-11-18 · ⚠️ anderer Ort, evtl. kurzer Einsatz (event)</sub>
+  <sub>Quelle: Arbeitsagentur · veröffentlicht 2026-12-01 · gefunden am 2026-11-18 · ⚠️ anderer Ort, evtl. kurzer Einsatz (event)</sub>
 - **[Castingaufruf für Künstler/Darsteller (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208599164-S)**  
   Movie Park Germany GmbH Freizeitpark · Bottrop
   <sub>Quelle: Arbeitsagentur · veröffentlicht 2026-11-09 · gefunden am 2026-11-14 · ⚠️ anderer Ort, evtl. kurzer Einsatz (castingaufruf)</sub>
@@ -43,6 +43,12 @@ Stand: 01.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.m
   NDR Karriere-Feed · Hamburg
   <sub>Quelle: NDR Karriere-Feed · veröffentlicht 2025-06-17 · gefunden am 2026-11-14</sub>
 
+## Radio & Stimme (1)
+
+- **[Redaktionelle Mitarbeit (w/m/d) für Bayern 3 Morningshow & Tagesprogramm](https://jobs.br.de/Vacancies/1470/Description/1)** 🆕  
+  BR · München · Befristung: befristet
+  <sub>Quelle: BR · gefunden am 2026-12-02</sub>
+
 ## Shows & Formate entwickeln (2)
 
 - **[Development Producer (m/w/d)](https://www.dwdl.de/jobboerse/43602_nordpolarisgmbh.html)**  
@@ -52,15 +58,12 @@ Stand: 01.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.m
   FILMREIF TV GmbH · Hamburg
   <sub>Quelle: DWDL.de · gefunden am 2026-11-14</sub>
 
-## Leitung Redaktion / Show (4)
+## Leitung Redaktion / Show (3)
 
-- **[Chef*in-vom-Dienst (m/w/d) in Voll- oder Teilzeit](https://www.dwdl.de/jobboerse/43510_floridafactualgmbh.html)**  
-  Florida Factual GmbH · Berlin
-  <sub>Quelle: DWDL.de · gefunden am 2026-11-14</sub>
 - **[Head of Video (all genders)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208674023-S)**  
   HelloFresh SE · Berlin
   <sub>Quelle: Arbeitsagentur · veröffentlicht 2026-11-16 · gefunden am 2026-11-17</sub>
-- **[Redaktionsleitung Social Media (m/w/d)](https://www.newsroom.de/jobs/aktuelle-jobs/journalistische-stellen-mit-leitungsfunktion-2/redaktionsleitung-social-media-mwd-571565/)** 🆕  
+- **[Redaktionsleitung Social Media (m/w/d)](https://www.newsroom.de/jobs/aktuelle-jobs/journalistische-stellen-mit-leitungsfunktion-2/redaktionsleitung-social-media-mwd-571565/)**  
   newsroom.de · Berlin
   <sub>Quelle: newsroom.de · veröffentlicht 2026-11-10 · gefunden am 2026-12-01</sub>
 - **[Head of Social Media & Content (m/w/d)](https://www.newsroom.de/jobs/aktuelle-jobs/online-social-media-27/head-of-social-media-content-mwd-571960/)**  
