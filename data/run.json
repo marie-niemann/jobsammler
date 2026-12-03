@@ -1,10 +1,10 @@
 {
- "datum": "2026-12-02",
- "gestartet": "2026-12-02T07:15:11+01:00",
+ "datum": "2026-12-03",
+ "gestartet": "2026-12-03T07:32:51+01:00",
  "dauerSekunden": 106,
  "offen": 16,
- "neuHeute": 1,
- "geschlossenHeute": 1,
+ "neuHeute": 0,
+ "geschlossenHeute": 0,
  "geschlossenInDatei": 15,
  "offenProQuelle": {
   "Arbeitsagentur": 5,
@@ -62,9 +62,9 @@
      "gesamt": 1000,
      "passend": 3,
      "beispiele": [
-      "Praktikum User Experience & Market Research | newsroom.de | Wernau (Neckar)",
-      "Praktikant:in im Marketing (m/w/d) | newsroom.de | Berlin",
-      "Praktikum Marketing Strategy & Transformation (m/w/d) | newsroom.de | Köln"
+      "Praktikant Social Media & Content-Creation (m/w/d) - Ab sofort (Pflichtpraktikum B2B) | newsroom.de | Wetzlar",
+      "Praktikant:in Social Media & Marketing (all genders) – Content House – Universal Music GmbH | newsroom.de | 10245 Berlin",
+      "Marketing Analyst / Marketing Controller (m/w/d) | newsroom.de | Berlin"
      ]
     },
     "RADIOSZENE": {
@@ -77,7 +77,7 @@
      ]
     },
     "DWDL.de": {
-     "gesamt": 93,
+     "gesamt": 91,
      "passend": 2,
      "beispiele": [
       "Sales & Partnership Manager - Social Media (m/w/d) | spin tv, special interest GmbH | Köln, remote",
@@ -89,40 +89,40 @@
      "gesamt": 30,
      "passend": 0,
      "beispiele": [
-      "PROJEKTPORTFOLIOMANAGER*IN | rbb | IVZ ARD",
-      "DISTRIBUTIONSMANAGER*IN IM PODCAST-TEAM | rbb | Berlin",
-      "ELEKTROINGENIEUR*IN IN DER GEBÄUDETECHNIK | rbb | Berlin"
+      "CROSSMEDIALE*R SYSTEMTECHNIKER*IN | rbb | Potsdam",
+      "PLANUNGSINGENIEUR*IN IT-, NETZWERK- UND MEDIENINFRASTRUKTUR | rbb | Berlin",
+      "DISTRIBUTIONSMANAGER*IN IM PODCAST-TEAM | rbb | Berlin"
      ]
     },
     "NDR": {
-     "gesamt": 16,
+     "gesamt": 17,
      "passend": 0,
      "beispiele": [
-      "Praktikum für Erwachsene in der Redaktion Visite/ARD Gesund | NDR | Hamburg",
-      "Talent Acquisition Specialist (m/w/d) | NDR | w",
-      "Initiativbewerbung für ein Praktikum im Landesfunkhaus Niedersachsen / Hannover | NDR | Hannover"
+      "Techniker*in Gebäude- und Energietechnik | NDR | Senderstandort Kiel-Kronshagen",
+      "Ü-Wagenleiter*in | NDR | Hamburg",
+      "Praktikum für Erwachsene in der Redaktion Visite/ARD Gesund | NDR | Hamburg"
      ]
     },
     "BR": {
-     "gesamt": 32,
+     "gesamt": 33,
      "passend": 1,
      "beispiele": [
-      "Redaktionelle Mitarbeit (w/m/d) in der Community Redaktion von Bayern 1 und Bayern 3 | BR | München - Freimann",
-      "Redaktionelle Mitarbeit (w/m/d) für Bayern 3 Morningshow & Tagesprogramm | BR | München - Freimann",
-      "Realisator (w/m/d) für ein neues TikTok-Format von Bayern 3 | BR | München - Freimann"
+      "Werkstudent (w/m/d) Bildmanagement | BR | München - Freimann",
+      "Praktikum (w/m/d) in der Redaktion BR Mainfranken | BR | Würzburg",
+      "Redaktionelle Mitarbeit (w/m/d) in der Community Redaktion von Bayern 1 und Bayern 3 | BR | München - Freimann"
      ]
     },
     "ZDF": {
-     "gesamt": 22,
+     "gesamt": 21,
      "passend": 0,
      "beispiele": [
+      "Sachbearbeiter*in (Controlling für Gebäudemanagement) | ZDF | Mainz",
       "Wahlstation Justitiariat (01/2027 - 12/2027) | ZDF | Mainz",
-      "SAP Softwareentwickler*in FI / ABAP | ZDF | Mainz",
-      "Werkstudent*in Ereignisred (Bonn) | ZDF | Bonn"
+      "SAP Softwareentwickler*in FI / ABAP | ZDF | Mainz"
      ]
     },
     "ZDF Digital": {
-     "gesamt": 9,
+     "gesamt": 10,
      "passend": 0,
      "beispiele": [
       "(Senior) Software Developer (m/w/d) | ZDF Digital | Mainz oder Berlin, Mobile Office",
@@ -134,9 +134,9 @@
      "gesamt": 10,
      "passend": 1,
      "beispiele": [
+      "Trainee Strategie- und Unternehmensentwicklung, Hessischer Rundfunk Frankfurt | Hessischer Rundfunk | Frankfurt am Main",
       "Redaktionspraktikum zum Wettbewerb \"Meine Ausbildung\" | Hessischer Rundfunk | Frankfurt am Main",
-      "Schulpraktika | Hessischer Rundfunk | Frankfurt am Main",
-      "Audio-Producer*in Medienproduktion (Schwerpunkt Synchronstudio) | Hessischer Rundfunk | Frankfurt am Main"
+      "Schulpraktika | Hessischer Rundfunk | Frankfurt am Main"
      ]
     },
     "Deutschlandradio": {
@@ -167,7 +167,7 @@
      ]
     },
     "NDR Karriere-Feed": {
-     "gesamt": 11,
+     "gesamt": 12,
      "passend": 1,
      "beispiele": [
       "Wir machen Medien. Gemeinsam mit dir. | NDR Karriere-Feed | Hamburg",
@@ -224,18 +224,18 @@
      "gesamt": 41,
      "passend": 0,
      "beispiele": [
-      "Praktikum Redaktion Galileo (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
-      "Reisekoordinator (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Unterföhring, DE, 85774",
-      "Werkstudent Content Controlling & Analytics (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802"
+      "Werkstudent TV Pay Channels (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
+      "Werkstudent HR Payroll (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
+      "Financial Accountant Accounts Payable (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Berlin, DE, 10117"
      ]
     },
     "RTL Deutschland": {
-     "gesamt": 40,
+     "gesamt": 39,
      "passend": 0,
      "beispiele": [
       "Praktikum Produktmanagement für digitale Medien | RTL Deutschland | Hamburg, Koreastrasse 7, Germany",
-      "Payroll Officer (m/f) | RTL Deutschland | Luxembourg, 43, Boulevard Pierre Frieden, Luxembourg",
-      "Ausbildung Medienkaufleute Digital und Print | RTL Deutschland | Hamburg, Koreastrasse 7, Germany"
+      "Redakteur (w/m/d) | RTL Deutschland | München, Ainmillerstrasse 8a, Germany",
+      "Payroll Officer (m/f) | RTL Deutschland | Luxembourg, 43, Boulevard Pierre Frieden, Luxembourg"
      ]
     },
     "UFA (mit UFA Show & Factual)": {
@@ -292,14 +292,14 @@
     }
    },
    "aussortiert": {
-    "ausgeschlossen (Titel: praktik)": 187,
-    "titel passt zu keiner rolle": 999,
+    "ausgeschlossen (Titel: praktik)": 189,
+    "titel passt zu keiner rolle": 994,
     "ausgeschlossen (Titel: ausbildung)": 54,
     "ausgeschlossen (Titel: volontariat)": 13,
-    "ausgeschlossen (Titel: trainee)": 7,
+    "ausgeschlossen (Titel: trainee)": 8,
     "ausgeschlossen (Titel: online-marketing)": 5,
     "ausgeschlossen (Titel: online marketing)": 22,
-    "ausgeschlossen (Titel: werkstudent)": 31,
+    "ausgeschlossen (Titel: werkstudent)": 34,
     "ausgeschlossen (Titel: performance marketing)": 12,
     "ausgeschlossen (Titel: social media manager)": 12,
     "ausgeschlossen (Titel: azubi)": 1,
@@ -310,7 +310,7 @@
     "ausgeschlossen (Titel: social media marketing)": 4,
     "ausgeschlossen (Titel: content-marketing)": 1,
     "ausgeschlossen (Titel: content marketing)": 2,
-    "ausgeschlossen (Titel: studentische)": 10,
+    "ausgeschlossen (Titel: studentische)": 9,
     "ausgeschlossen (Titel: auszubildende)": 5,
     "älter als 60 Tage": 36,
     "ausgeschlossen (Titel: wahlstation)": 7,
@@ -323,12 +323,12 @@
   },
   "arbeitsagentur": {
    "stellen": 5,
-   "gefunden": 809,
+   "gefunden": 811,
    "aufrufe": 77,
    "aussortiert": {
-    "titel passt zu keiner rolle oder ausgeschlossen": 656,
+    "titel passt zu keiner rolle oder ausgeschlossen": 663,
     "ausgeschlossen (Beruf: helfer)": 32,
-    "ausgeschlossen (Beruf: ingenieur)": 63,
+    "ausgeschlossen (Beruf: ingenieur)": 62,
     "ausgeschlossen (Beruf: schausteller)": 2,
     "ausgeschlossen (Beruf: hausmeister)": 2,
     "ausgeschlossen (Beruf: animateur)": 3,
@@ -337,7 +337,7 @@
     "ort passt nicht": 5,
     "ausgeschlossen (Beruf: hostess)": 1,
     "ausgeschlossen (Beruf: fmea)": 1,
-    "ausgeschlossen (Beruf: verkäufer)": 16,
+    "ausgeschlossen (Beruf: verkäufer)": 12,
     "ausgeschlossen (Beruf: informatiker)": 18,
     "ausgeschlossen (Beruf: kundendienstberater)": 1
    }

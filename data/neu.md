@@ -1,12 +1,6 @@
-# Neue Stellen vom 02.12.2026
+# Neue Stellen vom 03.12.2026
 
-**1 neue Stelle** (insgesamt 16 offene Stellen in [alle.md](alle.md)).
-
-## Radio & Stimme (1)
-
-- **[Redaktionelle Mitarbeit (w/m/d) für Bayern 3 Morningshow & Tagesprogramm](https://jobs.br.de/Vacancies/1470/Description/1)**  
-  BR · München · Befristung: befristet
-  <sub>Quelle: BR · gefunden am 2026-12-02</sub>
+Heute sind keine neuen passenden Stellen dazugekommen.
 
 ---
 
