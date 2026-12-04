@@ -1,4 +1,4 @@
-# Neue Stellen vom 03.12.2026
+# Neue Stellen vom 04.12.2026
 
 Heute sind keine neuen passenden Stellen dazugekommen.
 
