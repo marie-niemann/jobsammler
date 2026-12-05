@@ -1,6 +1,6 @@
 # Alle offenen Stellen (16)
 
-Stand: 04.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
+Stand: 05.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
 
 **Rollen:** [Moderation & Host vor der Kamera (7)](#moderation--host-vor-der-kamera-7) · [Castings, Werbung & Model (2)](#castings-werbung--model-2) · [Musik & Performance (1)](#musik--performance-1) · [Radio & Stimme (1)](#radio--stimme-1) · [Shows & Formate entwickeln (2)](#shows--formate-entwickeln-2) · [Leitung Redaktion / Show (3)](#leitung-redaktion--show-3)
 
@@ -15,12 +15,12 @@ Stand: 04.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.m
 - **[Delivery Driver /Logistics Specialist /Food (im Bereich Catering) Food Presenter (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004022510-S)**  
   Hagen Lindemann GbR · Hamburg
   <sub>Quelle: Arbeitsagentur · veröffentlicht 2026-11-16 · gefunden am 2026-11-17</sub>
-- **[Radio-Moderator*in für die Frühsendung hr1 (freie Mitarbeit)](https://www.hr.de/karriere/alle-angebote/freie-mitarbeit/radio-moderatorin-fuer-die-fruehsendung-hr1-freie-mitarbeit-v1,fruesendung-100.html)**  
-  Hessischer Rundfunk · Frankfurt
-  <sub>Quelle: Hessischer Rundfunk · veröffentlicht 2026-11-05 · gefunden am 2026-11-14</sub>
 - **[Radio-Moderator*in für Frühsendung](https://www.radioszene.de/218828/hr1-radio-moderatorin-fruehsendung.html)**  
   hr1 · Frankfurt
   <sub>Quelle: RADIOSZENE · veröffentlicht 2026-10-29 · gefunden am 2026-11-14 · ⚠️ Ort aus dem Anzeigentext</sub>
+- **[Radio-Moderator*in für die Frühsendung hr1](https://www.newsroom.de/jobs/aktuelle-jobs/film-tv-radio-10/radio-moderatorin-fuer-die-fruehsendung-hr1-571447/)** 🆕  
+  newsroom.de · Frankfurt
+  <sub>Quelle: newsroom.de · veröffentlicht 2026-11-05 · gefunden am 2026-12-05</sub>
 - **[Morgenmoderator/-Redakteur (m/w/d)](https://www.radioszene.de/219215/antenne-muenster-morgenmoderator-redakteur.html)**  
   ANTENNE MÜNSTER · Ort unbekannt
   <sub>Quelle: RADIOSZENE · veröffentlicht 2026-11-13 · gefunden am 2026-11-14 · ⚠️ Ort prüfen</sub>

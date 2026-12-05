@@ -1,18 +1,17 @@
 {
- "datum": "2026-12-04",
- "gestartet": "2026-12-04T06:24:12+01:00",
- "dauerSekunden": 108,
+ "datum": "2026-12-05",
+ "gestartet": "2026-12-05T06:15:04+01:00",
+ "dauerSekunden": 105,
  "offen": 16,
- "neuHeute": 0,
- "geschlossenHeute": 0,
- "geschlossenInDatei": 15,
+ "neuHeute": 1,
+ "geschlossenHeute": 1,
+ "geschlossenInDatei": 16,
  "offenProQuelle": {
   "Arbeitsagentur": 5,
   "RADIOSZENE": 4,
-  "newsroom.de": 2,
+  "newsroom.de": 3,
   "DWDL.de": 2,
   "BR": 1,
-  "Hessischer Rundfunk": 1,
   "NDR Karriere-Feed": 1
  },
  "offenProRolle": {
@@ -23,7 +22,7 @@
   "radio": 1,
   "musik": 1
  },
- "zusammengefuehrt": 1,
+ "zusammengefuehrt": 0,
  "quellenOk": [
   "ARD Programmdirektion",
   "Arbeitsagentur",
@@ -55,16 +54,16 @@
  ],
  "quellen": {
   "firmen_und_feeds": {
-   "stellen": 12,
-   "aufrufe": 66,
+   "stellen": 11,
+   "aufrufe": 65,
    "pro_quelle": {
     "newsroom.de": {
      "gesamt": 1000,
      "passend": 3,
      "beispiele": [
-      "Praktikant Social Media & Content-Creation (m/w/d) - Ab sofort (Pflichtpraktikum B2B) | newsroom.de | Wetzlar",
-      "Praktikant:in Social Media & Marketing (all genders) – Content House – Universal Music GmbH | newsroom.de | 10245 Berlin",
-      "Marketing Analyst / Marketing Controller (m/w/d) | newsroom.de | Berlin"
+      "PRAKTIKUM MARKETING (d/f/m) Agentur für Erlebniskommunikation | newsroom.de | Frankfurt am Main",
+      "Marketing Intern (m/w/d) | newsroom.de | Berlin",
+      "Praktikum Digital Marketing & E-Commerce (m/w/d) | newsroom.de | München"
      ]
     },
     "RADIOSZENE": {
@@ -77,16 +76,16 @@
      ]
     },
     "DWDL.de": {
-     "gesamt": 91,
+     "gesamt": 88,
      "passend": 2,
      "beispiele": [
+      "Wissenschaftsredakteur:in Online (all gender) | btf GmbH bildundtonfabrik | Köln",
       "Leitung Standortentwicklung (m/w/d) | nordmedia - Film- und Mediengesellschaft Niedersachsen/Bremen mbH | Hannover",
-      "Sales & Partnership Manager - Social Media (m/w/d) | spin tv, special interest GmbH | Köln, remote",
-      "Programmliche Referent:in der Geschäftsführung (m/w/d) | ARD Degeto Film GmbH | Frankfurt am Main"
+      "Sales & Partnership Manager - Social Media (m/w/d) | spin tv, special interest GmbH | Köln, remote"
      ]
     },
     "rbb": {
-     "gesamt": 32,
+     "gesamt": 31,
      "passend": 0,
      "beispiele": [
       "ORGANISATIONSENTWICKLER*IN | rbb | Berlin",
@@ -98,13 +97,13 @@
      "gesamt": 18,
      "passend": 0,
      "beispiele": [
+      "Referent*in | NDR | Hamburg, hybrides Arbeiten möglich",
       "Software-Lizenzmanager*in | NDR | Hamburg, hybrides Arbeiten möglich",
-      "Techniker*in Gebäude- und Energietechnik | NDR | Senderstandort Kiel-Kronshagen",
-      "Ü-Wagenleiter*in | NDR | Hamburg"
+      "Techniker*in Gebäude- und Energietechnik | NDR | Senderstandort Kiel-Kronshagen"
      ]
     },
     "BR": {
-     "gesamt": 32,
+     "gesamt": 30,
      "passend": 1,
      "beispiele": [
       "Werkstudent (w/m/d) Bildmanagement | BR | München - Freimann",
@@ -113,7 +112,7 @@
      ]
     },
     "ZDF": {
-     "gesamt": 22,
+     "gesamt": 21,
      "passend": 0,
      "beispiele": [
       "Elektrotechniker*in | ZDF | Berlin",
@@ -122,17 +121,17 @@
      ]
     },
     "ZDF Digital": {
-     "gesamt": 10,
+     "gesamt": 11,
      "passend": 0,
      "beispiele": [
       "(Senior) Software Developer (m/w/d) | ZDF Digital | Mainz oder Berlin, Mobile Office",
-      "Erste*r Motion Designer*in Social Media (m/w/d) | ZDF Digital | Mainz oder Berlin, Mobile Office",
-      "IT-Systemadministrator*in (m/w/d) | ZDF Digital | Mainz, Mobile Office"
+      "Content Spezialist*in Streaming Services Operations & Support (m/w/d) | ZDF Digital | Mainz, Mobile Office",
+      "Erste*r Motion Designer*in Social Media (m/w/d) | ZDF Digital | Mainz oder Berlin, Mobile Office"
      ]
     },
     "Hessischer Rundfunk": {
-     "gesamt": 11,
-     "passend": 1,
+     "gesamt": 10,
+     "passend": 0,
      "beispiele": [
       "Praktikum in der hr-Dachmarken-Social-Media-Redaktion des Hessischen Rundfunks | Hessischer Rundfunk | Frankfurt am Main",
       "Schulpraktika | Hessischer Rundfunk | Frankfurt am Main",
@@ -158,12 +157,12 @@
      ]
     },
     "Saarländischer Rundfunk": {
-     "gesamt": 3,
+     "gesamt": 4,
      "passend": 0,
      "beispiele": [
+      "Full-Stack-Developer/in (m/w/d) für ARD Push | Saarländischer Rundfunk | Saarbrücken",
       "Referent/in der Personalleitung (m/w/d) | Saarländischer Rundfunk | Saarbrücken",
-      "Audioengineer (m/w/d) in der Außenübertragung | Saarländischer Rundfunk | Saarbrücken",
-      "Verwaltungsstation/Wahlstation Rechtsanwaltsstation II für Rechtsreferendarinnen/Rechtsreferendare (m/w/d) | Saarländischer Rundfunk | Saarbrücken"
+      "Audioengineer (m/w/d) in der Außenübertragung | Saarländischer Rundfunk | Saarbrücken"
      ]
     },
     "NDR Karriere-Feed": {
@@ -179,9 +178,9 @@
      "gesamt": 18,
      "passend": 0,
      "beispiele": [
+      "Ein ZDF für alle | ZDF Karriere-Feed | ",
       "Trainee \"Medienrecherche\" oder \"Sport\" | ZDF Karriere-Feed | ",
-      "Schülerpraktika | ZDF Karriere-Feed | ",
-      "Ein ZDF für alle | ZDF Karriere-Feed | "
+      "Schülerpraktika | ZDF Karriere-Feed | "
      ]
     },
     "SWR und funk": {
@@ -221,21 +220,21 @@
      ]
     },
     "ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven)": {
-     "gesamt": 40,
+     "gesamt": 38,
      "passend": 0,
      "beispiele": [
-      "Werkstudent HR Payroll (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
-      "Financial Accountant Accounts Payable (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Berlin, DE, 10117",
-      "Praktikum Controlling - Content Investment (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802"
+      "Praktikum Corporate Security (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
+      "Senior Account Director (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | ",
+      "Werkstudent HR Payroll (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802"
      ]
     },
     "RTL Deutschland": {
-     "gesamt": 39,
+     "gesamt": 40,
      "passend": 0,
      "beispiele": [
-      "Werkstudent Product Management (w/m/d) | RTL Deutschland | Hamburg, Koreastrasse 7, Germany",
-      "Kreditorenbuchhalter (w/m/d) | RTL Deutschland | Schwerin, Grunthalplatz 3b, Germany",
-      "CRM & Salesforce Specialist | RTL Deutschland | Budapest, Dózsa György út 84/A, Hungary"
+      "Duales Studium Informatik | RTL Deutschland | Köln, Picassoplatz 1, Germany",
+      "Praktikum in der Radioredaktion | RTL Deutschland | Berlin, Kurfuerstendamm 208, Germany",
+      "Rechtsreferendare (w/m/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany"
      ]
     },
     "UFA (mit UFA Show & Factual)": {
@@ -275,9 +274,10 @@
      ]
     },
     "btf (bildundtonfabrik)": {
-     "gesamt": 2,
+     "gesamt": 3,
      "passend": 0,
      "beispiele": [
+      "Wissenschaftsredakteur:in Online (all gender) | btf (bildundtonfabrik) | Köln",
       "Praktikant:in Szenenbild (all gender) | btf (bildundtonfabrik) | Köln",
       "Ausbildung Mediengestalter:in Bild und Ton (all gender) | btf (bildundtonfabrik) | Köln"
      ]
@@ -292,18 +292,18 @@
     }
    },
    "aussortiert": {
-    "ausgeschlossen (Titel: praktik)": 191,
-    "titel passt zu keiner rolle": 997,
+    "ausgeschlossen (Titel: praktik)": 193,
+    "titel passt zu keiner rolle": 991,
+    "ausgeschlossen (Titel: trainee)": 9,
+    "ausgeschlossen (Titel: online marketing)": 23,
+    "ort passt nicht": 9,
     "ausgeschlossen (Titel: ausbildung)": 54,
     "ausgeschlossen (Titel: volontariat)": 13,
-    "ausgeschlossen (Titel: trainee)": 8,
     "ausgeschlossen (Titel: online-marketing)": 5,
-    "ausgeschlossen (Titel: online marketing)": 22,
-    "ausgeschlossen (Titel: werkstudent)": 31,
+    "ausgeschlossen (Titel: werkstudent)": 30,
     "ausgeschlossen (Titel: performance marketing)": 12,
     "ausgeschlossen (Titel: social media manager)": 12,
     "ausgeschlossen (Titel: azubi)": 1,
-    "ort passt nicht": 8,
     "ausgeschlossen (Titel: working student)": 2,
     "ausgeschlossen (Titel: volontär)": 15,
     "ausgeschlossen (Titel: influencer marketing)": 5,
@@ -311,7 +311,7 @@
     "ausgeschlossen (Titel: content-marketing)": 1,
     "ausgeschlossen (Titel: content marketing)": 2,
     "ausgeschlossen (Titel: studentische)": 10,
-    "ausgeschlossen (Titel: auszubildende)": 5,
+    "ausgeschlossen (Titel: auszubildende)": 2,
     "älter als 60 Tage": 36,
     "ausgeschlossen (Titel: wahlstation)": 7,
     "ausgeschlossen (Titel: initiativbewerbung)": 9,
@@ -323,23 +323,22 @@
   },
   "arbeitsagentur": {
    "stellen": 5,
-   "gefunden": 810,
+   "gefunden": 808,
    "aufrufe": 77,
    "aussortiert": {
-    "titel passt zu keiner rolle oder ausgeschlossen": 653,
-    "ausgeschlossen (Beruf: helfer)": 36,
-    "ausgeschlossen (Beruf: ingenieur)": 63,
+    "ausgeschlossen (Beruf: ingenieur)": 64,
+    "titel passt zu keiner rolle oder ausgeschlossen": 649,
+    "ausgeschlossen (Beruf: helfer)": 39,
     "ausgeschlossen (Beruf: schausteller)": 2,
-    "ausgeschlossen (Beruf: hausmeister)": 2,
+    "ausgeschlossen (Beruf: hausmeister)": 3,
     "ausgeschlossen (Beruf: animateur)": 3,
     "ausgeschlossen (Beruf: barmeister)": 1,
     "minijob": 3,
     "ort passt nicht": 5,
-    "ausgeschlossen (Beruf: hostess)": 1,
     "ausgeschlossen (Beruf: fmea)": 2,
-    "ausgeschlossen (Beruf: verkäufer)": 15,
-    "ausgeschlossen (Beruf: informatiker)": 18,
-    "ausgeschlossen (Beruf: kundendienstberater)": 1
+    "ausgeschlossen (Beruf: verkäufer)": 13,
+    "ausgeschlossen (Beruf: informatiker)": 17,
+    "ausgeschlossen (Beruf: kundendienstberater)": 2
    }
   }
  },
