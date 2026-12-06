@@ -1,12 +1,12 @@
-# Neue Stellen vom 05.12.2026
+# Neue Stellen vom 06.12.2026
 
-**1 neue Stelle** (insgesamt 16 offene Stellen in [alle.md](alle.md)).
+**1 neue Stelle** (insgesamt 17 offene Stellen in [alle.md](alle.md)).
 
-## Moderation & Host vor der Kamera (1)
+## Leitung Redaktion / Show (1)
 
-- **[Radio-Moderator*in für die Frühsendung hr1](https://www.newsroom.de/jobs/aktuelle-jobs/film-tv-radio-10/radio-moderatorin-fuer-die-fruehsendung-hr1-571447/)**  
-  newsroom.de · Frankfurt
-  <sub>Quelle: newsroom.de · veröffentlicht 2026-11-05 · gefunden am 2026-12-05</sub>
+- **[Chef vom Dienst (CvD) - Programmzeitschriften (m/w/d)](https://www.newsroom.de/jobs/aktuelle-jobs/journalistische-stellen-mit-leitungsfunktion-2/chef-vom-dienst-cvd-programmzeitschriften-mwd-572527/)**  
+  newsroom.de · Hamburg
+  <sub>Quelle: newsroom.de · veröffentlicht 2026-12-01 · gefunden am 2026-12-06</sub>
 
 ---
 

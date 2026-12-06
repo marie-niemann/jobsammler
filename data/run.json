@@ -1,22 +1,22 @@
 {
- "datum": "2026-12-05",
- "gestartet": "2026-12-05T06:15:04+01:00",
- "dauerSekunden": 105,
- "offen": 16,
+ "datum": "2026-12-06",
+ "gestartet": "2026-12-06T06:15:13+01:00",
+ "dauerSekunden": 107,
+ "offen": 17,
  "neuHeute": 1,
- "geschlossenHeute": 1,
+ "geschlossenHeute": 0,
  "geschlossenInDatei": 16,
  "offenProQuelle": {
   "Arbeitsagentur": 5,
+  "newsroom.de": 4,
   "RADIOSZENE": 4,
-  "newsroom.de": 3,
   "DWDL.de": 2,
   "BR": 1,
   "NDR Karriere-Feed": 1
  },
  "offenProRolle": {
   "host": 7,
-  "leitung": 3,
+  "leitung": 4,
   "format": 2,
   "casting": 2,
   "radio": 1,
@@ -54,16 +54,16 @@
  ],
  "quellen": {
   "firmen_und_feeds": {
-   "stellen": 11,
+   "stellen": 12,
    "aufrufe": 65,
    "pro_quelle": {
     "newsroom.de": {
      "gesamt": 1000,
-     "passend": 3,
+     "passend": 4,
      "beispiele": [
-      "PRAKTIKUM MARKETING (d/f/m) Agentur für Erlebniskommunikation | newsroom.de | Frankfurt am Main",
-      "Marketing Intern (m/w/d) | newsroom.de | Berlin",
-      "Praktikum Digital Marketing & E-Commerce (m/w/d) | newsroom.de | München"
+      "(Senior) CRM Manager (w/m/d) | newsroom.de | Berlin",
+      "Praktikant*in Strategy & Projects Emerging Markets (Pflicht-Praktikum) | newsroom.de | Stuttgart",
+      "Praktikum People Analytics (m/w/d) | newsroom.de | Mannheim, Hamburg, München, Nürnberg, Stuttgart"
      ]
     },
     "RADIOSZENE": {
@@ -223,8 +223,8 @@
      "gesamt": 38,
      "passend": 0,
      "beispiele": [
-      "Praktikum Corporate Security (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
       "Senior Account Director (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | ",
+      "Praktikum Corporate Security (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
       "Werkstudent HR Payroll (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802"
      ]
     },
@@ -232,9 +232,9 @@
      "gesamt": 40,
      "passend": 0,
      "beispiele": [
+      "Director Business Development & Strategy (m/f/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany",
       "Duales Studium Informatik | RTL Deutschland | Köln, Picassoplatz 1, Germany",
-      "Praktikum in der Radioredaktion | RTL Deutschland | Berlin, Kurfuerstendamm 208, Germany",
-      "Rechtsreferendare (w/m/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany"
+      "Praktikum in der Radioredaktion | RTL Deutschland | Berlin, Kurfuerstendamm 208, Germany"
      ]
     },
     "UFA (mit UFA Show & Factual)": {
@@ -292,27 +292,27 @@
     }
    },
    "aussortiert": {
-    "ausgeschlossen (Titel: praktik)": 193,
-    "titel passt zu keiner rolle": 991,
+    "titel passt zu keiner rolle": 992,
+    "ausgeschlossen (Titel: praktik)": 191,
+    "ausgeschlossen (Titel: online marketing)": 24,
+    "ort passt nicht": 10,
+    "ausgeschlossen (Titel: social media manager)": 15,
+    "ausgeschlossen (Titel: content marketing)": 3,
+    "ausgeschlossen (Titel: werkstudent)": 29,
+    "ausgeschlossen (Titel: performance marketing)": 14,
     "ausgeschlossen (Titel: trainee)": 9,
-    "ausgeschlossen (Titel: online marketing)": 23,
-    "ort passt nicht": 9,
-    "ausgeschlossen (Titel: ausbildung)": 54,
-    "ausgeschlossen (Titel: volontariat)": 13,
+    "ausgeschlossen (Titel: ausbildung)": 53,
+    "ausgeschlossen (Titel: volontariat)": 9,
     "ausgeschlossen (Titel: online-marketing)": 5,
-    "ausgeschlossen (Titel: werkstudent)": 30,
-    "ausgeschlossen (Titel: performance marketing)": 12,
-    "ausgeschlossen (Titel: social media manager)": 12,
     "ausgeschlossen (Titel: azubi)": 1,
     "ausgeschlossen (Titel: working student)": 2,
     "ausgeschlossen (Titel: volontär)": 15,
     "ausgeschlossen (Titel: influencer marketing)": 5,
     "ausgeschlossen (Titel: social media marketing)": 4,
     "ausgeschlossen (Titel: content-marketing)": 1,
-    "ausgeschlossen (Titel: content marketing)": 2,
-    "ausgeschlossen (Titel: studentische)": 10,
-    "ausgeschlossen (Titel: auszubildende)": 2,
     "älter als 60 Tage": 36,
+    "ausgeschlossen (Titel: auszubildende)": 1,
+    "ausgeschlossen (Titel: studentische)": 9,
     "ausgeschlossen (Titel: wahlstation)": 7,
     "ausgeschlossen (Titel: initiativbewerbung)": 9,
     "ausgeschlossen (Titel: referendar)": 4,
@@ -326,11 +326,11 @@
    "gefunden": 808,
    "aufrufe": 77,
    "aussortiert": {
-    "ausgeschlossen (Beruf: ingenieur)": 64,
-    "titel passt zu keiner rolle oder ausgeschlossen": 649,
+    "ausgeschlossen (Beruf: ingenieur)": 68,
+    "titel passt zu keiner rolle oder ausgeschlossen": 644,
     "ausgeschlossen (Beruf: helfer)": 39,
     "ausgeschlossen (Beruf: schausteller)": 2,
-    "ausgeschlossen (Beruf: hausmeister)": 3,
+    "ausgeschlossen (Beruf: hausmeister)": 4,
     "ausgeschlossen (Beruf: animateur)": 3,
     "ausgeschlossen (Beruf: barmeister)": 1,
     "minijob": 3,
