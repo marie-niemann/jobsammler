@@ -78,9 +78,46 @@ def analyse(h):
             "stellen": snips[:20]}
 
 
+OVERPASS = "https://overpass-api.de/api/interpreter"
+QUERY = """[out:json][timeout:90];
+area["name"="Berlin"]["admin_level"="4"]->.a;
+nwr(area.a)["name"~"model|casting|talent|komparsen|sprecher|moderator|faces|gesichter|typen|agentur für darsteller|schauspielagentur",i];
+out tags center;"""
+
+
+def from_osm():
+    """Agenturen in Berlin aus OpenStreetMap (offizielle Overpass-Schnittstelle), nur mit Website."""
+    try:
+        r = S.post(OVERPASS, data={"data": QUERY}, timeout=120)
+        r.raise_for_status()
+        els = r.json().get("elements", [])
+    except Exception as exc:  # noqa: BLE001
+        print("Overpass fehlgeschlagen:", exc)
+        return [], []
+    found, raw = [], []
+    for e in els:
+        t = e.get("tags", {})
+        web = t.get("website") or t.get("contact:website") or t.get("url") or ""
+        raw.append({"name": t.get("name"), "website": web, "office": t.get("office"), "shop": t.get("shop"),
+                    "craft": t.get("craft"), "addr": " ".join(filter(None, [t.get("addr:street"), t.get("addr:housenumber"), t.get("addr:postcode")]))})
+        if web:
+            if not web.startswith("http"):
+                web = "https://" + web
+            found.append([f"OSM: {t.get('name')}", web])
+    return found, raw
+
+
 def main():
     out = {}
-    for name, url in yaml.safe_load((HERE / "agenturen.yaml").read_text(encoding="utf-8")):
+    cands = yaml.safe_load((HERE / "agenturen.yaml").read_text(encoding="utf-8"))
+    osm, raw = from_osm()
+    out["_osm_roh"] = raw
+    seen = {urlparse(u).netloc.replace("www.", "") for _, u in cands}
+    for name, url in osm:
+        if urlparse(url).netloc.replace("www.", "") not in seen:
+            seen.add(urlparse(url).netloc.replace("www.", ""))
+            cands.append([name, url])
+    for name, url in cands:
         print("prüfe", name, flush=True)
         r, err = get(url)
         if r is None:
