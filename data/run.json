@@ -1,29 +1,28 @@
 {
- "datum": "2026-11-14",
- "gestartet": "2026-11-14T14:30:26+01:00",
- "dauerSekunden": 113,
- "offen": 20,
+ "datum": "2026-12-07",
+ "gestartet": "2026-12-07T06:27:08+01:00",
+ "dauerSekunden": 107,
+ "offen": 14,
  "neuHeute": 0,
- "geschlossenHeute": 0,
- "geschlossenInDatei": 4,
+ "geschlossenHeute": 3,
+ "geschlossenInDatei": 19,
  "offenProQuelle": {
-  "RADIOSZENE": 6,
   "Arbeitsagentur": 5,
-  "DWDL.de": 3,
+  "RADIOSZENE": 3,
   "newsroom.de": 2,
+  "DWDL.de": 2,
   "BR": 1,
-  "Hessischer Rundfunk": 1,
-  "NDR Karriere-Feed": 1,
-  "Deutschlandradio": 1
+  "NDR Karriere-Feed": 1
  },
  "offenProRolle": {
-  "host": 11,
-  "leitung": 4,
+  "host": 5,
+  "leitung": 3,
   "format": 2,
   "casting": 2,
+  "radio": 1,
   "musik": 1
  },
- "zusammengefuehrt": 4,
+ "zusammengefuehrt": 0,
  "quellenOk": [
   "ARD Programmdirektion",
   "Arbeitsagentur",
@@ -55,70 +54,70 @@
  ],
  "quellen": {
   "firmen_und_feeds": {
-   "stellen": 19,
-   "aufrufe": 68,
+   "stellen": 9,
+   "aufrufe": 65,
    "pro_quelle": {
     "newsroom.de": {
      "gesamt": 1000,
-     "passend": 5,
+     "passend": 2,
      "beispiele": [
-      "Accountant Kreditoren & Debitoren (m/w/d) | newsroom.de | Ahrensburg",
-      "Praktikant/Werkstudent (m/w/d) Marketing-Kommunikation | newsroom.de | Ulm",
-      "Praktikant*in Enterprise Tech-Kommunikation (Pflicht-Praktikum) | newsroom.de | Stuttgart"
+      "Praktikant*in Pricing & Wettbewerbsanalyse (Pflicht-Praktikum) | newsroom.de | Stuttgart",
+      "Referent Digitale Reputation – Digital PR, Community & Monitoring (m/w/d) | newsroom.de | Berlin",
+      "Pressesprecher (m/w/d) | newsroom.de | Essen"
      ]
     },
     "RADIOSZENE": {
      "gesamt": 50,
-     "passend": 7,
+     "passend": 3,
      "beispiele": [
-      "Morgenmoderator/-Redakteur (m/w/d) | ANTENNE MÜNSTER | ",
-      "Volontär/in (m(w/d) | ahoy radio | ",
-      "Volontär/in (m/w/d) für das Studio Lüneburg | RADIO ZUSA | "
+      "Freie/r Radiojournalist/in (m/w/d) für Thüringen: langfristiger Auftrag | RADIOSZENE | ",
+      "Radio 8 und Radio Galaxy Mittelfranken suchen Volontär*in (m/w/d) | RADIOSZENE | ",
+      "Volontär*in (m/w/d) ab Januar 2027 in Stuttgart | ENERGY | "
      ]
     },
     "DWDL.de": {
-     "gesamt": 108,
-     "passend": 3,
+     "gesamt": 88,
+     "passend": 2,
      "beispiele": [
-      "Executive Producer:in Development (m/w/d) | FILMREIF TV GmbH | Hamburg",
-      "Head of IT und Media Technology (m/w/d) | Home Shopping Europe GmbH | Ismaning bei München",
-      "Medieningenieur*in (Schwerpunkt Hörfunk) | Hessischer Rundfunk | Frankfurt am Main"
+      "Wissenschaftsredakteur:in Online (all gender) | btf GmbH bildundtonfabrik | Köln",
+      "Leitung Standortentwicklung (m/w/d) | nordmedia - Film- und Mediengesellschaft Niedersachsen/Bremen mbH | Hannover",
+      "Sales & Partnership Manager - Social Media (m/w/d) | spin tv, special interest GmbH | Köln, remote"
      ]
     },
     "rbb": {
-     "gesamt": 43,
+     "gesamt": 31,
      "passend": 0,
      "beispiele": [
-      "LEITUNG POSTPRODUKTION UND DESIGN (W/M/D) - SCHWERPUNKTE SOCIAL VIDEO EDITING & CROSSMEDIALE GESTALTUNG | rbb | Berlin",
-      "LEITUNG PRODUKTIONSBERATUNG, -LEITUNG UND DISPOSITION – SCHWERPUNKTE BERATUNG UND DISPOSITION (W/M/D) | rbb | Berlin",
-      "LEITUNG AUFNAHME - SCHWERPUNKT EB-KAMERA (W/M/D) | rbb | Berlin"
+      "ORGANISATIONSENTWICKLER*IN | rbb | Berlin",
+      "Studentische Aushilfe in freier Mitarbeit | rbb | Berlin",
+      "CROSSMEDIALE*R SYSTEMTECHNIKER*IN | rbb | Potsdam"
      ]
     },
     "NDR": {
-     "gesamt": 30,
+     "gesamt": 18,
      "passend": 0,
      "beispiele": [
-      "Praktikum für Erwachsene im Notenarchiv | NDR | Hamburg",
-      "Redakteur*in (Schwerpunkt No-Hate) | NDR | Hamburg, hybrides Arbeiten möglich",
-      "Lead Designer*in | NDR | Hamburg"
+      "Referent*in | NDR | Hamburg, hybrides Arbeiten möglich",
+      "Software-Lizenzmanager*in | NDR | Hamburg, hybrides Arbeiten möglich",
+      "Techniker*in Gebäude- und Energietechnik | NDR | Senderstandort Kiel-Kronshagen"
      ]
     },
     "BR": {
-     "gesamt": 38,
+     "gesamt": 30,
      "passend": 1,
      "beispiele": [
-      "Sachbearbeitung (w/m/d) im Vergabemanagement | BR | München - Freimann",
-      "Praktikum (w/m/d) in der Redaktion quer | BR | München - Freimann",
-      "Werkstudent (w/m/d) zur Unterstützung im Bereich Disposition BR Franken | BR | Nürnberg"
+      "Werkstudent (w/m/d) Bildmanagement | BR | München - Freimann",
+      "Praktikum (w/m/d) in der Redaktion BR Mainfranken | BR | Würzburg",
+      "Redaktionelle Mitarbeit (w/m/d) in der Community Redaktion von Bayern 1 und Bayern 3 | BR | München - Freimann"
      ]
     },
     "ZDF": {
-     "gesamt": 29,
+     "gesamt": 21,
      "passend": 0,
      "beispiele": [
-      "Praktikum Team Wirtschaft (01/2027 - 04/2027) | ZDF | Mainz",
-      "Werkstudent*in HR Sport (Doku) | ZDF | Mainz",
-      "Medientechniker*in / Bildtechniker*in | ZDF | Mainz"
+      "Elektrotechniker*in | ZDF | Berlin",
+      "Sachbearbeiter*in (Controlling für Gebäudemanagement) | ZDF | Mainz",
+      "Wahlstation Justitiariat (01/2027 - 12/2027) | ZDF | Mainz"
      ]
     },
     "ZDF Digital": {
@@ -126,34 +125,34 @@
      "passend": 0,
      "beispiele": [
       "(Senior) Software Developer (m/w/d) | ZDF Digital | Mainz oder Berlin, Mobile Office",
-      "DevOps Engineer (m/w/d) | ZDF Digital | Mainz oder Berlin, Mobile Office",
+      "Content Spezialist*in Streaming Services Operations & Support (m/w/d) | ZDF Digital | Mainz, Mobile Office",
       "Erste*r Motion Designer*in Social Media (m/w/d) | ZDF Digital | Mainz oder Berlin, Mobile Office"
      ]
     },
     "Hessischer Rundfunk": {
-     "gesamt": 14,
-     "passend": 1,
+     "gesamt": 10,
+     "passend": 0,
      "beispiele": [
-      "Volontariat Aufnahmeleiter*in | Hessischer Rundfunk | Frankfurt am Main",
+      "Praktikum in der hr-Dachmarken-Social-Media-Redaktion des Hessischen Rundfunks | Hessischer Rundfunk | Frankfurt am Main",
       "Schulpraktika | Hessischer Rundfunk | Frankfurt am Main",
-      "Audio-Producer*in Medienproduktion (Schwerpunkt Synchronstudio) | Hessischer Rundfunk | Frankfurt am Main"
+      "Trainee Strategie- und Unternehmensentwicklung, Hessischer Rundfunk Frankfurt | Hessischer Rundfunk | Frankfurt am Main"
      ]
     },
     "Deutschlandradio": {
-     "gesamt": 3,
-     "passend": 1,
+     "gesamt": 4,
+     "passend": 0,
      "beispiele": [
-      "Redaktionsleitung Social Media (m/w/d) | Deutschlandradio | Köln,, Berlin",
-      "Praktikant/in (m/w/d) in der Abteilung Dokumentation und Archive | Deutschlandradio | Berlin,, Köln",
-      "Aushilfen (m/w/d) Redaktions-Assistenz, Sekretariat oder Sachbearbeitung - Funkhaus Köln oder Berlin | Deutschlandradio | Berlin,, Köln"
+      "Studentische Hilfskraft (m/w/d) - Freienvertretung | Deutschlandradio | Köln",
+      "Redakteur/in (m/w/d) | Deutschlandradio | Köln",
+      "Praktikant/in (m/w/d) in der Abteilung Dokumentation und Archive | Deutschlandradio | Berlin,, Köln"
      ]
     },
     "Radio Bremen": {
      "gesamt": 3,
      "passend": 0,
      "beispiele": [
+      "Compliance-Beauftragte:r | Radio Bremen | Bremen",
       "Journalistisches Volontariat | Radio Bremen | Bremen,, Bremerhaven",
-      "Volontariat Data & Information Specialist (m/w/d) - Master-of-Advanced-Studies | Radio Bremen | Bremen",
       "Initiativbewerbung | Radio Bremen | Bremen,, Bremerhaven"
      ]
     },
@@ -161,9 +160,9 @@
      "gesamt": 4,
      "passend": 0,
      "beispiele": [
-      "Medientechniker/in (m/w/d) im Abspielzentrum | Saarländischer Rundfunk | Saarbrücken",
-      "Social-Journalist/in (m/w/d) für \"caracho\" | Saarländischer Rundfunk | Saarbrücken",
-      "Musikjournalist/in (m/w/d) für den Programmbereich Kultur | Saarländischer Rundfunk | Saarbrücken"
+      "Full-Stack-Developer/in (m/w/d) für ARD Push | Saarländischer Rundfunk | Saarbrücken",
+      "Referent/in der Personalleitung (m/w/d) | Saarländischer Rundfunk | Saarbrücken",
+      "Audioengineer (m/w/d) in der Außenübertragung | Saarländischer Rundfunk | Saarbrücken"
      ]
     },
     "NDR Karriere-Feed": {
@@ -179,9 +178,9 @@
      "gesamt": 18,
      "passend": 0,
      "beispiele": [
+      "Ein ZDF für alle | ZDF Karriere-Feed | ",
       "Trainee \"Medienrecherche\" oder \"Sport\" | ZDF Karriere-Feed | ",
-      "Schülerpraktika | ZDF Karriere-Feed | ",
-      "Ein ZDF für alle | ZDF Karriere-Feed | "
+      "Schülerpraktika | ZDF Karriere-Feed | "
      ]
     },
     "SWR und funk": {
@@ -221,125 +220,126 @@
      ]
     },
     "ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven)": {
-     "gesamt": 50,
+     "gesamt": 38,
      "passend": 0,
      "beispiele": [
-      "Beauty Expert Munich Store (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
-      "Beauty Expert & Brow Specialist (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
-      "Portfolio Manager - Immobilien (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802"
+      "Partner Manager (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
+      "Senior Account Director (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | ",
+      "Praktikum Corporate Security (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802"
      ]
     },
     "RTL Deutschland": {
-     "gesamt": 41,
+     "gesamt": 40,
      "passend": 0,
      "beispiele": [
-      "Werkstudent Video Living (w/m/d) | RTL Deutschland | Hamburg, Koreastrasse 7, Germany",
-      "Jogi szerződésmenedzser csoportvezető | RTL Deutschland | Budapest, Dózsa György út 84/A, Hungary",
-      "Jogi szakértő (Compliance and Governance) | RTL Deutschland | Budapest, Dózsa György út 84/A, Hungary"
+      "Director Business Development & Strategy (m/f/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany",
+      "Duales Studium Informatik | RTL Deutschland | Köln, Picassoplatz 1, Germany",
+      "Rechtsreferendare (w/m/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany"
      ]
     },
     "UFA (mit UFA Show & Factual)": {
-     "gesamt": 10,
+     "gesamt": 7,
      "passend": 0,
      "beispiele": [
       "Ausbildung Mediengestaltende Bild & Ton (all genders) | UFA Serial Drama | Potsdam",
-      "Castingredakteur:in (all genders) | UFA Show & Factual | Köln",
-      "Datentypist:in / Logger:in (all genders) / Köln | UFA Show & Factual | Köln"
+      "Datentypist:in / Logger:in (all genders) / Köln | UFA Show & Factual | Köln",
+      "Group Head of Communication (all genders) | UFA | Berlin"
      ]
     },
     "Banijay Germany (mit Brainpool, Good Times)": {
-     "gesamt": 24,
+     "gesamt": 25,
      "passend": 0,
      "beispiele": [
-      "Berufskraftfahrer (m/w/d) Schwerpunkt Nahverkehr | Banijay Germany (mit Brainpool, Good Times) | Köln",
-      "Sales & Business Development Manager (m/w/d) für TV- und Live-Events | Banijay Germany (mit Brainpool, Good Times) | Köln",
-      "Finanzbuchhalter (w/m/d) | Banijay Germany (mit Brainpool, Good Times) | Köln"
+      "Werkstattmitarbeiter(in)/Servicetechniker(in) im Bereich Veranstaltungstechnik (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
+      "Personaldisponent (m/w/d) in der Veranstaltungstechnik | Banijay Germany (mit Brainpool, Good Times) | Köln",
+      "Senior Projektleitung Veranstaltungstechnik (m/w/d) für TV- und Live-Events | Banijay Germany (mit Brainpool, Good Times) | Köln"
      ]
     },
     "EndemolShine Germany": {
-     "gesamt": 4,
+     "gesamt": 3,
      "passend": 0,
      "beispiele": [
-      "Pflicht/-Orientierungspraktikant Redaktion (w/m/d) | EndemolShine Germany | Köln",
+      "Praktikum (w/m/d) Requisite | EndemolShine Germany | Köln",
       "Initiativbewerbungen (w/m/d) | EndemolShine Germany | Köln",
-      "Redaktionsassistenz (w/m/d) | EndemolShine Germany | Köln"
+      "Pflicht/-Orientierungspraktikant Redaktion (w/m/d) | EndemolShine Germany | Köln"
      ]
     },
     "Seapoint Productions": {
-     "gesamt": 2,
+     "gesamt": 3,
      "passend": 0,
      "beispiele": [
-      "PRAKTIKANT:IN TICKETING | REDAKTION SHOW (m/w/d) | Seapoint Productions | Köln",
+      "AUSBILDUNG KAUFFRAU/- MANN FÜR AUDIOVISUELLE MEDIEN (m/w/d) | Seapoint Productions | Köln",
+      "PRAKTIKANT:IN POSTPRODUKTION SHOW (m/w/d) | Seapoint Productions | Köln",
       "JOIN TEAM SEAPOINT (m/w/d) | Seapoint Productions | Köln"
      ]
     },
     "btf (bildundtonfabrik)": {
-     "gesamt": 1,
+     "gesamt": 3,
      "passend": 0,
      "beispiele": [
-      "Praktikant:in Produktion Show (all gender) | btf (bildundtonfabrik) | Köln"
+      "Wissenschaftsredakteur:in Online (all gender) | btf (bildundtonfabrik) | Köln",
+      "Praktikant:in Szenenbild (all gender) | btf (bildundtonfabrik) | Köln",
+      "Ausbildung Mediengestalter:in Bild und Ton (all gender) | btf (bildundtonfabrik) | Köln"
      ]
     },
     "ITV Studios Germany": {
-     "gesamt": 1,
+     "gesamt": 2,
      "passend": 0,
      "beispiele": [
+      "Flexible Office Managament Aushilfe (all genders) als Minijob | ITV Studios Germany | Köln",
       "Initiativbewerbung | ITV Studios Germany | Köln, Berlin Genthiner Str., Berlin Adlershof"
      ]
     }
    },
    "aussortiert": {
-    "titel passt zu keiner rolle": 1036,
-    "ausgeschlossen (Titel: praktik)": 184,
-    "ausgeschlossen (Titel: performance marketing)": 13,
-    "ausgeschlossen (Titel: content-marketing)": 1,
-    "ausgeschlossen (Titel: influencer marketing)": 4,
-    "ausgeschlossen (Titel: volontär)": 18,
-    "ausgeschlossen (Titel: werkstudent)": 36,
-    "ausgeschlossen (Titel: social media marketing)": 3,
-    "ausgeschlossen (Titel: content marketing)": 4,
-    "ausgeschlossen (Titel: ausbildung)": 45,
-    "ausgeschlossen (Titel: trainee)": 12,
-    "ausgeschlossen (Titel: online marketing)": 24,
-    "ausgeschlossen (Titel: online-marketing)": 13,
-    "ort passt nicht": 15,
-    "ausgeschlossen (Titel: volontariat)": 17,
-    "ausgeschlossen (Titel: studentische)": 9,
-    "ausgeschlossen (Titel: auszubildende)": 5,
-    "ausgeschlossen (Titel: social media manager)": 25,
+    "ausgeschlossen (Titel: praktik)": 182,
+    "titel passt zu keiner rolle": 998,
+    "ausgeschlossen (Titel: volontariat)": 10,
+    "ausgeschlossen (Titel: volontär)": 17,
+    "ausgeschlossen (Titel: werkstudent)": 29,
     "ausgeschlossen (Titel: social-media-manager)": 1,
-    "ausgeschlossen (Titel: working student)": 1,
+    "ausgeschlossen (Titel: ausbildung)": 57,
+    "ausgeschlossen (Titel: social media manager)": 18,
+    "ausgeschlossen (Titel: online marketing)": 27,
+    "ort passt nicht": 9,
+    "ausgeschlossen (Titel: content marketing)": 1,
+    "ausgeschlossen (Titel: performance marketing)": 14,
+    "ausgeschlossen (Titel: trainee)": 8,
+    "ausgeschlossen (Titel: online-marketing)": 3,
     "ausgeschlossen (Titel: azubi)": 1,
-    "älter als 60 Tage": 31,
+    "ausgeschlossen (Titel: working student)": 2,
+    "ausgeschlossen (Titel: influencer marketing)": 5,
+    "ausgeschlossen (Titel: social media marketing)": 1,
+    "ausgeschlossen (Titel: content-marketing)": 1,
+    "älter als 60 Tage": 37,
+    "ausgeschlossen (Titel: auszubildende)": 1,
+    "ausgeschlossen (Titel: studentische)": 9,
     "ausgeschlossen (Titel: wahlstation)": 7,
-    "ausgeschlossen (Titel: initiativbewerbung)": 8,
+    "ausgeschlossen (Titel: initiativbewerbung)": 9,
     "ausgeschlossen (Titel: referendar)": 4,
     "ausgeschlossen (Titel: aushilfe)": 1,
     "ausgeschlossen (Titel: duales studium)": 3,
-    "ausgeschlossen (Titel: minijob)": 1
+    "ausgeschlossen (Titel: minijob)": 2
    }
   },
   "arbeitsagentur": {
    "stellen": 5,
-   "gefunden": 802,
-   "aufrufe": 76,
+   "gefunden": 807,
+   "aufrufe": 77,
    "aussortiert": {
-    "titel passt zu keiner rolle oder ausgeschlossen": 664,
-    "ausgeschlossen (Beruf: helfer)": 29,
-    "ausgeschlossen (Beruf: ingenieur)": 50,
+    "ausgeschlossen (Beruf: ingenieur)": 67,
+    "titel passt zu keiner rolle oder ausgeschlossen": 648,
+    "ausgeschlossen (Beruf: helfer)": 39,
     "ausgeschlossen (Beruf: schausteller)": 2,
     "ausgeschlossen (Beruf: hausmeister)": 4,
     "ausgeschlossen (Beruf: animateur)": 3,
     "ausgeschlossen (Beruf: barmeister)": 1,
-    "ausgeschlossen (Beruf: zugsteward)": 1,
     "minijob": 3,
-    "ausgeschlossen (Beruf: informatiker)": 13,
-    "ausgeschlossen (Beruf: hostess)": 1,
-    "ausgeschlossen (Beruf: fmea)": 1,
-    "ausgeschlossen (Beruf: verkäufer)": 16,
-    "ausgeschlossen (Beruf: fremdenführer)": 1,
-    "ort passt nicht": 4,
-    "ausgeschlossen (Beruf: kundendienstberater)": 4
+    "ort passt nicht": 5,
+    "ausgeschlossen (Beruf: fmea)": 2,
+    "ausgeschlossen (Beruf: verkäufer)": 9,
+    "ausgeschlossen (Beruf: informatiker)": 17,
+    "ausgeschlossen (Beruf: kundendienstberater)": 2
    }
   }
  },
