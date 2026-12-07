@@ -1,14 +1,11 @@
-# Alle offenen Stellen (17)
+# Alle offenen Stellen (14)
 
-Stand: 06.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
+Stand: 07.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
 
-**Rollen:** [Moderation & Host vor der Kamera (7)](#moderation--host-vor-der-kamera-7) · [Castings, Werbung & Model (2)](#castings-werbung--model-2) · [Musik & Performance (1)](#musik--performance-1) · [Radio & Stimme (1)](#radio--stimme-1) · [Shows & Formate entwickeln (2)](#shows--formate-entwickeln-2) · [Leitung Redaktion / Show (4)](#leitung-redaktion--show-4)
+**Rollen:** [Moderation & Host vor der Kamera (5)](#moderation--host-vor-der-kamera-5) · [Castings, Werbung & Model (2)](#castings-werbung--model-2) · [Musik & Performance (1)](#musik--performance-1) · [Radio & Stimme (1)](#radio--stimme-1) · [Shows & Formate entwickeln (2)](#shows--formate-entwickeln-2) · [Leitung Redaktion / Show (3)](#leitung-redaktion--show-3)
 
-## Moderation & Host vor der Kamera (7)
+## Moderation & Host vor der Kamera (5)
 
-- **[Redakteur / Moderator / Video Content Creator (m/w/d)](https://www.radioszene.de/217913/sunshine-live-redakteur-moderator-video-content-creator.html)**  
-  SUNSHINE LIVE · Berlin
-  <sub>Quelle: RADIOSZENE · veröffentlicht 2026-10-07 · gefunden am 2026-11-14 · ⚠️ Ort aus dem Anzeigentext</sub>
 - **[Jungmoderator/in (m/w/d) | Absolut Radio](https://www.radioszene.de/219068/antenne-deutschland-jungmoderator.html)**  
   Antenne Deutschland · München
   <sub>Quelle: RADIOSZENE · veröffentlicht 2026-11-06 · gefunden am 2026-11-14 · ⚠️ Ort aus dem Anzeigentext</sub>
@@ -18,9 +15,6 @@ Stand: 06.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.m
 - **[Radio-Moderator*in für Frühsendung](https://www.radioszene.de/218828/hr1-radio-moderatorin-fruehsendung.html)**  
   hr1 · Frankfurt
   <sub>Quelle: RADIOSZENE · veröffentlicht 2026-10-29 · gefunden am 2026-11-14 · ⚠️ Ort aus dem Anzeigentext</sub>
-- **[Radio-Moderator*in für die Frühsendung hr1](https://www.newsroom.de/jobs/aktuelle-jobs/film-tv-radio-10/radio-moderatorin-fuer-die-fruehsendung-hr1-571447/)**  
-  newsroom.de · Frankfurt
-  <sub>Quelle: newsroom.de · veröffentlicht 2026-11-05 · gefunden am 2026-12-05</sub>
 - **[Morgenmoderator/-Redakteur (m/w/d)](https://www.radioszene.de/219215/antenne-muenster-morgenmoderator-redakteur.html)**  
   ANTENNE MÜNSTER · Ort unbekannt
   <sub>Quelle: RADIOSZENE · veröffentlicht 2026-11-13 · gefunden am 2026-11-14 · ⚠️ Ort prüfen</sub>
@@ -58,15 +52,12 @@ Stand: 06.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.m
   FILMREIF TV GmbH · Hamburg
   <sub>Quelle: DWDL.de · gefunden am 2026-11-14</sub>
 
-## Leitung Redaktion / Show (4)
+## Leitung Redaktion / Show (3)
 
 - **[Head of Video (all genders)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208674023-S)**  
   HelloFresh SE · Berlin
   <sub>Quelle: Arbeitsagentur · veröffentlicht 2026-11-16 · gefunden am 2026-11-17</sub>
-- **[Redaktionsleitung Social Media (m/w/d)](https://www.newsroom.de/jobs/aktuelle-jobs/journalistische-stellen-mit-leitungsfunktion-2/redaktionsleitung-social-media-mwd-571565/)**  
-  newsroom.de · Berlin
-  <sub>Quelle: newsroom.de · veröffentlicht 2026-11-10 · gefunden am 2026-12-01</sub>
-- **[Chef vom Dienst (CvD) - Programmzeitschriften (m/w/d)](https://www.newsroom.de/jobs/aktuelle-jobs/journalistische-stellen-mit-leitungsfunktion-2/chef-vom-dienst-cvd-programmzeitschriften-mwd-572527/)** 🆕  
+- **[Chef vom Dienst (CvD) - Programmzeitschriften (m/w/d)](https://www.newsroom.de/jobs/aktuelle-jobs/journalistische-stellen-mit-leitungsfunktion-2/chef-vom-dienst-cvd-programmzeitschriften-mwd-572527/)**  
   newsroom.de · Hamburg
   <sub>Quelle: newsroom.de · veröffentlicht 2026-12-01 · gefunden am 2026-12-06</sub>
 - **[Head of Social Media & Content (m/w/d)](https://www.newsroom.de/jobs/aktuelle-jobs/online-social-media-27/head-of-social-media-content-mwd-571960/)**  

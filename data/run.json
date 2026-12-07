@@ -1,22 +1,22 @@
 {
- "datum": "2026-12-06",
- "gestartet": "2026-12-06T06:15:13+01:00",
+ "datum": "2026-12-07",
+ "gestartet": "2026-12-07T06:27:08+01:00",
  "dauerSekunden": 107,
- "offen": 17,
- "neuHeute": 1,
- "geschlossenHeute": 0,
- "geschlossenInDatei": 16,
+ "offen": 14,
+ "neuHeute": 0,
+ "geschlossenHeute": 3,
+ "geschlossenInDatei": 19,
  "offenProQuelle": {
   "Arbeitsagentur": 5,
-  "newsroom.de": 4,
-  "RADIOSZENE": 4,
+  "RADIOSZENE": 3,
+  "newsroom.de": 2,
   "DWDL.de": 2,
   "BR": 1,
   "NDR Karriere-Feed": 1
  },
  "offenProRolle": {
-  "host": 7,
-  "leitung": 4,
+  "host": 5,
+  "leitung": 3,
   "format": 2,
   "casting": 2,
   "radio": 1,
@@ -54,21 +54,21 @@
  ],
  "quellen": {
   "firmen_und_feeds": {
-   "stellen": 12,
+   "stellen": 9,
    "aufrufe": 65,
    "pro_quelle": {
     "newsroom.de": {
      "gesamt": 1000,
-     "passend": 4,
+     "passend": 2,
      "beispiele": [
-      "(Senior) CRM Manager (w/m/d) | newsroom.de | Berlin",
-      "Praktikant*in Strategy & Projects Emerging Markets (Pflicht-Praktikum) | newsroom.de | Stuttgart",
-      "Praktikum People Analytics (m/w/d) | newsroom.de | Mannheim, Hamburg, München, Nürnberg, Stuttgart"
+      "Praktikant*in Pricing & Wettbewerbsanalyse (Pflicht-Praktikum) | newsroom.de | Stuttgart",
+      "Referent Digitale Reputation – Digital PR, Community & Monitoring (m/w/d) | newsroom.de | Berlin",
+      "Pressesprecher (m/w/d) | newsroom.de | Essen"
      ]
     },
     "RADIOSZENE": {
      "gesamt": 50,
-     "passend": 4,
+     "passend": 3,
      "beispiele": [
       "Freie/r Radiojournalist/in (m/w/d) für Thüringen: langfristiger Auftrag | RADIOSZENE | ",
       "Radio 8 und Radio Galaxy Mittelfranken suchen Volontär*in (m/w/d) | RADIOSZENE | ",
@@ -223,9 +223,9 @@
      "gesamt": 38,
      "passend": 0,
      "beispiele": [
+      "Partner Manager (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
       "Senior Account Director (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | ",
-      "Praktikum Corporate Security (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
-      "Werkstudent HR Payroll (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802"
+      "Praktikum Corporate Security (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802"
      ]
     },
     "RTL Deutschland": {
@@ -234,7 +234,7 @@
      "beispiele": [
       "Director Business Development & Strategy (m/f/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany",
       "Duales Studium Informatik | RTL Deutschland | Köln, Picassoplatz 1, Germany",
-      "Praktikum in der Radioredaktion | RTL Deutschland | Berlin, Kurfuerstendamm 208, Germany"
+      "Rechtsreferendare (w/m/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany"
      ]
     },
     "UFA (mit UFA Show & Factual)": {
@@ -250,9 +250,9 @@
      "gesamt": 25,
      "passend": 0,
      "beispiele": [
-      "Brand Manager:in (w/m/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
-      "Initiativbewerbung (w/m/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
-      "Ausbildung zum/zur Mediengestalter/in Digital und Print (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Köln"
+      "Werkstattmitarbeiter(in)/Servicetechniker(in) im Bereich Veranstaltungstechnik (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
+      "Personaldisponent (m/w/d) in der Veranstaltungstechnik | Banijay Germany (mit Brainpool, Good Times) | Köln",
+      "Senior Projektleitung Veranstaltungstechnik (m/w/d) für TV- und Live-Events | Banijay Germany (mit Brainpool, Good Times) | Köln"
      ]
     },
     "EndemolShine Germany": {
@@ -292,25 +292,26 @@
     }
    },
    "aussortiert": {
-    "titel passt zu keiner rolle": 992,
-    "ausgeschlossen (Titel: praktik)": 191,
-    "ausgeschlossen (Titel: online marketing)": 24,
-    "ort passt nicht": 10,
-    "ausgeschlossen (Titel: social media manager)": 15,
-    "ausgeschlossen (Titel: content marketing)": 3,
+    "ausgeschlossen (Titel: praktik)": 182,
+    "titel passt zu keiner rolle": 998,
+    "ausgeschlossen (Titel: volontariat)": 10,
+    "ausgeschlossen (Titel: volontär)": 17,
     "ausgeschlossen (Titel: werkstudent)": 29,
+    "ausgeschlossen (Titel: social-media-manager)": 1,
+    "ausgeschlossen (Titel: ausbildung)": 57,
+    "ausgeschlossen (Titel: social media manager)": 18,
+    "ausgeschlossen (Titel: online marketing)": 27,
+    "ort passt nicht": 9,
+    "ausgeschlossen (Titel: content marketing)": 1,
     "ausgeschlossen (Titel: performance marketing)": 14,
-    "ausgeschlossen (Titel: trainee)": 9,
-    "ausgeschlossen (Titel: ausbildung)": 53,
-    "ausgeschlossen (Titel: volontariat)": 9,
-    "ausgeschlossen (Titel: online-marketing)": 5,
+    "ausgeschlossen (Titel: trainee)": 8,
+    "ausgeschlossen (Titel: online-marketing)": 3,
     "ausgeschlossen (Titel: azubi)": 1,
     "ausgeschlossen (Titel: working student)": 2,
-    "ausgeschlossen (Titel: volontär)": 15,
     "ausgeschlossen (Titel: influencer marketing)": 5,
-    "ausgeschlossen (Titel: social media marketing)": 4,
+    "ausgeschlossen (Titel: social media marketing)": 1,
     "ausgeschlossen (Titel: content-marketing)": 1,
-    "älter als 60 Tage": 36,
+    "älter als 60 Tage": 37,
     "ausgeschlossen (Titel: auszubildende)": 1,
     "ausgeschlossen (Titel: studentische)": 9,
     "ausgeschlossen (Titel: wahlstation)": 7,
@@ -323,11 +324,11 @@
   },
   "arbeitsagentur": {
    "stellen": 5,
-   "gefunden": 808,
+   "gefunden": 807,
    "aufrufe": 77,
    "aussortiert": {
-    "ausgeschlossen (Beruf: ingenieur)": 68,
-    "titel passt zu keiner rolle oder ausgeschlossen": 644,
+    "ausgeschlossen (Beruf: ingenieur)": 67,
+    "titel passt zu keiner rolle oder ausgeschlossen": 648,
     "ausgeschlossen (Beruf: helfer)": 39,
     "ausgeschlossen (Beruf: schausteller)": 2,
     "ausgeschlossen (Beruf: hausmeister)": 4,
@@ -336,7 +337,7 @@
     "minijob": 3,
     "ort passt nicht": 5,
     "ausgeschlossen (Beruf: fmea)": 2,
-    "ausgeschlossen (Beruf: verkäufer)": 13,
+    "ausgeschlossen (Beruf: verkäufer)": 9,
     "ausgeschlossen (Beruf: informatiker)": 17,
     "ausgeschlossen (Beruf: kundendienstberater)": 2
    }
