@@ -1,4 +1,5 @@
 {
+ "_osm_roh": [],
  "Iconic Management": {
   "start": "https://www.iconicmanagement.com",
   "status": 200,
@@ -140,27 +141,8 @@
    }
   }
  },
- "Iconic Management 2": {
-  "start": "https://iconic-management.com",
-  "fehler": "HTTPSConnectionPool(host='iconic-management.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionE"
- },
- "IZAIO Models": {
-  "start": "https://izaio.com",
-  "status": 200,
-  "final": "https://izaio.com/",
-  "titel": "",
-  "beschreibung": "",
-  "seiten": {
-   "start": {
-    "emails": [],
-    "berlin_adresse": [],
-    "kategorien": [],
-    "stellen": []
-   }
-  }
- },
- "Seeds Models": {
-  "start": "https://www.seedsmodels.com",
+ "Seeds Management": {
+  "start": "https://www.seeds.de",
   "status": 200,
   "final": "https://www.seeds.de/",
   "titel": "Seeds Management",
@@ -272,359 +254,18 @@
    }
   }
  },
- "Seeds Berlin": {
-  "start": "https://seeds-berlin.com",
-  "fehler": "HTTPSConnectionPool(host='seeds-berlin.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("
- },
- "VIVA Model Management": {
-  "start": "https://www.viva-paris.com",
+ "IZAIO Models": {
+  "start": "https://izaio.com",
   "status": 200,
-  "final": "https://www.viva-paris.com/",
-  "titel": "Viva Model Management - Paris | London | Barcelona",
-  "beschreibung": "Viva Model Management is a modeling agency for women founded in 1988 with offices in Paris, London and Barcelona",
-  "seiten": {
-   "start": {
-    "emails": [
-     "info@viva-barcelone.com",
-     "info@viva-london.com",
-     "info@viva-paris.com"
-    ],
-    "berlin_adresse": [],
-    "kategorien": [
-     "actress",
-     "men",
-     "talent",
-     "women"
-    ],
-    "stellen": [
-     "Viva Model Management - Paris | London | Barcelona / loading .",
-     "Development / New Faces / Men Development",
-     "Women / New Faces / Men",
-     "Le Journal / Become / Contact",
-     "Contact / Follow Agency M / instagram",
-     "Change Makers / Natalia Vodianova View model's page / Born in Nizhny Novgorod, Natalia Vodianova was raised by a single mother. She grew up alongside two half-sisters, one of whom has cerebral palsy and severe autism. She has had to personally deal with the lack of support and the domestic difficult",
-     "View / Saskia de Brauw View model's page / Born in the Netherlands in 1981 and brought up in Amsterdam, Saskia de Brauw has an atypical journey having managed to combine her art projects with her modelling career. \r\rShe first modelled as a teenager in Germany and Belgium whilst enrolling at..[]",
-     "Saskia de Brauw View model's page / Born in the Netherlands in 1981 and brought up in Amsterdam, Saskia de Brauw has an atypical journey having managed to combine her art projects with her modelling career. \r\rShe first modelled as a teenager in Germany and Belgium whilst enrolling at..[] / View",
-     "View / Emily Ratajkowski View model's page / New York Times best-selling author Emily Ratajkowski has established herself as a multifaceted talent: entrepreneur, writer, actress, model and activist.\rMost recently, she added podcast host to her list of titles, launching an original series..[]",
-     "View / Aleksandra Orbeck Nilssen View model's page / Actress, director, activist and adventurer. The protection of wildlife is in the centre of Aleksandra Orbeck-Nilssen's life. Having fought against hunters and poachers, marched 1490 kilometers through Namibia, she worked hand in hand with indigeno",
-     "Contact / VIVA Paris Beau Passage / 53-57 rue de Grenelle",
-     "Tel : +33 (0)1 44 55 12 60 / info@viva-paris.com / Mentions Légales",
-     "Tel : +44 203 487 1240 / info@viva-london.com / Terms & Conditions - Policies",
-     "Tel : +34 933 157 258 / info@viva-barcelone.com / Privacy Policy",
-     "Cookies / © 2022 Agency M / LVMH & Kering EN"
-    ]
-   },
-   "https://www.viva-paris.com/women/": {
-    "emails": [
-     "info@viva-barcelone.com",
-     "info@viva-london.com",
-     "info@viva-paris.com"
-    ],
-    "berlin_adresse": [],
-    "kategorien": [
-     "men",
-     "talent",
-     "women"
-    ],
-    "stellen": [
-     "Women - Viva Model Management / loading .",
-     "Development / New Faces / Men Development",
-     "Women / New Faces / Men",
-     "Le Journal / Become / Contact",
-     "Contact / Follow Agency M / instagram",
-     "Noémie Abigail / Nuage Lepage / p",
-     "Contact / VIVA Paris Beau Passage / 53-57 rue de Grenelle",
-     "Tel : +33 (0)1 44 55 12 60 / info@viva-paris.com / Mentions Légales",
-     "Tel : +44 203 487 1240 / info@viva-london.com / Terms & Conditions - Policies",
-     "Tel : +34 933 157 258 / info@viva-barcelone.com / Privacy Policy",
-     "Cookies / © 2022 Agency M / LVMH & Kering EN"
-    ]
-   },
-   "https://www.viva-paris.com/main/women/": {
-    "emails": [
-     "info@viva-barcelone.com",
-     "info@viva-london.com",
-     "info@viva-paris.com"
-    ],
-    "berlin_adresse": [],
-    "kategorien": [
-     "men",
-     "talent",
-     "women"
-    ],
-    "stellen": [
-     "Women Main Models Agency M / loading .",
-     "Development / New Faces / Men Development",
-     "Women / New Faces / Men",
-     "Le Journal / Become / Contact",
-     "Contact / Follow Agency M / instagram",
-     "Noémie Abigail / Nuage Lepage / p",
-     "Contact / VIVA Paris Beau Passage / 53-57 rue de Grenelle",
-     "Tel : +33 (0)1 44 55 12 60 / info@viva-paris.com / Mentions Légales",
-     "Tel : +44 203 487 1240 / info@viva-london.com / Terms & Conditions - Policies",
-     "Tel : +34 933 157 258 / info@viva-barcelone.com / Privacy Policy",
-     "Cookies / © 2022 Agency M / LVMH & Kering EN"
-    ]
-   },
-   "https://www.viva-paris.com/development/women/": {
-    "emails": [
-     "info@viva-barcelone.com",
-     "info@viva-london.com",
-     "info@viva-paris.com"
-    ],
-    "berlin_adresse": [],
-    "kategorien": [
-     "men",
-     "talent",
-     "women"
-    ],
-    "stellen": [
-     "Women - Viva Model Management | Development / loading .",
-     "Development / New Faces / Men Development",
-     "Women / New Faces / Men",
-     "Le Journal / Become / Contact",
-     "Contact / Follow Agency M / instagram",
-     "Contact / VIVA Paris Beau Passage / 53-57 rue de Grenelle",
-     "Tel : +33 (0)1 44 55 12 60 / info@viva-paris.com / Mentions Légales",
-     "Tel : +44 203 487 1240 / info@viva-london.com / Terms & Conditions - Policies",
-     "Tel : +34 933 157 258 / info@viva-barcelone.com / Privacy Policy",
-     "Cookies / © 2022 Agency M / LVMH & Kering EN"
-    ]
-   },
-   "https://www.viva-paris.com/new-faces/": {
-    "emails": [
-     "info@viva-barcelone.com",
-     "info@viva-london.com",
-     "info@viva-paris.com"
-    ],
-    "berlin_adresse": [],
-    "kategorien": [
-     "men",
-     "talent",
-     "women"
-    ],
-    "stellen": [
-     "New Faces - Viva Model Management / loading .",
-     "Development / New Faces / Men Development",
-     "Women / New Faces / Men",
-     "Le Journal / Become / Contact",
-     "Contact / Follow Agency M / instagram",
-     "Models / New Faces / new-faces",
-     "Models / New Faces / a b c d e f g h i j k l m n o p q r s t u v w x y z",
-     "Contact / VIVA Paris Beau Passage / 53-57 rue de Grenelle",
-     "Tel : +33 (0)1 44 55 12 60 / info@viva-paris.com / Mentions Légales",
-     "Tel : +44 203 487 1240 / info@viva-london.com / Terms & Conditions - Policies",
-     "Tel : +34 933 157 258 / info@viva-barcelone.com / Privacy Policy",
-     "Cookies / © 2022 Agency M / LVMH & Kering EN"
-    ]
-   },
-   "https://www.viva-paris.com/become/": {
-    "emails": [
-     "info@viva-barcelone.com",
-     "info@viva-london.com",
-     "info@viva-paris.com",
-     "or @viva-barcelone.com",
-     "scouting@viva-paris.com",
-     "with @viva-paris.com"
-    ],
-    "berlin_adresse": [],
-    "kategorien": [
-     "men",
-     "talent",
-     "tv",
-     "women"
-    ],
-    "stellen": [
-     "Become a Model / loading .",
-     "Development / New Faces / Men Development",
-     "Women / New Faces / Men",
-     "Le Journal / Become / Contact",
-     "Contact / Follow Agency M / instagram",
-     "Barcelona / Become / Become a Model",
-     "Become / Become a Model / Be careful. Numerous people attempt to steal our identity.",
-     "Be careful. Numerous people attempt to steal our identity. / All VIVA employees correspond only via email addresses that end with @viva-paris.com; @viva-london.com or @viva-barcelone.com. / NO VIVA employee will EVER ask you to provide any photo wearing lingerie or nude.",
-     "NO VIVA employee will EVER ask you to provide any photo wearing lingerie or nude. / If you are contacted by anyone claiming to be a representative of VIVA, do not respond without first verifying his/her identity by promptly contacting us at scouting@viva-paris.com or at +33 (0)1 44 55 12 60 / 1",
-     "9 / E-mail * / -->",
-     "Contact / VIVA Paris Beau Passage / 53-57 rue de Grenelle",
-     "Tel : +33 (0)1 44 55 12 60 / info@viva-paris.com / Mentions Légales",
-     "Tel : +44 203 487 1240 / info@viva-london.com / Terms & Conditions - Policies",
-     "Tel : +34 933 157 258 / info@viva-barcelone.com / Privacy Policy",
-     "Cookies / © 2022 Agency M / LVMH & Kering EN"
-    ]
-   },
-   "https://www.viva-paris.com/contact/": {
-    "emails": [
-     "info@viva-barcelone.com",
-     "info@viva-london.com",
-     "info@viva-paris.com"
-    ],
-    "berlin_adresse": [],
-    "kategorien": [
-     "men",
-     "talent",
-     "women"
-    ],
-    "stellen": [
-     "Development / New Faces / Men Development",
-     "Women / New Faces / Men",
-     "Le Journal / Become / Contact",
-     "Contact / Follow Agency M / instagram",
-     "Contact / BECOME A MODEL / CLICK HERE TO FILL THE SUBMISSION FORM",
-     "VIVA Paris / Beau Passage / 53-57 rue de Grenelle",
-     "Tel : +33 (0)1 44 55 12 60 / info@viva-paris.com / Mentions Légales",
-     "Tel : +44 203 487 1240 / info@viva-london.com / Terms & Conditions - Policies",
-     "Tel : +34 933 157 258 / info@viva-barcelone.com / Privacy Policy",
-     "Contact / VIVA Paris Beau Passage / 53-57 rue de Grenelle",
-     "Cookies / © 2022 Agency M / LVMH & Kering EN"
-    ]
-   },
-   "https://www.viva-paris.com/women/malgosia-bela/2400/": {
-    "emails": [
-     "info@viva-barcelone.com",
-     "info@viva-london.com",
-     "info@viva-paris.com"
-    ],
-    "berlin_adresse": [],
-    "kategorien": [
-     "men",
-     "talent",
-     "women"
-    ],
-    "stellen": [
-     "Development / New Faces / Men Development",
-     "Women / New Faces / Men",
-     "Le Journal / Become / Contact",
-     "Contact / Follow Agency M / instagram",
-     "Malgosia Bela / language / FR",
-     "UK / Height / Hauteur",
-     "Contact / VIVA Paris Beau Passage / 53-57 rue de Grenelle",
-     "Tel : +33 (0)1 44 55 12 60 / info@viva-paris.com / Mentions Légales",
-     "Tel : +44 203 487 1240 / info@viva-london.com / Terms & Conditions - Policies",
-     "Tel : +34 933 157 258 / info@viva-barcelone.com / Privacy Policy",
-     "Cookies / © 2022 Agency M / LVMH & Kering EN"
-    ]
-   }
-  }
- },
- "Mega Model Agency": {
-  "start": "https://www.megamodelagency.com",
-  "status": 200,
-  "final": "https://www.megamodelagency.com/",
-  "titel": "Mega Model Agency - Ted Linow, Modelagentur in Hamburg",
-  "beschreibung": "Mega Model Agency - Ted Linow, Modelagentur in Hamburg, Internationale Topagentur!",
+  "final": "https://izaio.com/",
+  "titel": "",
+  "beschreibung": "",
   "seiten": {
    "start": {
     "emails": [],
     "berlin_adresse": [],
     "kategorien": [],
-    "stellen": [
-     "Mega Model Agency - Ted Linow, Modelagentur in Hamburg / Welcome to Mega Model Agency",
-     "Mega Model Agency - Ted Linow, Modelagentur in Hamburg / Welcome to Mega Model Agency / Our Models",
-     "Contact | Standard Terms & Conditions | Privacy Policy | Imprint / © Mega Model Agency / Mediaslide model agency software",
-     "© Mega Model Agency / Mediaslide model agency software"
-    ]
-   },
-   "https://www.megamodelagency.com/contact": {
-    "emails": [
-     "basti@megamodelagency.com",
-     "basti@megamodelagency.com\\",
-     "info@megamodelagency.com",
-     "info@megamodelagency.com\\",
-     "yve@megamodelagency.com",
-     "yve@megamodelagency.com\\"
-    ],
-    "berlin_adresse": [],
-    "kategorien": [
-     "men",
-     "women"
-    ],
-    "stellen": [
-     "Contact - Mega Model Agency / HOME Women",
-     "Curvy / Apply / ARTIST Contact Mega Model Agency",
-     "Apply / ARTIST Contact Mega Model Agency / MEGA MODEL AGENCY GmbH",
-     "ARTIST Contact Mega Model Agency / MEGA MODEL AGENCY GmbH / Hamburg, Germany",
-     "T +49 40 469 913 35 / info@megamodelagency.com / Management",
-     "info@megamodelagency.com / Management / Ted Linow",
-     "Booker / yve@megamodelagency.com / Bastian Döcke",
-     "Booker / basti@megamodelagency.com / Instagram",
-     "Contact | Standard Terms & Conditions | Privacy Policy | Imprint / © Mega Model Agency / Mediaslide model agency software",
-     "© Mega Model Agency / Mediaslide model agency software"
-    ]
-   },
-   "https://www.megamodelagency.com/impressum": {
-    "emails": [
-     "men@megamodelagency.com",
-     "men@megamodelagency.com\\",
-     "women@megamodelagency.com",
-     "women@megamodelagency.com\\"
-    ],
-    "berlin_adresse": [],
-    "kategorien": [
-     "men",
-     "women"
-    ],
-    "stellen": [
-     "Imprint - Mega Model Agency / HOME Women",
-     "Curvy / Apply / ARTIST Impressum",
-     "Company Details / MEGA Model Agency GmbH / Eppendorfer Weg 248",
-     "Handelsregister: Amtsgericht Hamburg, HRB 47858 / women@megamodelagency.com / men@megamodelagency.com",
-     "women@megamodelagency.com / men@megamodelagency.com / Inhaber:",
-     "Contact | Standard Terms & Conditions | Privacy Policy | Imprint / © Mega Model Agency / Mediaslide model agency software",
-     "© Mega Model Agency / Mediaslide model agency software"
-    ]
-   }
-  }
- },
- "Kult Model Agency": {
-  "start": "https://www.kult-model.de",
-  "fehler": "HTTPSConnectionPool(host='www.kult-model.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError"
- },
- "Kult Models": {
-  "start": "https://www.kult-models.com",
-  "fehler": "HTTPSConnectionPool(host='www.kult-models.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionErr"
- },
- "PMA Models": {
-  "start": "https://www.pma-models.com",
-  "fehler": "HTTPSConnectionPool(host='www.pma-models.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionErro"
- },
- "Core Management": {
-  "start": "https://www.coremanagement.de",
-  "status": 200,
-  "final": "https://coremanagement.de/de",
-  "titel": "coremanagement.de steht zum Verkauf",
-  "beschreibung": "Die Domain coremanagement.de steht zum Verkauf. Kaufen Sie diese Domain jetzt per Sofortkauf zum Festpreis mit Treuhandservice von ELITEDOMAINS.",
-  "seiten": {
-   "start": {
-    "emails": [],
-    "berlin_adresse": [],
-    "kategorien": [
-     "men"
-    ],
-    "stellen": [
-     "coremanagement.de steht zum Verkauf / Die Domain coremanagement.de steht zum Verkauf",
-     "coremanagement.de steht zum Verkauf / Die Domain coremanagement.de steht zum Verkauf / €599",
-     "Jetzt kaufen verified_user Sicherer Treuhandservice / Jetzt coremanagement.de kaufen! / shopping_cart 1.",
-     "Auszahlung an Verkäufer / Wieso sollte ich coremanagement.de kaufen? / Diese Premium Domain ist bereits registriert und wird über ELITEDOMAINS exklusiv zum Verkauf angeboten. Gute Domains sind für erfolgreiche Internetprojekte entscheidend. Eine hochwertige Domain wirkt professioneller für Kunden, e",
-     "keyboard_arrow_right / Die Domain coremanagement.de wird durch den Inhaber auf dem Domain-Marktplatz angeboten und über die ELITEDOMAINS GmbH als Treuhänder verkauft. Dafür wird die Technologie zum Domains verkaufen verwendet. / Impressum © 2026 ELITEDOMAINS GmbH"
-    ]
-   },
-   "https://coremanagement.de/de/impressum": {
-    "emails": [
-     "info@elitedomains.com"
-    ],
-    "berlin_adresse": [],
-    "kategorien": [
-     "men"
-    ],
-    "stellen": [
-     "coremanagement.de steht zum Verkauf / Zurück zum Angebot Impressum",
-     "ELITEDOMAINS GmbH Beim Schlump 18 20144 Hamburg, Germany / E-Mail: info@elitedomains.com / USt.-ID-Nr.: DE327584655 HRB: 160804, Amtsgericht Hamburg",
-     "Geschäftsführer: Jörn Schillmann, Felix Goldstein / Für Verhandlungen, Fragen oder Einsprüche gegen die Nutzung dieser Domain wenden Sie sich bitte direkt an den Domaininhaber. Den Domaininhaber können Sie mit berechtigtem Interesse direkt bei der jeweiligen Vergabestelle ermitteln. / Wer haftet für",
-     "Wer haftet für Inhalte dieser Domain? / Für die Domain selbst und die Inhalte auf dieser Domain haftet grundsätzlich der Domaininhaber von coremanagement.de. Der Domaininhaber kann über das Interface der ELITEDOMAINS GmbH die dargestellten Inhalte selbst wählen, gestalten und in Echtzeit abändern. /",
-     "Wer ist Inhaber dieser Domain? / Der Domaininhaber von coremanagement.de ist nicht die ELITEDOMAINS GmbH. Der Domaininhaber ist über die Vergabestelle der jeweiligen Endung zu ermitteln. / Beispielsweise ist diese Vergabestelle für .de-Domains die DENIC . Sie können den Domaininhaber bei berechtigte",
-     "EU-Streitschlichtung / Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit: https://ec.europa.eu/consumers/odr/ . Unsere E-Mail-Adresse finden Sie oben im Impressum. ELITEDOMAINS ist jedoch nicht verpflichtet, an einem Streitschlichtungsverfahren teilzunehmen. / H",
-     "汉语 / Die Domain coremanagement.de wird auf diesem Domain Marktplatz angeboten. / ELITEDOMAINS"
-    ]
+    "stellen": []
    }
   }
  },
@@ -727,9 +368,161 @@
    }
   }
  },
- "Model Pool": {
-  "start": "https://www.model-pool.de",
-  "fehler": "HTTPSConnectionPool(host='www.model-pool.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVer"
+ "Modelwerk": {
+  "start": "https://www.modelwerk.de",
+  "status": 200,
+  "final": "https://www.modelwerk.de/page/home.html",
+  "titel": "MODELWERK",
+  "beschreibung": "",
+  "seiten": {
+   "start": {
+    "emails": [],
+    "berlin_adresse": [],
+    "kategorien": [
+     "curve",
+     "men",
+     "women"
+    ],
+    "stellen": [
+     "MODELWERK / MODELWERK Modelagentur / WOMEN",
+     "ACADEMY / APPLY / ABOUT",
+     "EMILIY LIPTOW FOR FRÄULEIN MAGAZINE / LIA MARIE FOR CHANEL @ PFW SS27 / VANESSA SIRKO FOR GEORGES HOBEIKA @ PFW SS27",
+     "LIA MARIE FOR CHANEL @ PFW SS27 / VANESSA SIRKO FOR GEORGES HOBEIKA @ PFW SS27 / NAIMA ESTRELLA FOR KIKO KOSTADINOV @ PFW SS27",
+     "VANESSA SIRKO FOR GEORGES HOBEIKA @ PFW SS27 / NAIMA ESTRELLA FOR KIKO KOSTADINOV @ PFW SS27 / LIA MARIE FOR SACAI @ PFW SS27",
+     "NAIMA ESTRELLA FOR KIKO KOSTADINOV @ PFW SS27 / LIA MARIE FOR SACAI @ PFW SS27 / MALIN RUDNICK FOR JEAN PAUL GAULTIER @ PFW SS27",
+     "LIA MARIE FOR SACAI @ PFW SS27 / MALIN RUDNICK FOR JEAN PAUL GAULTIER @ PFW SS27 / MALIN RUDNICK FOR SACAI @ PFW SS27",
+     "MALIN RUDNICK FOR JEAN PAUL GAULTIER @ PFW SS27 / MALIN RUDNICK FOR SACAI @ PFW SS27 / LIA MARIE FOR VICTORIA BECKHAM @ PFW SS27",
+     "MALIN RUDNICK FOR SACAI @ PFW SS27 / LIA MARIE FOR VICTORIA BECKHAM @ PFW SS27 / LILLY BAUMEISTER FOR YOHJI YAMAMOTO @ PFW SS27",
+     "LIA MARIE FOR VICTORIA BECKHAM @ PFW SS27 / LILLY BAUMEISTER FOR YOHJI YAMAMOTO @ PFW SS27 / MALIN RUDNICK FOR VICTORIA BECKHAM @ PFW SS27",
+     "LILLY BAUMEISTER FOR YOHJI YAMAMOTO @ PFW SS27 / MALIN RUDNICK FOR VICTORIA BECKHAM @ PFW SS27 / MALIN RUDNICK FOR VALENTINO @ PFW SS27",
+     "MALIN RUDNICK FOR VICTORIA BECKHAM @ PFW SS27 / MALIN RUDNICK FOR VALENTINO @ PFW SS27 / MALIN RUDNICK FOR BALENCIAGA @ PFW SS27",
+     "MALIN RUDNICK FOR VALENTINO @ PFW SS27 / MALIN RUDNICK FOR BALENCIAGA @ PFW SS27 / LIA MARIE FOR VALENTINO @ PFW SS27",
+     "MALIN RUDNICK FOR BALENCIAGA @ PFW SS27 / LIA MARIE FOR VALENTINO @ PFW SS27 / MALIN RUDNICK FOR LOEWE @ PFW SS27",
+     "LIA MARIE FOR VALENTINO @ PFW SS27 / MALIN RUDNICK FOR LOEWE @ PFW SS27 / CLARA HEITKAMP FOR ELIE SAAB @ PFW SS27",
+     "MALIN RUDNICK FOR LOEWE @ PFW SS27 / CLARA HEITKAMP FOR ELIE SAAB @ PFW SS27 / LIA MARIE FOR HERMÈS @ PFW SS27",
+     "CLARA HEITKAMP FOR ELIE SAAB @ PFW SS27 / LIA MARIE FOR HERMÈS @ PFW SS27 / MALIN RUDNICK FOR ANN DEMEULEMEESTER @ PFW SS27",
+     "LIA MARIE FOR HERMÈS @ PFW SS27 / MALIN RUDNICK FOR ANN DEMEULEMEESTER @ PFW SS27 / HELENE RUYS FOR RICK OWENS @ PFW SS27",
+     "MALIN RUDNICK FOR ANN DEMEULEMEESTER @ PFW SS27 / HELENE RUYS FOR RICK OWENS @ PFW SS27 / MALIN RUDNICK FOR SCHIAPARELLI @ PFW SS27",
+     "HELENE RUYS FOR RICK OWENS @ PFW SS27 / MALIN RUDNICK FOR SCHIAPARELLI @ PFW SS27 / MALIN RUDNICK FOR THE ROW @ PFW SS27"
+    ]
+   },
+   "https://www.modelwerk.de/page/home.html": {
+    "emails": [],
+    "berlin_adresse": [],
+    "kategorien": [
+     "curve",
+     "men",
+     "women"
+    ],
+    "stellen": [
+     "MODELWERK / MODELWERK Modelagentur / WOMEN",
+     "ACADEMY / APPLY / ABOUT",
+     "EMILIY LIPTOW FOR FRÄULEIN MAGAZINE / LIA MARIE FOR CHANEL @ PFW SS27 / VANESSA SIRKO FOR GEORGES HOBEIKA @ PFW SS27",
+     "LIA MARIE FOR CHANEL @ PFW SS27 / VANESSA SIRKO FOR GEORGES HOBEIKA @ PFW SS27 / NAIMA ESTRELLA FOR KIKO KOSTADINOV @ PFW SS27",
+     "VANESSA SIRKO FOR GEORGES HOBEIKA @ PFW SS27 / NAIMA ESTRELLA FOR KIKO KOSTADINOV @ PFW SS27 / LIA MARIE FOR SACAI @ PFW SS27",
+     "NAIMA ESTRELLA FOR KIKO KOSTADINOV @ PFW SS27 / LIA MARIE FOR SACAI @ PFW SS27 / MALIN RUDNICK FOR JEAN PAUL GAULTIER @ PFW SS27",
+     "LIA MARIE FOR SACAI @ PFW SS27 / MALIN RUDNICK FOR JEAN PAUL GAULTIER @ PFW SS27 / MALIN RUDNICK FOR SACAI @ PFW SS27",
+     "MALIN RUDNICK FOR JEAN PAUL GAULTIER @ PFW SS27 / MALIN RUDNICK FOR SACAI @ PFW SS27 / LIA MARIE FOR VICTORIA BECKHAM @ PFW SS27",
+     "MALIN RUDNICK FOR SACAI @ PFW SS27 / LIA MARIE FOR VICTORIA BECKHAM @ PFW SS27 / LILLY BAUMEISTER FOR YOHJI YAMAMOTO @ PFW SS27",
+     "LIA MARIE FOR VICTORIA BECKHAM @ PFW SS27 / LILLY BAUMEISTER FOR YOHJI YAMAMOTO @ PFW SS27 / MALIN RUDNICK FOR VICTORIA BECKHAM @ PFW SS27",
+     "LILLY BAUMEISTER FOR YOHJI YAMAMOTO @ PFW SS27 / MALIN RUDNICK FOR VICTORIA BECKHAM @ PFW SS27 / MALIN RUDNICK FOR VALENTINO @ PFW SS27",
+     "MALIN RUDNICK FOR VICTORIA BECKHAM @ PFW SS27 / MALIN RUDNICK FOR VALENTINO @ PFW SS27 / MALIN RUDNICK FOR BALENCIAGA @ PFW SS27",
+     "MALIN RUDNICK FOR VALENTINO @ PFW SS27 / MALIN RUDNICK FOR BALENCIAGA @ PFW SS27 / LIA MARIE FOR VALENTINO @ PFW SS27",
+     "MALIN RUDNICK FOR BALENCIAGA @ PFW SS27 / LIA MARIE FOR VALENTINO @ PFW SS27 / MALIN RUDNICK FOR LOEWE @ PFW SS27",
+     "LIA MARIE FOR VALENTINO @ PFW SS27 / MALIN RUDNICK FOR LOEWE @ PFW SS27 / CLARA HEITKAMP FOR ELIE SAAB @ PFW SS27",
+     "MALIN RUDNICK FOR LOEWE @ PFW SS27 / CLARA HEITKAMP FOR ELIE SAAB @ PFW SS27 / LIA MARIE FOR HERMÈS @ PFW SS27",
+     "CLARA HEITKAMP FOR ELIE SAAB @ PFW SS27 / LIA MARIE FOR HERMÈS @ PFW SS27 / MALIN RUDNICK FOR ANN DEMEULEMEESTER @ PFW SS27",
+     "LIA MARIE FOR HERMÈS @ PFW SS27 / MALIN RUDNICK FOR ANN DEMEULEMEESTER @ PFW SS27 / HELENE RUYS FOR RICK OWENS @ PFW SS27",
+     "MALIN RUDNICK FOR ANN DEMEULEMEESTER @ PFW SS27 / HELENE RUYS FOR RICK OWENS @ PFW SS27 / MALIN RUDNICK FOR SCHIAPARELLI @ PFW SS27",
+     "HELENE RUYS FOR RICK OWENS @ PFW SS27 / MALIN RUDNICK FOR SCHIAPARELLI @ PFW SS27 / MALIN RUDNICK FOR THE ROW @ PFW SS27"
+    ]
+   },
+   "https://www.modelwerk.de/page/female.html": {
+    "emails": [],
+    "berlin_adresse": [],
+    "kategorien": [
+     "curve",
+     "men",
+     "women"
+    ],
+    "stellen": [
+     "MODELWERK / MODELWERK Modelagentur / WOMEN",
+     "ACADEMY / APPLY / ABOUT",
+     "NAME: / HEIGHT CM: - / BUST CM: -"
+    ]
+   },
+   "https://www.modelwerk.de/page/apply.html": {
+    "emails": [],
+    "berlin_adresse": [],
+    "kategorien": [
+     "curve",
+     "frauen",
+     "men",
+     "männer",
+     "werbung",
+     "women"
+    ],
+    "stellen": [
+     "MODELWERK / MODELWERK Modelagentur / WOMEN",
+     "ACADEMY / APPLY / ABOUT",
+     "Deine Fotos müssen nicht professionell sein, doch solltest du auf folgende Richtlinien achten: / Bitte wähle einen neutralen Hintergrund, trage möglichst kein Make-Up, fotografiere bei gleichmäßigem Licht / und vermeide Schattenbildung.",
+     "und vermeide Schattenbildung. / Trage eine eng anliegende, trendige Hose, ein enges Top und Highheels (bitte keine Kleider/Röcke). / CLOSE-UP",
+     "Die Haare sollten natürlich gestylt sein. Bitte kein Gel oder sonstiges verwenden. / Trage eine schmal geschnittene, trendige Hose, ein körperbetontes Top und neutrale Schuhe. / CLOSE-UP",
+     "Telefon / Email / Instagram",
+     "TikTok / Ich bewerbe mich als: / Model",
+     "Creator / Ich wurde von einem MODELWERK-Mitarbeiter oder von einem anderen Scout angesprochen. / Ich bin durch Social Media auf MODELWERK aufmerksam geworden.",
+     "Ich möchte den MODELWERK Community Newsletter erhalten. / Ich stimme zu, dass die MODELWERK Modelagentur GmbH meine Daten zur Weiterverarbeitung / sowie für weitere geschäftliche Zwecke zeitlich und räumlich unbefristet nutzt.",
+     "divers / Alter / Frauen ab 14, Männer ab 16,",
+     "Curves ab 14, Icons ab 35 / Größe / min: Frauen: 170cm, Männer: 183cm, Creator: jede Größe",
+     "Größe / min: Frauen: 170cm, Männer: 183cm, Creator: jede Größe / Augen",
+     "WICHTIGER HINWEIS / MODELWERK liegt deine Sicherheit sehr am Herzen. Wir sind eine professionelle, transparent agierende Agentur. / Wir möchten darauf hinweisen, dass es Personen geben kann, die vortäuschen ein Mitarbeiter oder \"Scout\" von MODELWERK zu sein.",
+     "MODELWERK liegt deine Sicherheit sehr am Herzen. Wir sind eine professionelle, transparent agierende Agentur. / Wir möchten darauf hinweisen, dass es Personen geben kann, die vortäuschen ein Mitarbeiter oder \"Scout\" von MODELWERK zu sein. / MODELWERK wird dich weder auffordern, Fotos von dir in Unte",
+     "wende dich bitte direkt an uns unter der Rufnummer 040 88 30 73 - 0. / BEWERBUNG ABSCHICKEN / (max. 12MB total)",
+     "NAME: / HEIGHT CM: - / BUST CM: -"
+    ]
+   },
+   "https://www.modelwerk.de/page/general.html": {
+    "emails": [
+     "arthur.smith@modelwerk.de",
+     "benjamin.scharf@modelwerk.de",
+     "claudia.midolo@modelwerk.de",
+     "finance@modelwerk.de",
+     "john.roggendorf@modelwerk.de",
+     "meilyn.bahr@modelwerk.de",
+     "simon.hempel@modelwerk.de",
+     "sylvia-paula.weber@modelwerk.de",
+     "visa@modelwerk.de"
+    ],
+    "berlin_adresse": [],
+    "kategorien": [
+     "commercial",
+     "curve",
+     "men",
+     "talent",
+     "women"
+    ],
+    "stellen": [
+     "MODELWERK / MODELWERK Modelagentur / WOMEN",
+     "ACADEMY / APPLY / ABOUT",
+     "EN / Die MODELWERK Modelagentur GmbH wurde 1995 von Claudia Midolo in Hamburg gegründet und ist die führende Talententdeckungs- und Managementagentur in Deutschland. / Durch Karrieren z.B. von Antonia Wesseloh, Esther Heesch oder Toni Garrn sind wir international bekannt und in Fachkreisen anerkannt",
+     "MODELWERK / MODELAGENTUR GMBH / Rothenbaumchaussee 1",
+     "GESCHÄFTSFÜHRUNG / Claudia Midolo, claudia.midolo@modelwerk.de / WOMEN'S DIVISION",
+     "WOMEN'S DIVISION / Claudia Midolo, claudia.midolo@modelwerk.de / MEN'S DIVISION",
+     "MEN'S DIVISION / Meilyn Bahr, meilyn.bahr@modelwerk.de / TALENT & SOCIAL MEDIA",
+     "TALENT & SOCIAL MEDIA / Sylvia Weber, sylvia-paula.weber@modelwerk.de / DEVELOPMENT & SCOUTING",
+     "Sylvia Weber, sylvia-paula.weber@modelwerk.de / DEVELOPMENT & SCOUTING / Claudia Midolo, claudia.midolo@modelwerk.de",
+     "DEVELOPMENT & SCOUTING / Claudia Midolo, claudia.midolo@modelwerk.de / John Roggendorf, john.roggendorf@modelwerk.de",
+     "Claudia Midolo, claudia.midolo@modelwerk.de / John Roggendorf, john.roggendorf@modelwerk.de / ART DEPARTMENT",
+     "ART DEPARTMENT / Simon Hempel, simon.hempel@modelwerk.de / PHOTOGRAPHY",
+     "PHOTOGRAPHY / Arthur Smith, arthur.smith@modelwerk.de / VISA",
+     "VISA / Thomas Geldschläger, visa@modelwerk.de / FINANCE/IT & HRM/LEGAL",
+     "FINANCE/IT & HRM/LEGAL / Benjamin Scharf, benjamin.scharf@modelwerk.de / Finance, finance@modelwerk.de",
+     "Benjamin Scharf, benjamin.scharf@modelwerk.de / Finance, finance@modelwerk.de / IMPRESSUM",
+     "GESCHÄFTSFÜHRUNG / Claudia Midolo, claudia.midolo@modelwerk.de / REGISTERRECHT/REGISTERNUMMER",
+     "NAME: / HEIGHT CM: - / BUST CM: -"
+    ]
+   }
+  }
  },
  "Louisa Models": {
   "start": "https://www.louisa-models.de",
@@ -973,327 +766,76 @@
    }
   }
  },
- "Tomorrow Is Another Day": {
-  "start": "https://www.tiad.de",
-  "fehler": "HTTPSConnectionPool(host='www.tiad.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTP"
- },
- "Place Models": {
-  "start": "https://www.place-models.com",
-  "fehler": "HTTPSConnectionPool(host='www.place-models.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionEr"
- },
- "Promod": {
-  "start": "https://www.promod.de",
+ "Mega Model Agency": {
+  "start": "https://www.megamodelagency.com",
   "status": 200,
-  "final": "https://www.promod.de/de-de/",
-  "titel": "Promod : Französische Mode online kaufen | Promod.de | Promod",
-  "beschreibung": "Willkommen bei Promod.de: Entdecken Sie Mode und Accessoires für Damen, Neuheiten und Angebote. Ihr Lächeln ist unsere schönste Belohnung! ► Aktuelle Trends stark reduziert ✔ Jetzt stöbern & bestellen!",
-  "seiten": {
-   "start": {
-    "emails": [],
-    "berlin_adresse": [],
-    "kategorien": [
-     "charakter",
-     "men"
-    ],
-    "stellen": [
-     "Warenkorb / Feiertage ✨ / Besondere Anlässe",
-     "Nehmen Sie Ihre Kleidung genauso bewusst wahr, wie Sie sie morgens auswählen. Romantische Kleider mit verspielten Mustern oder dezente Blusen aus feinen Stoffen begleiten Sie stilsicher durch den Tag. Kreieren Sie mit ausgewählten Stücken Ihren eigenen, einzigartigen Stil, denn Promod steht für: / M",
-     "und rundum wohlfühlen! / Unsere vielfältige Damenmode ermöglicht es Ihnen, ganz Sie selbst zu sein. Wählen Sie Outfits, die Ihnen Spaß machen und tragen Sie diese Freude offen auch nach außen! Kreative Prints, abwechslungsreiche Stoffe und eine Auswahl an Farben machen Ihr Leben Tag für Tag ein weni",
-     "Seit unserer Gründung stehen wir für qualitativ hochwertige, französische Mode, die dennoch bezahlbar bleibt. So ermöglichen wir unseren Kundinnen jederzeit Ihre liebsten Trends auszuleben und das Tragen unserer Stoffe gleichzeitig voll zu genießen. Bei Promod sind wir immer auf der Suche nach aktue",
-     "mehr anzeigen / Kostenfreie Lieferung Ab 60€* / 30 Tage rückgaberecht",
-     "Kostenfreie Lieferung Ab 60€* / 30 Tage rückgaberecht / Sicher bezahlen Klarna, Apple Pay, Visa, PayPal",
-     "Hilfe / Häufige Fragen / Klarna"
-    ]
-   },
-   "https://www.promod.de/de-de/hilfe/kontakt/": {
-    "emails": [],
-    "berlin_adresse": [],
-    "kategorien": [
-     "men"
-    ],
-    "stellen": [
-     "Warenkorb / Feiertage ✨ / Besondere Anlässe",
-     "Home / Häufige Fragen / Kontakt",
-     "Kontakt / Seitenanfang Kontakt Häufige Fragen / Lieferung",
-     "Kontakt / Kostenfreie Lieferung Ab 60€* / 30 Tage rückgaberecht",
-     "Kostenfreie Lieferung Ab 60€* / 30 Tage rückgaberecht / Sicher bezahlen Klarna, Apple Pay, Visa, PayPal",
-     "Hilfe / Häufige Fragen / Klarna"
-    ]
-   }
-  }
- },
- "Modelwerk": {
-  "start": "https://www.modelwerk.de",
-  "status": 200,
-  "final": "https://www.modelwerk.de/page/home.html",
-  "titel": "MODELWERK",
-  "beschreibung": "",
-  "seiten": {
-   "start": {
-    "emails": [],
-    "berlin_adresse": [],
-    "kategorien": [
-     "curve",
-     "men",
-     "women"
-    ],
-    "stellen": [
-     "MODELWERK / MODELWERK Modelagentur / WOMEN",
-     "ACADEMY / APPLY / ABOUT",
-     "EMILIY LIPTOW FOR FRÄULEIN MAGAZINE / LIA MARIE FOR CHANEL @ PFW SS27 / VANESSA SIRKO FOR GEORGES HOBEIKA @ PFW SS27",
-     "LIA MARIE FOR CHANEL @ PFW SS27 / VANESSA SIRKO FOR GEORGES HOBEIKA @ PFW SS27 / NAIMA ESTRELLA FOR KIKO KOSTADINOV @ PFW SS27",
-     "VANESSA SIRKO FOR GEORGES HOBEIKA @ PFW SS27 / NAIMA ESTRELLA FOR KIKO KOSTADINOV @ PFW SS27 / LIA MARIE FOR SACAI @ PFW SS27",
-     "NAIMA ESTRELLA FOR KIKO KOSTADINOV @ PFW SS27 / LIA MARIE FOR SACAI @ PFW SS27 / MALIN RUDNICK FOR JEAN PAUL GAULTIER @ PFW SS27",
-     "LIA MARIE FOR SACAI @ PFW SS27 / MALIN RUDNICK FOR JEAN PAUL GAULTIER @ PFW SS27 / MALIN RUDNICK FOR SACAI @ PFW SS27",
-     "MALIN RUDNICK FOR JEAN PAUL GAULTIER @ PFW SS27 / MALIN RUDNICK FOR SACAI @ PFW SS27 / LIA MARIE FOR VICTORIA BECKHAM @ PFW SS27",
-     "MALIN RUDNICK FOR SACAI @ PFW SS27 / LIA MARIE FOR VICTORIA BECKHAM @ PFW SS27 / LILLY BAUMEISTER FOR YOHJI YAMAMOTO @ PFW SS27",
-     "LIA MARIE FOR VICTORIA BECKHAM @ PFW SS27 / LILLY BAUMEISTER FOR YOHJI YAMAMOTO @ PFW SS27 / MALIN RUDNICK FOR VICTORIA BECKHAM @ PFW SS27",
-     "LILLY BAUMEISTER FOR YOHJI YAMAMOTO @ PFW SS27 / MALIN RUDNICK FOR VICTORIA BECKHAM @ PFW SS27 / MALIN RUDNICK FOR VALENTINO @ PFW SS27",
-     "MALIN RUDNICK FOR VICTORIA BECKHAM @ PFW SS27 / MALIN RUDNICK FOR VALENTINO @ PFW SS27 / MALIN RUDNICK FOR BALENCIAGA @ PFW SS27",
-     "MALIN RUDNICK FOR VALENTINO @ PFW SS27 / MALIN RUDNICK FOR BALENCIAGA @ PFW SS27 / LIA MARIE FOR VALENTINO @ PFW SS27",
-     "MALIN RUDNICK FOR BALENCIAGA @ PFW SS27 / LIA MARIE FOR VALENTINO @ PFW SS27 / MALIN RUDNICK FOR LOEWE @ PFW SS27",
-     "LIA MARIE FOR VALENTINO @ PFW SS27 / MALIN RUDNICK FOR LOEWE @ PFW SS27 / CLARA HEITKAMP FOR ELIE SAAB @ PFW SS27",
-     "MALIN RUDNICK FOR LOEWE @ PFW SS27 / CLARA HEITKAMP FOR ELIE SAAB @ PFW SS27 / LIA MARIE FOR HERMÈS @ PFW SS27",
-     "CLARA HEITKAMP FOR ELIE SAAB @ PFW SS27 / LIA MARIE FOR HERMÈS @ PFW SS27 / MALIN RUDNICK FOR ANN DEMEULEMEESTER @ PFW SS27",
-     "LIA MARIE FOR HERMÈS @ PFW SS27 / MALIN RUDNICK FOR ANN DEMEULEMEESTER @ PFW SS27 / HELENE RUYS FOR RICK OWENS @ PFW SS27",
-     "MALIN RUDNICK FOR ANN DEMEULEMEESTER @ PFW SS27 / HELENE RUYS FOR RICK OWENS @ PFW SS27 / MALIN RUDNICK FOR SCHIAPARELLI @ PFW SS27",
-     "HELENE RUYS FOR RICK OWENS @ PFW SS27 / MALIN RUDNICK FOR SCHIAPARELLI @ PFW SS27 / MALIN RUDNICK FOR THE ROW @ PFW SS27"
-    ]
-   },
-   "https://www.modelwerk.de/page/home.html": {
-    "emails": [],
-    "berlin_adresse": [],
-    "kategorien": [
-     "curve",
-     "men",
-     "women"
-    ],
-    "stellen": [
-     "MODELWERK / MODELWERK Modelagentur / WOMEN",
-     "ACADEMY / APPLY / ABOUT",
-     "EMILIY LIPTOW FOR FRÄULEIN MAGAZINE / LIA MARIE FOR CHANEL @ PFW SS27 / VANESSA SIRKO FOR GEORGES HOBEIKA @ PFW SS27",
-     "LIA MARIE FOR CHANEL @ PFW SS27 / VANESSA SIRKO FOR GEORGES HOBEIKA @ PFW SS27 / NAIMA ESTRELLA FOR KIKO KOSTADINOV @ PFW SS27",
-     "VANESSA SIRKO FOR GEORGES HOBEIKA @ PFW SS27 / NAIMA ESTRELLA FOR KIKO KOSTADINOV @ PFW SS27 / LIA MARIE FOR SACAI @ PFW SS27",
-     "NAIMA ESTRELLA FOR KIKO KOSTADINOV @ PFW SS27 / LIA MARIE FOR SACAI @ PFW SS27 / MALIN RUDNICK FOR JEAN PAUL GAULTIER @ PFW SS27",
-     "LIA MARIE FOR SACAI @ PFW SS27 / MALIN RUDNICK FOR JEAN PAUL GAULTIER @ PFW SS27 / MALIN RUDNICK FOR SACAI @ PFW SS27",
-     "MALIN RUDNICK FOR JEAN PAUL GAULTIER @ PFW SS27 / MALIN RUDNICK FOR SACAI @ PFW SS27 / LIA MARIE FOR VICTORIA BECKHAM @ PFW SS27",
-     "MALIN RUDNICK FOR SACAI @ PFW SS27 / LIA MARIE FOR VICTORIA BECKHAM @ PFW SS27 / LILLY BAUMEISTER FOR YOHJI YAMAMOTO @ PFW SS27",
-     "LIA MARIE FOR VICTORIA BECKHAM @ PFW SS27 / LILLY BAUMEISTER FOR YOHJI YAMAMOTO @ PFW SS27 / MALIN RUDNICK FOR VICTORIA BECKHAM @ PFW SS27",
-     "LILLY BAUMEISTER FOR YOHJI YAMAMOTO @ PFW SS27 / MALIN RUDNICK FOR VICTORIA BECKHAM @ PFW SS27 / MALIN RUDNICK FOR VALENTINO @ PFW SS27",
-     "MALIN RUDNICK FOR VICTORIA BECKHAM @ PFW SS27 / MALIN RUDNICK FOR VALENTINO @ PFW SS27 / MALIN RUDNICK FOR BALENCIAGA @ PFW SS27",
-     "MALIN RUDNICK FOR VALENTINO @ PFW SS27 / MALIN RUDNICK FOR BALENCIAGA @ PFW SS27 / LIA MARIE FOR VALENTINO @ PFW SS27",
-     "MALIN RUDNICK FOR BALENCIAGA @ PFW SS27 / LIA MARIE FOR VALENTINO @ PFW SS27 / MALIN RUDNICK FOR LOEWE @ PFW SS27",
-     "LIA MARIE FOR VALENTINO @ PFW SS27 / MALIN RUDNICK FOR LOEWE @ PFW SS27 / CLARA HEITKAMP FOR ELIE SAAB @ PFW SS27",
-     "MALIN RUDNICK FOR LOEWE @ PFW SS27 / CLARA HEITKAMP FOR ELIE SAAB @ PFW SS27 / LIA MARIE FOR HERMÈS @ PFW SS27",
-     "CLARA HEITKAMP FOR ELIE SAAB @ PFW SS27 / LIA MARIE FOR HERMÈS @ PFW SS27 / MALIN RUDNICK FOR ANN DEMEULEMEESTER @ PFW SS27",
-     "LIA MARIE FOR HERMÈS @ PFW SS27 / MALIN RUDNICK FOR ANN DEMEULEMEESTER @ PFW SS27 / HELENE RUYS FOR RICK OWENS @ PFW SS27",
-     "MALIN RUDNICK FOR ANN DEMEULEMEESTER @ PFW SS27 / HELENE RUYS FOR RICK OWENS @ PFW SS27 / MALIN RUDNICK FOR SCHIAPARELLI @ PFW SS27",
-     "HELENE RUYS FOR RICK OWENS @ PFW SS27 / MALIN RUDNICK FOR SCHIAPARELLI @ PFW SS27 / MALIN RUDNICK FOR THE ROW @ PFW SS27"
-    ]
-   },
-   "https://www.modelwerk.de/page/female.html": {
-    "emails": [],
-    "berlin_adresse": [],
-    "kategorien": [
-     "curve",
-     "men",
-     "women"
-    ],
-    "stellen": [
-     "MODELWERK / MODELWERK Modelagentur / WOMEN",
-     "ACADEMY / APPLY / ABOUT",
-     "NAME: / HEIGHT CM: - / BUST CM: -"
-    ]
-   },
-   "https://www.modelwerk.de/page/apply.html": {
-    "emails": [],
-    "berlin_adresse": [],
-    "kategorien": [
-     "curve",
-     "frauen",
-     "men",
-     "männer",
-     "werbung",
-     "women"
-    ],
-    "stellen": [
-     "MODELWERK / MODELWERK Modelagentur / WOMEN",
-     "ACADEMY / APPLY / ABOUT",
-     "Deine Fotos müssen nicht professionell sein, doch solltest du auf folgende Richtlinien achten: / Bitte wähle einen neutralen Hintergrund, trage möglichst kein Make-Up, fotografiere bei gleichmäßigem Licht / und vermeide Schattenbildung.",
-     "und vermeide Schattenbildung. / Trage eine eng anliegende, trendige Hose, ein enges Top und Highheels (bitte keine Kleider/Röcke). / CLOSE-UP",
-     "Die Haare sollten natürlich gestylt sein. Bitte kein Gel oder sonstiges verwenden. / Trage eine schmal geschnittene, trendige Hose, ein körperbetontes Top und neutrale Schuhe. / CLOSE-UP",
-     "Telefon / Email / Instagram",
-     "TikTok / Ich bewerbe mich als: / Model",
-     "Creator / Ich wurde von einem MODELWERK-Mitarbeiter oder von einem anderen Scout angesprochen. / Ich bin durch Social Media auf MODELWERK aufmerksam geworden.",
-     "Ich möchte den MODELWERK Community Newsletter erhalten. / Ich stimme zu, dass die MODELWERK Modelagentur GmbH meine Daten zur Weiterverarbeitung / sowie für weitere geschäftliche Zwecke zeitlich und räumlich unbefristet nutzt.",
-     "divers / Alter / Frauen ab 14, Männer ab 16,",
-     "Curves ab 14, Icons ab 35 / Größe / min: Frauen: 170cm, Männer: 183cm, Creator: jede Größe",
-     "Größe / min: Frauen: 170cm, Männer: 183cm, Creator: jede Größe / Augen",
-     "WICHTIGER HINWEIS / MODELWERK liegt deine Sicherheit sehr am Herzen. Wir sind eine professionelle, transparent agierende Agentur. / Wir möchten darauf hinweisen, dass es Personen geben kann, die vortäuschen ein Mitarbeiter oder \"Scout\" von MODELWERK zu sein.",
-     "MODELWERK liegt deine Sicherheit sehr am Herzen. Wir sind eine professionelle, transparent agierende Agentur. / Wir möchten darauf hinweisen, dass es Personen geben kann, die vortäuschen ein Mitarbeiter oder \"Scout\" von MODELWERK zu sein. / MODELWERK wird dich weder auffordern, Fotos von dir in Unte",
-     "wende dich bitte direkt an uns unter der Rufnummer 040 88 30 73 - 0. / BEWERBUNG ABSCHICKEN / (max. 12MB total)",
-     "NAME: / HEIGHT CM: - / BUST CM: -"
-    ]
-   },
-   "https://www.modelwerk.de/page/general.html": {
-    "emails": [
-     "arthur.smith@modelwerk.de",
-     "benjamin.scharf@modelwerk.de",
-     "claudia.midolo@modelwerk.de",
-     "finance@modelwerk.de",
-     "john.roggendorf@modelwerk.de",
-     "meilyn.bahr@modelwerk.de",
-     "simon.hempel@modelwerk.de",
-     "sylvia-paula.weber@modelwerk.de",
-     "visa@modelwerk.de"
-    ],
-    "berlin_adresse": [],
-    "kategorien": [
-     "commercial",
-     "curve",
-     "men",
-     "talent",
-     "women"
-    ],
-    "stellen": [
-     "MODELWERK / MODELWERK Modelagentur / WOMEN",
-     "ACADEMY / APPLY / ABOUT",
-     "EN / Die MODELWERK Modelagentur GmbH wurde 1995 von Claudia Midolo in Hamburg gegründet und ist die führende Talententdeckungs- und Managementagentur in Deutschland. / Durch Karrieren z.B. von Antonia Wesseloh, Esther Heesch oder Toni Garrn sind wir international bekannt und in Fachkreisen anerkannt",
-     "MODELWERK / MODELAGENTUR GMBH / Rothenbaumchaussee 1",
-     "GESCHÄFTSFÜHRUNG / Claudia Midolo, claudia.midolo@modelwerk.de / WOMEN'S DIVISION",
-     "WOMEN'S DIVISION / Claudia Midolo, claudia.midolo@modelwerk.de / MEN'S DIVISION",
-     "MEN'S DIVISION / Meilyn Bahr, meilyn.bahr@modelwerk.de / TALENT & SOCIAL MEDIA",
-     "TALENT & SOCIAL MEDIA / Sylvia Weber, sylvia-paula.weber@modelwerk.de / DEVELOPMENT & SCOUTING",
-     "Sylvia Weber, sylvia-paula.weber@modelwerk.de / DEVELOPMENT & SCOUTING / Claudia Midolo, claudia.midolo@modelwerk.de",
-     "DEVELOPMENT & SCOUTING / Claudia Midolo, claudia.midolo@modelwerk.de / John Roggendorf, john.roggendorf@modelwerk.de",
-     "Claudia Midolo, claudia.midolo@modelwerk.de / John Roggendorf, john.roggendorf@modelwerk.de / ART DEPARTMENT",
-     "ART DEPARTMENT / Simon Hempel, simon.hempel@modelwerk.de / PHOTOGRAPHY",
-     "PHOTOGRAPHY / Arthur Smith, arthur.smith@modelwerk.de / VISA",
-     "VISA / Thomas Geldschläger, visa@modelwerk.de / FINANCE/IT & HRM/LEGAL",
-     "FINANCE/IT & HRM/LEGAL / Benjamin Scharf, benjamin.scharf@modelwerk.de / Finance, finance@modelwerk.de",
-     "Benjamin Scharf, benjamin.scharf@modelwerk.de / Finance, finance@modelwerk.de / IMPRESSUM",
-     "GESCHÄFTSFÜHRUNG / Claudia Midolo, claudia.midolo@modelwerk.de / REGISTERRECHT/REGISTERNUMMER",
-     "NAME: / HEIGHT CM: - / BUST CM: -"
-    ]
-   }
-  }
- },
- "Spin Model Management": {
-  "start": "https://www.spin-models.com",
-  "fehler": "HTTPSConnectionPool(host='www.spin-models.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionErr"
- },
- "Generation Models": {
-  "start": "https://www.generation-models.de",
-  "fehler": "HTTPSConnectionPool(host='www.generation-models.de', port=443): Max retries exceeded with url: / (Caused by NameResoluti"
- },
- "Nova Models": {
-  "start": "https://www.novamodels.de",
-  "status": 200,
-  "final": "https://www.novamodels.de/",
-  "titel": "",
-  "beschreibung": "",
+  "final": "https://www.megamodelagency.com/",
+  "titel": "Mega Model Agency - Ted Linow, Modelagentur in Hamburg",
+  "beschreibung": "Mega Model Agency - Ted Linow, Modelagentur in Hamburg, Internationale Topagentur!",
   "seiten": {
    "start": {
     "emails": [],
     "berlin_adresse": [],
     "kategorien": [],
-    "stellen": []
+    "stellen": [
+     "Mega Model Agency - Ted Linow, Modelagentur in Hamburg / Welcome to Mega Model Agency",
+     "Mega Model Agency - Ted Linow, Modelagentur in Hamburg / Welcome to Mega Model Agency / Our Models",
+     "Contact | Standard Terms & Conditions | Privacy Policy | Imprint / © Mega Model Agency / Mediaslide model agency software",
+     "© Mega Model Agency / Mediaslide model agency software"
+    ]
+   },
+   "https://www.megamodelagency.com/contact": {
+    "emails": [
+     "basti@megamodelagency.com",
+     "basti@megamodelagency.com\\",
+     "info@megamodelagency.com",
+     "info@megamodelagency.com\\",
+     "yve@megamodelagency.com",
+     "yve@megamodelagency.com\\"
+    ],
+    "berlin_adresse": [],
+    "kategorien": [
+     "men",
+     "women"
+    ],
+    "stellen": [
+     "Contact - Mega Model Agency / HOME Women",
+     "Curvy / Apply / ARTIST Contact Mega Model Agency",
+     "Apply / ARTIST Contact Mega Model Agency / MEGA MODEL AGENCY GmbH",
+     "ARTIST Contact Mega Model Agency / MEGA MODEL AGENCY GmbH / Hamburg, Germany",
+     "T +49 40 469 913 35 / info@megamodelagency.com / Management",
+     "info@megamodelagency.com / Management / Ted Linow",
+     "Booker / yve@megamodelagency.com / Bastian Döcke",
+     "Booker / basti@megamodelagency.com / Instagram",
+     "Contact | Standard Terms & Conditions | Privacy Policy | Imprint / © Mega Model Agency / Mediaslide model agency software",
+     "© Mega Model Agency / Mediaslide model agency software"
+    ]
+   },
+   "https://www.megamodelagency.com/impressum": {
+    "emails": [
+     "men@megamodelagency.com",
+     "men@megamodelagency.com\\",
+     "women@megamodelagency.com",
+     "women@megamodelagency.com\\"
+    ],
+    "berlin_adresse": [],
+    "kategorien": [
+     "men",
+     "women"
+    ],
+    "stellen": [
+     "Imprint - Mega Model Agency / HOME Women",
+     "Curvy / Apply / ARTIST Impressum",
+     "Company Details / MEGA Model Agency GmbH / Eppendorfer Weg 248",
+     "Handelsregister: Amtsgericht Hamburg, HRB 47858 / women@megamodelagency.com / men@megamodelagency.com",
+     "women@megamodelagency.com / men@megamodelagency.com / Inhaber:",
+     "Contact | Standard Terms & Conditions | Privacy Policy | Imprint / © Mega Model Agency / Mediaslide model agency software",
+     "© Mega Model Agency / Mediaslide model agency software"
+    ]
    }
   }
  },
- "Wiener Models": {
-  "start": "https://www.wiener-models.com",
-  "fehler": "HTTPSConnectionPool(host='www.wiener-models.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionE"
- },
- "Brodbeck Models": {
-  "start": "https://www.brodbeck-models.de",
-  "fehler": "HTTPSConnectionPool(host='www.brodbeck-models.de', port=443): Max retries exceeded with url: / (Caused by NameResolution"
- },
- "Silver Models": {
-  "start": "https://www.silvermodels.de",
-  "fehler": "HTTPSConnectionPool(host='www.silvermodels.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError"
- },
- "Best Ager Models": {
-  "start": "https://www.bestagermodels.de",
-  "fehler": "HTTPSConnectionPool(host='www.bestagermodels.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLErr"
- },
- "Mature Models": {
-  "start": "https://www.maturemodels.de",
-  "fehler": "HTTPSConnectionPool(host='www.maturemodels.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionErr"
- },
- "Typen Agentur": {
-  "start": "https://www.typen-agentur.de",
-  "fehler": "HTTPSConnectionPool(host='www.typen-agentur.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionEr"
- },
- "Character Models Berlin": {
-  "start": "https://www.charactermodels.de",
-  "fehler": "HTTPSConnectionPool(host='www.charactermodels.de', port=443): Max retries exceeded with url: / (Caused by NameResolution"
- },
- "Gesichter": {
-  "start": "https://www.gesichter.de",
-  "fehler": "HTTPSConnectionPool(host='www.gesichter.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1,"
- },
- "Faces Agency": {
-  "start": "https://www.faces-agency.de",
-  "fehler": "HTTPSConnectionPool(host='www.faces-agency.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionErr"
- },
- "Commercial Faces": {
-  "start": "https://www.commercialfaces.de",
-  "fehler": "HTTPSConnectionPool(host='www.commercialfaces.de', port=443): Max retries exceeded with url: / (Caused by NameResolution"
- },
- "Filmgesichter": {
-  "start": "https://www.filmgesichter.de",
-  "fehler": "HTTPSConnectionPool(host='www.filmgesichter.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLErro"
- },
- "Komparsen Berlin": {
-  "start": "https://www.komparsen-berlin.de",
-  "fehler": "HTTPSConnectionPool(host='www.komparsen-berlin.de', port=443): Max retries exceeded with url: / (Caused by NewConnection"
- },
- "Agentur Komparsen": {
-  "start": "https://www.komparsenagentur.de",
-  "fehler": "HTTPSConnectionPool(host='www.komparsenagentur.de', port=443): Max retries exceeded with url: / (Caused by NameResolutio"
- },
- "Berlin Komparsen": {
-  "start": "https://www.berlinkomparsen.de",
-  "fehler": "HTTPSConnectionPool(host='www.berlinkomparsen.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEr"
- },
- "Stattpersonal": {
-  "start": "https://www.stattpersonal.de",
-  "fehler": "HTTPSConnectionPool(host='www.stattpersonal.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionEr"
- },
- "Cast Berlin": {
-  "start": "https://www.castberlin.de",
-  "fehler": "HTTPSConnectionPool(host='www.castberlin.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError"
- },
- "Casting Berlin": {
-  "start": "https://www.castingberlin.de",
-  "fehler": "HTTPSConnectionPool(host='www.castingberlin.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionEr"
- },
- "Ute Bergmann Agentur": {
-  "start": "https://www.agentur-bergmann.de",
-  "fehler": "HTTPSConnectionPool(host='www.agentur-bergmann.de', port=443): Max retries exceeded with url: / (Caused by NameResolutio"
- },
- "Agentur Lange": {
-  "start": "https://www.agentur-lange.de",
-  "fehler": "HTTPSConnectionPool(host='www.agentur-lange.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionEr"
- },
- "Fame Models": {
-  "start": "https://www.fame-models.de",
-  "fehler": "HTTPSConnectionPool(host='www.fame-models.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionErro"
- },
- "Talents Berlin": {
-  "start": "https://www.talents-berlin.de",
-  "fehler": "HTTPSConnectionPool(host='www.talents-berlin.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLErr"
- },
- "People Models": {
-  "start": "https://www.peoplemodels.de",
-  "fehler": "HTTPSConnectionPool(host='www.peoplemodels.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError"
- },
- "Uschi Models": {
-  "start": "https://www.uschi-models.de",
-  "fehler": "HTTPSConnectionPool(host='www.uschi-models.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionErr"
- },
- "Sprecheragentur Stimmgerecht": {
+ "Stimmgerecht": {
   "start": "https://www.stimmgerecht.de",
   "status": 200,
   "final": "https://www.stimmgerecht.de/",
@@ -1605,21 +1147,5 @@
     ]
    }
   }
- },
- "Sprecherdienst": {
-  "start": "https://www.sprecherdienst.de",
-  "fehler": "robots.txt verbietet"
- },
- "Sprecheragentur Berlin": {
-  "start": "https://www.sprecheragentur-berlin.de",
-  "fehler": "HTTPSConnectionPool(host='www.sprecheragentur-berlin.de', port=443): Max retries exceeded with url: / (Caused by NameRes"
- },
- "Moderatorenagentur": {
-  "start": "https://www.moderatorenagentur.de",
-  "fehler": "HTTPSConnectionPool(host='www.moderatorenagentur.de', port=443): Max retries exceeded with url: / (Caused by NewConnecti"
- },
- "Moderatoren Agentur Berlin": {
-  "start": "https://www.moderatoren-agentur.de",
-  "fehler": "HTTPSConnectionPool(host='www.moderatoren-agentur.de', port=443): Max retries exceeded with url: / (Caused by NewConnect"
  }
 }
