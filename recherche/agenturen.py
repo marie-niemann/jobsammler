@@ -87,12 +87,18 @@ out tags center;"""
 
 def from_osm():
     """Agenturen in Berlin aus OpenStreetMap (offizielle Overpass-Schnittstelle), nur mit Website."""
-    try:
-        r = S.post(OVERPASS, data={"data": QUERY}, timeout=120)
-        r.raise_for_status()
-        els = r.json().get("elements", [])
-    except Exception as exc:  # noqa: BLE001
-        print("Overpass fehlgeschlagen:", exc)
+    els = None
+    hdr = {"User-Agent": "jobsammler/1.0 (einmalige private Abfrage; github.com/marie-niemann/jobsammler)", "Accept": "*/*"}
+    for server in (OVERPASS, "https://overpass.kumi.systems/api/interpreter", "https://overpass.private.coffee/api/interpreter"):
+        try:
+            r = requests.post(server, data={"data": QUERY}, headers=hdr, timeout=120)
+            r.raise_for_status()
+            els = r.json().get("elements", [])
+            print("Overpass ok:", server, len(els))
+            break
+        except Exception as exc:  # noqa: BLE001
+            print("Overpass fehlgeschlagen:", server, exc)
+    if els is None:
         return [], []
     found, raw = [], []
     for e in els:
