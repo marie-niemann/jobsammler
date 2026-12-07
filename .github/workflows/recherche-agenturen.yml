@@ -1,0 +1,29 @@
+name: Recherche Agenturen (einmalig)
+
+on:
+  push:
+    paths:
+      - "recherche/agenturen.py"
+      - "recherche/agenturen.yaml"
+
+permissions:
+  contents: write
+
+jobs:
+  recherche:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests PyYAML
+      - run: python recherche/agenturen.py
+      - name: Ergebnis speichern
+        run: |
+          git config user.name "jobsammler-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add recherche/agenturen_ergebnis.json
+          git commit -m "Recherche Agenturen" || echo "nichts neu"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
