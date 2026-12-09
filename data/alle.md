@@ -1,6 +1,6 @@
 # Alle offenen Stellen (15)
 
-Stand: 08.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
+Stand: 09.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
 
 **Rollen:** [Moderation & Host vor der Kamera (5)](#moderation--host-vor-der-kamera-5) · [Castings, Werbung & Model (2)](#castings-werbung--model-2) · [Musik & Performance (1)](#musik--performance-1) · [Radio & Stimme (2)](#radio--stimme-2) · [Shows & Formate entwickeln (2)](#shows--formate-entwickeln-2) · [Leitung Redaktion / Show (3)](#leitung-redaktion--show-3)
 
@@ -42,7 +42,7 @@ Stand: 08.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.m
 - **[Redaktionelle freie Mitarbeit (w/m/d) für Bayern 3 Morningshow & Tagesprogramm](https://jobs.br.de/Vacancies/1470/Description/1)**  
   BR · München · Befristung: befristet
   <sub>Quelle: BR · gefunden am 2026-12-02</sub>
-- **[Redaktionelle Mitarbeit (w/m/d) für Bayern 3 Morningshow & Tagesprogramm](https://www.newsroom.de/jobs/aktuelle-jobs/film-tv-radio-10/redaktionelle-mitarbeit-wmd-fuer-bayern-3-morningshow-tagesprogramm-572754/)** 🆕  
+- **[Redaktionelle Mitarbeit (w/m/d) für Bayern 3 Morningshow & Tagesprogramm](https://www.newsroom.de/jobs/aktuelle-jobs/film-tv-radio-10/redaktionelle-mitarbeit-wmd-fuer-bayern-3-morningshow-tagesprogramm-572754/)**  
   newsroom.de · München
   <sub>Quelle: newsroom.de · veröffentlicht 2026-12-03 · gefunden am 2026-12-08</sub>
 

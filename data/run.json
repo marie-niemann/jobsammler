@@ -1,9 +1,9 @@
 {
- "datum": "2026-12-08",
- "gestartet": "2026-12-08T06:16:57+01:00",
- "dauerSekunden": 104,
+ "datum": "2026-12-09",
+ "gestartet": "2026-12-09T06:47:14+01:00",
+ "dauerSekunden": 106,
  "offen": 15,
- "neuHeute": 1,
+ "neuHeute": 0,
  "geschlossenHeute": 0,
  "geschlossenInDatei": 19,
  "offenProQuelle": {
@@ -61,9 +61,9 @@
      "gesamt": 1000,
      "passend": 3,
      "beispiele": [
-      "Produktmanager (m/w/d) | newsroom.de | Bielefeld",
-      "Redakteur Wirtschaft (m/w/d) | newsroom.de | Frankfurt",
-      "Redakteur Politik (m/w/d) | newsroom.de | Berlin"
+      "Marketing Assistant - Brand (m/w/d) | newsroom.de | Köln",
+      "Praktikum - Supply Management, Supplier Sustainability & Analytics (d/m/w) | newsroom.de | Bühl",
+      "Referent externe Unternehmenskommunikation (m/w/d) befristet für 2 Jahre | newsroom.de | Osnabrück"
      ]
     },
     "RADIOSZENE": {
@@ -76,21 +76,21 @@
      ]
     },
     "DWDL.de": {
-     "gesamt": 86,
+     "gesamt": 85,
      "passend": 2,
      "beispiele": [
       "Wissenschaftsredakteur:in Online (all gender) | btf GmbH bildundtonfabrik | Köln",
       "Leitung Standortentwicklung (m/w/d) | nordmedia - Film- und Mediengesellschaft Niedersachsen/Bremen mbH | Hannover",
-      "Sales & Partnership Manager - Social Media (m/w/d) | spin tv, special interest GmbH | Köln, remote"
+      "Programmliche Referent:in der Geschäftsführung (m/w/d) | ARD Degeto Film GmbH | Frankfurt am Main"
      ]
     },
     "rbb": {
      "gesamt": 31,
      "passend": 0,
      "beispiele": [
-      "Studentische Aushilfe in freier Mitarbeit für die Abteilung Versorgungstechnik (Bereich Gebäudetechnik) | rbb | Berlin",
-      "ORGANISATIONSENTWICKLER*IN | rbb | Berlin",
-      "Studentische Aushilfe in freier Mitarbeit | rbb | Berlin"
+      "Studentische Aushilfen in freier Mitarbeit | rbb | Potsdam",
+      "Ausbildung zur/zum Kauffrau/-mann für Büromanagement | rbb | Ausbildung",
+      "Studentische Aushilfe in freier Mitarbeit für die Abteilung Versorgungstechnik (Bereich Gebäudetechnik) | rbb | Berlin"
      ]
     },
     "NDR": {
@@ -103,7 +103,7 @@
      ]
     },
     "BR": {
-     "gesamt": 30,
+     "gesamt": 27,
      "passend": 1,
      "beispiele": [
       "Assistenz (w/m/d) in der Redaktion BR24 Video mit Schwerpunkt Abendschau | BR | München - Freimann",
@@ -112,12 +112,12 @@
      ]
     },
     "ZDF": {
-     "gesamt": 20,
+     "gesamt": 21,
      "passend": 0,
      "beispiele": [
-      "Elektrotechniker*in | ZDF | Berlin",
-      "Sachbearbeiter*in (Controlling für Gebäudemanagement) | ZDF | Mainz",
-      "Wahlstation Justitiariat (01/2027 - 12/2027) | ZDF | Mainz"
+      "Wahlstation Urheberrecht (09/2026 - 12/2027) | ZDF | Mainz",
+      "Werkstudent*in (Red. NANO) | ZDF | Mainz",
+      "Elektrotechniker*in | ZDF | Berlin"
      ]
     },
     "ZDF Digital": {
@@ -223,22 +223,22 @@
      "gesamt": 38,
      "passend": 0,
      "beispiele": [
-      "Sales Manager - New Business (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
-      "Partner Manager (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
-      "Praktikum Produktionsplanung TV (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802"
+      "Senior Sales Manager (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | ",
+      "Werkstudent Regulatory Affairs, External and Governmental Relations (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
+      "Sales Manager - New Business (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802"
      ]
     },
     "RTL Deutschland": {
-     "gesamt": 39,
+     "gesamt": 40,
      "passend": 0,
      "beispiele": [
       "Mediengestalter Bild und Ton (w/m/d) Hauptschaltraum auf Tagessatzbasis | RTL Deutschland | Köln, Picassoplatz 1, Germany",
       "Internship in Group Systems Services (GSS) - Support processes & Tasks Automation (m/f) | RTL Deutschland | Luxembourg, 43, Boulevard Pierre Frieden, Luxembourg",
-      "Praktikum Marketing und Commercial Insights | RTL Deutschland | Unterföhring, Medienallee 26, Germany"
+      "Werkstudent Finance Data und Process Management (m/w/d) | RTL Deutschland | Unterföhring, Medienallee 26, Germany"
      ]
     },
     "UFA (mit UFA Show & Factual)": {
-     "gesamt": 7,
+     "gesamt": 8,
      "passend": 0,
      "beispiele": [
       "Ausbildung Mediengestaltende Bild & Ton (all genders) | UFA Serial Drama | Potsdam",
@@ -247,7 +247,7 @@
      ]
     },
     "Banijay Germany (mit Brainpool, Good Times)": {
-     "gesamt": 24,
+     "gesamt": 21,
      "passend": 0,
      "beispiele": [
       "Marketing Manager:in (w/m/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
@@ -292,28 +292,27 @@
     }
    },
    "aussortiert": {
-    "titel passt zu keiner rolle": 991,
+    "titel passt zu keiner rolle": 987,
+    "ausgeschlossen (Titel: praktik)": 190,
+    "ausgeschlossen (Titel: ausbildung)": 52,
+    "ausgeschlossen (Titel: trainee)": 9,
     "ausgeschlossen (Titel: online-marketing)": 4,
-    "ausgeschlossen (Titel: praktik)": 191,
     "ausgeschlossen (Titel: volontär)": 20,
-    "ausgeschlossen (Titel: volontariat)": 11,
+    "ausgeschlossen (Titel: volontariat)": 10,
     "ausgeschlossen (Titel: online marketing)": 27,
-    "ausgeschlossen (Titel: werkstudent)": 25,
+    "ausgeschlossen (Titel: werkstudent)": 28,
     "ausgeschlossen (Titel: social-media-manager)": 1,
-    "ausgeschlossen (Titel: ausbildung)": 51,
     "ausgeschlossen (Titel: social media manager)": 17,
     "ort passt nicht": 8,
     "ausgeschlossen (Titel: content marketing)": 1,
-    "ausgeschlossen (Titel: performance marketing)": 13,
-    "ausgeschlossen (Titel: trainee)": 8,
+    "ausgeschlossen (Titel: performance marketing)": 12,
     "ausgeschlossen (Titel: azubi)": 1,
     "ausgeschlossen (Titel: working student)": 2,
     "ausgeschlossen (Titel: influencer marketing)": 3,
     "ausgeschlossen (Titel: social media marketing)": 1,
-    "ausgeschlossen (Titel: content-marketing)": 1,
     "älter als 60 Tage": 37,
     "ausgeschlossen (Titel: auszubildende)": 1,
-    "ausgeschlossen (Titel: studentische)": 10,
+    "ausgeschlossen (Titel: studentische)": 9,
     "ausgeschlossen (Titel: wahlstation)": 7,
     "ausgeschlossen (Titel: initiativbewerbung)": 9,
     "ausgeschlossen (Titel: referendar)": 4,
@@ -324,11 +323,11 @@
   },
   "arbeitsagentur": {
    "stellen": 5,
-   "gefunden": 803,
+   "gefunden": 800,
    "aufrufe": 76,
    "aussortiert": {
-    "titel passt zu keiner rolle oder ausgeschlossen": 644,
-    "ausgeschlossen (Beruf: ingenieur)": 71,
+    "titel passt zu keiner rolle oder ausgeschlossen": 643,
+    "ausgeschlossen (Beruf: ingenieur)": 68,
     "ausgeschlossen (Beruf: helfer)": 37,
     "ausgeschlossen (Beruf: schausteller)": 2,
     "ausgeschlossen (Beruf: hausmeister)": 4,
@@ -336,8 +335,8 @@
     "ausgeschlossen (Beruf: barmeister)": 1,
     "minijob": 3,
     "ausgeschlossen (Beruf: fmea)": 2,
-    "ausgeschlossen (Beruf: verkäufer)": 8,
-    "ausgeschlossen (Beruf: informatiker)": 17,
+    "ausgeschlossen (Beruf: verkäufer)": 10,
+    "ausgeschlossen (Beruf: informatiker)": 16,
     "ort passt nicht": 4,
     "ausgeschlossen (Beruf: kundendienstberater)": 2
    }
