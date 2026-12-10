@@ -253,6 +253,64 @@ Stift ✏️ klicken, `[ ]` durch `[x]` ersetzen und das Datum eintragen, dann *
 
 ---
 
+## 5. Model- & Werbeagenturen
+
+Stand: 07.12.2026, geprüft auf den offiziellen Websites.
+
+**Vorher lesen:**
+- **Seriöse Agenturen verlangen kein Geld vorab**: keine Aufnahmegebühr, keine Pflicht-Fotoshootings, keine Sedcard, die du
+  bei ihnen kaufen musst. Geld verdienen sie erst, wenn sie dich vermitteln (Provision).
+- **Bewerbung:** 3–5 natürliche Fotos bei Tageslicht, wenig Make-up (Porträt, Halbprofil, Ganzkörper), dazu Alter, Größe,
+  Konfektion und Wohnort. Bei Commercial-Agenturen ist dein **Showreel-Link** ein großes Plus.
+- Viele Agenturen melden sich **nur bei Interesse**. Keine Antwort heißt nicht „nie“: nach ein paar Monaten mit neuen
+  Fotos noch einmal probieren ist normal.
+- Sprich das mit deiner **Managementagentur** ab: Manche Verträge regeln, wer dich für Werbung vermittelt.
+
+### Seeds Management · Berlin (Prenzlauer Berg) ⭐ passt am besten
+- **Was:** Modelagentur seit 1999, laut Website auch **Commercial, Charakterköpfe, Schauspiel, TV und Werbung**
+- **Bewerbung:** Online-Formular „Apply“ auf der Website oder per E-Mail an seeds@seedsmanagement.de.
+  Laut Agentur werden nur erfolgreiche Bewerbungen beantwortet, persönliches Vorbeikommen ist nicht möglich.
+- **Adresse:** Husemannstr. 9, 10435 Berlin · Tel. 030 44 01 34 0
+- **Quelle:** https://www.seeds.de/apply/de/ · https://www.seeds.de/contact/
+- [ ] beworben am: ____
+
+### M4 Models · Hamburg und Berlin
+- **Was:** Modelagentur mit Büro in Berlin, laut Website auch **TV, Werbung und Curve**
+- **Bewerbung:** über „Bewerbung“ auf der Website · Kontakt Frauen laut Website: Catherine Versemann (catherine@m4models.de)
+- **Telefon Berlin:** 030 616 606-6
+- **Quelle:** https://www.m4models.de/page/kontakt
+- [ ] beworben am: ____
+
+### Iconic Management · Berlin (Wilmersdorf)
+- **Was:** Modelagentur für Models, Talente und Influencer
+- **Bewerbung:** über „Apply“ auf der Website · allgemein: info@iconicmanagement.com
+- **Adresse:** Meinekestraße 26, 10719 Berlin
+- **Hinweis der Agentur:** Wer sich als Iconic ausgibt, vorher prüfen, bei Zweifeln an safety@iconicmanagement.com schreiben.
+- **Quelle:** https://www.iconicmanagement.com/contact/
+- [ ] beworben am: ____
+
+### Stimmgerecht (Sprecheragentur) · Berlin (Charlottenburg)
+- **Was:** Agentur für **Werbe- und Synchronsprecher:innen**, viele aus Berlin
+- **Warum du:** 10 Jahre Radio, deine Stimme ist ein eigenes Standbein, z. B. für Werbespots, Trailer und Off-Sprecher.
+- **Bewerbung:** Menüpunkt „Bewerbungen“ auf der Website (mit Stimmprobe/Demo)
+- **Adresse:** Danckelmannstraße 9, 14059 Berlin · Tel. 030 339 36 94-0
+- **Quelle:** https://www.stimmgerecht.de
+- [ ] beworben am: ____
+
+### Weitere (nicht Berlin, eher Mode)
+- **Louisa Models** (München): hat eine eigene Kategorie **„Classics“** für erfahrene Gesichter; Online-Bewerbung über
+  „Become a model“ · https://www.louisa-models.de
+- **Mega Model Agency** (Hamburg): Modelagentur mit Bereich „Curvy“; Bewerbung über „Apply“ · https://www.megamodelagency.com
+
+**Auch für Werbung nutzen:** Tröber Casting (Werbekampagnen, siehe Abschnitt 4) und Casting-Profile bei e-TALENTA und
+filmmakers (siehe QUELLEN.md). Dort suchen Werbe-Castings oft gezielt nach „echten Typen“.
+
+**Nicht gefunden:** Reine „Typen“- oder Best-Ager-Agenturen mit Sitz in Berlin ließen sich automatisch nicht bestätigen.
+Tipp: Frag deine Managementagentur und Kolleg:innen nach Empfehlungen. Agenturen, die du selbst findest, kann ich
+gern prüfen (Sitz, Bewerbungsweg, seriös?).
+
+---
+
 ## Ideen für später
 
 - **DWDL.de** und **RADIOSZENE** lesen: Dort stehen neue Formate und Senderpläne. Wer gerade ein neues Show-Format
