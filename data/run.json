@@ -1,7 +1,7 @@
 {
- "datum": "2026-12-09",
- "gestartet": "2026-12-09T06:47:14+01:00",
- "dauerSekunden": 106,
+ "datum": "2026-12-10",
+ "gestartet": "2026-12-10T06:54:22+01:00",
+ "dauerSekunden": 105,
  "offen": 15,
  "neuHeute": 0,
  "geschlossenHeute": 0,
@@ -62,26 +62,26 @@
      "passend": 3,
      "beispiele": [
       "Marketing Assistant - Brand (m/w/d) | newsroom.de | Köln",
-      "Praktikum - Supply Management, Supplier Sustainability & Analytics (d/m/w) | newsroom.de | Bühl",
-      "Referent externe Unternehmenskommunikation (m/w/d) befristet für 2 Jahre | newsroom.de | Osnabrück"
+      "Werkstudent Content und PR (m/w/d) | newsroom.de | Grabs, München",
+      "Senior Eventmanager (all genders) | newsroom.de | Hamburg"
      ]
     },
     "RADIOSZENE": {
      "gesamt": 50,
      "passend": 3,
      "beispiele": [
+      "IT-SPECIALIST (f/m/d) | Funkhaus Südtirol | ",
       "Freie/r Radiojournalist/in (m/w/d) für Thüringen: langfristiger Auftrag | RADIOSZENE | ",
-      "Radio 8 und Radio Galaxy Mittelfranken suchen Volontär*in (m/w/d) | RADIOSZENE | ",
-      "Volontär*in (m/w/d) ab Januar 2027 in Stuttgart | ENERGY | "
+      "Radio 8 und Radio Galaxy Mittelfranken suchen Volontär*in (m/w/d) | RADIOSZENE | "
      ]
     },
     "DWDL.de": {
-     "gesamt": 85,
+     "gesamt": 82,
      "passend": 2,
      "beispiele": [
-      "Wissenschaftsredakteur:in Online (all gender) | btf GmbH bildundtonfabrik | Köln",
       "Leitung Standortentwicklung (m/w/d) | nordmedia - Film- und Mediengesellschaft Niedersachsen/Bremen mbH | Hannover",
-      "Programmliche Referent:in der Geschäftsführung (m/w/d) | ARD Degeto Film GmbH | Frankfurt am Main"
+      "Programmliche Referent:in der Geschäftsführung (m/w/d) | ARD Degeto Film GmbH | Frankfurt am Main",
+      "Business Development Manager Brands & Content Creator (m/w/d) | AlwaysOn Production GmbH | Hamburg"
      ]
     },
     "rbb": {
@@ -103,7 +103,7 @@
      ]
     },
     "BR": {
-     "gesamt": 27,
+     "gesamt": 26,
      "passend": 1,
      "beispiele": [
       "Assistenz (w/m/d) in der Redaktion BR24 Video mit Schwerpunkt Abendschau | BR | München - Freimann",
@@ -112,16 +112,16 @@
      ]
     },
     "ZDF": {
-     "gesamt": 21,
+     "gesamt": 20,
      "passend": 0,
      "beispiele": [
       "Wahlstation Urheberrecht (09/2026 - 12/2027) | ZDF | Mainz",
-      "Werkstudent*in (Red. NANO) | ZDF | Mainz",
-      "Elektrotechniker*in | ZDF | Berlin"
+      "Juniorplaner*in im Repertoire-Team | ZDF | Mainz",
+      "Werkstudent*in (Red. NANO) | ZDF | Mainz"
      ]
     },
     "ZDF Digital": {
-     "gesamt": 11,
+     "gesamt": 12,
      "passend": 0,
      "beispiele": [
       "(Senior) Software Developer (m/w/d) | ZDF Digital | Mainz oder Berlin, Mobile Office",
@@ -148,12 +148,12 @@
      ]
     },
     "Radio Bremen": {
-     "gesamt": 3,
+     "gesamt": 4,
      "passend": 0,
      "beispiele": [
+      "Sekretär:in/Assistenz | Radio Bremen | Bremen",
       "Compliance-Beauftragte:r | Radio Bremen | Bremen",
-      "Journalistisches Volontariat | Radio Bremen | Bremen,, Bremerhaven",
-      "Initiativbewerbung | Radio Bremen | Bremen,, Bremerhaven"
+      "Journalistisches Volontariat | Radio Bremen | Bremen,, Bremerhaven"
      ]
     },
     "Saarländischer Rundfunk": {
@@ -229,16 +229,16 @@
      ]
     },
     "RTL Deutschland": {
-     "gesamt": 40,
+     "gesamt": 43,
      "passend": 0,
      "beispiele": [
-      "Mediengestalter Bild und Ton (w/m/d) Hauptschaltraum auf Tagessatzbasis | RTL Deutschland | Köln, Picassoplatz 1, Germany",
-      "Internship in Group Systems Services (GSS) - Support processes & Tasks Automation (m/f) | RTL Deutschland | Luxembourg, 43, Boulevard Pierre Frieden, Luxembourg",
-      "Werkstudent Finance Data und Process Management (m/w/d) | RTL Deutschland | Unterföhring, Medienallee 26, Germany"
+      "Werkstudent Treasury, Billing und Collection (m/w/d) | RTL Deutschland | Unterföhring, Medienallee 26, Germany",
+      "Werkstudent Retention Planning und Performance (m/w/d) | RTL Deutschland | Unterföhring, Medienallee 26, Germany",
+      "Internship Treasury Transformation (m/f) | RTL Deutschland | Luxembourg, 43, Boulevard Pierre Frieden, Luxembourg"
      ]
     },
     "UFA (mit UFA Show & Factual)": {
-     "gesamt": 8,
+     "gesamt": 7,
      "passend": 0,
      "beispiele": [
       "Ausbildung Mediengestaltende Bild & Ton (all genders) | UFA Serial Drama | Potsdam",
@@ -250,9 +250,9 @@
      "gesamt": 21,
      "passend": 0,
      "beispiele": [
+      "Initiativbewerbung (w/m/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
       "Marketing Manager:in (w/m/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
-      "Werkstattmitarbeiter(in)/Servicetechniker(in) im Bereich Veranstaltungstechnik (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
-      "Personaldisponent (m/w/d) in der Veranstaltungstechnik | Banijay Germany (mit Brainpool, Good Times) | Köln"
+      "Werkstattmitarbeiter(in)/Servicetechniker(in) im Bereich Veranstaltungstechnik (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Köln"
      ]
     },
     "EndemolShine Germany": {
@@ -274,10 +274,9 @@
      ]
     },
     "btf (bildundtonfabrik)": {
-     "gesamt": 3,
+     "gesamt": 2,
      "passend": 0,
      "beispiele": [
-      "Wissenschaftsredakteur:in Online (all gender) | btf (bildundtonfabrik) | Köln",
       "Praktikant:in Szenenbild (all gender) | btf (bildundtonfabrik) | Köln",
       "Ausbildung Mediengestalter:in Bild und Ton (all gender) | btf (bildundtonfabrik) | Köln"
      ]
@@ -292,15 +291,15 @@
     }
    },
    "aussortiert": {
-    "titel passt zu keiner rolle": 987,
-    "ausgeschlossen (Titel: praktik)": 190,
+    "titel passt zu keiner rolle": 983,
+    "ausgeschlossen (Titel: werkstudent)": 31,
+    "ausgeschlossen (Titel: online-marketing)": 5,
+    "ausgeschlossen (Titel: praktik)": 188,
     "ausgeschlossen (Titel: ausbildung)": 52,
     "ausgeschlossen (Titel: trainee)": 9,
-    "ausgeschlossen (Titel: online-marketing)": 4,
     "ausgeschlossen (Titel: volontär)": 20,
     "ausgeschlossen (Titel: volontariat)": 10,
     "ausgeschlossen (Titel: online marketing)": 27,
-    "ausgeschlossen (Titel: werkstudent)": 28,
     "ausgeschlossen (Titel: social-media-manager)": 1,
     "ausgeschlossen (Titel: social media manager)": 17,
     "ort passt nicht": 8,
@@ -310,9 +309,9 @@
     "ausgeschlossen (Titel: working student)": 2,
     "ausgeschlossen (Titel: influencer marketing)": 3,
     "ausgeschlossen (Titel: social media marketing)": 1,
-    "älter als 60 Tage": 37,
+    "älter als 60 Tage": 36,
+    "ausgeschlossen (Titel: studentische)": 10,
     "ausgeschlossen (Titel: auszubildende)": 1,
-    "ausgeschlossen (Titel: studentische)": 9,
     "ausgeschlossen (Titel: wahlstation)": 7,
     "ausgeschlossen (Titel: initiativbewerbung)": 9,
     "ausgeschlossen (Titel: referendar)": 4,
@@ -323,12 +322,12 @@
   },
   "arbeitsagentur": {
    "stellen": 5,
-   "gefunden": 800,
+   "gefunden": 805,
    "aufrufe": 76,
    "aussortiert": {
-    "titel passt zu keiner rolle oder ausgeschlossen": 643,
-    "ausgeschlossen (Beruf: ingenieur)": 68,
-    "ausgeschlossen (Beruf: helfer)": 37,
+    "titel passt zu keiner rolle oder ausgeschlossen": 648,
+    "ausgeschlossen (Beruf: ingenieur)": 70,
+    "ausgeschlossen (Beruf: helfer)": 36,
     "ausgeschlossen (Beruf: schausteller)": 2,
     "ausgeschlossen (Beruf: hausmeister)": 4,
     "ausgeschlossen (Beruf: animateur)": 3,
@@ -336,7 +335,7 @@
     "minijob": 3,
     "ausgeschlossen (Beruf: fmea)": 2,
     "ausgeschlossen (Beruf: verkäufer)": 10,
-    "ausgeschlossen (Beruf: informatiker)": 16,
+    "ausgeschlossen (Beruf: informatiker)": 15,
     "ort passt nicht": 4,
     "ausgeschlossen (Beruf: kundendienstberater)": 2
    }
