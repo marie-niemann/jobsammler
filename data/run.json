@@ -1,7 +1,7 @@
 {
- "datum": "2026-12-10",
- "gestartet": "2026-12-10T06:54:22+01:00",
- "dauerSekunden": 105,
+ "datum": "2026-12-11",
+ "gestartet": "2026-12-11T06:52:22+01:00",
+ "dauerSekunden": 104,
  "offen": 15,
  "neuHeute": 0,
  "geschlossenHeute": 0,
@@ -61,9 +61,9 @@
      "gesamt": 1000,
      "passend": 3,
      "beispiele": [
+      "Praktikum People & Culture (m/w/d) | newsroom.de | Augsburg, München, Ulm, Bamberg, Ingolstadt, Würzburg, Erlangen, Heidelberg, Stuttgart, Berlin, Köln, Mittweida, remote",
       "Marketing Assistant - Brand (m/w/d) | newsroom.de | Köln",
-      "Werkstudent Content und PR (m/w/d) | newsroom.de | Grabs, München",
-      "Senior Eventmanager (all genders) | newsroom.de | Hamburg"
+      "Werkstudent Content und PR (m/w/d) | newsroom.de | Grabs, München"
      ]
     },
     "RADIOSZENE": {
@@ -76,7 +76,7 @@
      ]
     },
     "DWDL.de": {
-     "gesamt": 82,
+     "gesamt": 79,
      "passend": 2,
      "beispiele": [
       "Leitung Standortentwicklung (m/w/d) | nordmedia - Film- und Mediengesellschaft Niedersachsen/Bremen mbH | Hannover",
@@ -94,16 +94,16 @@
      ]
     },
     "NDR": {
-     "gesamt": 17,
+     "gesamt": 18,
      "passend": 0,
      "beispiele": [
+      "Redaktionsassistent*in | NDR | Berlin",
       "Referent*in | NDR | Hamburg, hybrides Arbeiten möglich",
-      "Software-Lizenzmanager*in | NDR | Hamburg, hybrides Arbeiten möglich",
-      "Techniker*in Gebäude- und Energietechnik | NDR | Senderstandort Kiel-Kronshagen"
+      "Software-Lizenzmanager*in | NDR | Hamburg, hybrides Arbeiten möglich"
      ]
     },
     "BR": {
-     "gesamt": 26,
+     "gesamt": 23,
      "passend": 1,
      "beispiele": [
       "Assistenz (w/m/d) in der Redaktion BR24 Video mit Schwerpunkt Abendschau | BR | München - Freimann",
@@ -115,13 +115,13 @@
      "gesamt": 20,
      "passend": 0,
      "beispiele": [
-      "Wahlstation Urheberrecht (09/2026 - 12/2027) | ZDF | Mainz",
-      "Juniorplaner*in im Repertoire-Team | ZDF | Mainz",
-      "Werkstudent*in (Red. NANO) | ZDF | Mainz"
+      "Praktikant*in Redaktion Kultur Berlin (08/2027 - 11/2027) | ZDF | Berlin",
+      "Praktikum Redaktion auslandsjournal (02/2027 - 07/2027) | ZDF | Mainz",
+      "Werkstudent*in Berlin (AID) | ZDF | Berlin"
      ]
     },
     "ZDF Digital": {
-     "gesamt": 12,
+     "gesamt": 13,
      "passend": 0,
      "beispiele": [
       "(Senior) Software Developer (m/w/d) | ZDF Digital | Mainz oder Berlin, Mobile Office",
@@ -139,12 +139,12 @@
      ]
     },
     "Deutschlandradio": {
-     "gesamt": 4,
+     "gesamt": 3,
      "passend": 0,
      "beispiele": [
-      "Studentische Hilfskraft (m/w/d) - Freienvertretung | Deutschlandradio | Köln",
       "Redakteur/in (m/w/d) | Deutschlandradio | Köln",
-      "Praktikant/in (m/w/d) in der Abteilung Dokumentation und Archive | Deutschlandradio | Berlin,, Köln"
+      "Praktikant/in (m/w/d) in der Abteilung Dokumentation und Archive | Deutschlandradio | Berlin,, Köln",
+      "Aushilfen (m/w/d) Redaktions-Assistenz, Sekretariat oder Sachbearbeitung - Funkhaus Köln oder Berlin | Deutschlandradio | Berlin,, Köln"
      ]
     },
     "Radio Bremen": {
@@ -157,12 +157,12 @@
      ]
     },
     "Saarländischer Rundfunk": {
-     "gesamt": 4,
+     "gesamt": 3,
      "passend": 0,
      "beispiele": [
-      "Full-Stack-Developer/in (m/w/d) für ARD Push | Saarländischer Rundfunk | Saarbrücken",
       "Referent/in der Personalleitung (m/w/d) | Saarländischer Rundfunk | Saarbrücken",
-      "Audioengineer (m/w/d) in der Außenübertragung | Saarländischer Rundfunk | Saarbrücken"
+      "Audioengineer (m/w/d) in der Außenübertragung | Saarländischer Rundfunk | Saarbrücken",
+      "Verwaltungsstation/Wahlstation Rechtsanwaltsstation II für Rechtsreferendarinnen/Rechtsreferendare (m/w/d) | Saarländischer Rundfunk | Saarbrücken"
      ]
     },
     "NDR Karriere-Feed": {
@@ -220,25 +220,25 @@
      ]
     },
     "ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven)": {
-     "gesamt": 38,
+     "gesamt": 37,
      "passend": 0,
      "beispiele": [
-      "Senior Sales Manager (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | ",
-      "Werkstudent Regulatory Affairs, External and Governmental Relations (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
-      "Sales Manager - New Business (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802"
+      "Praktikum Redaktion taff (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
+      "Praktikum Online Media taff (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
+      "Backend Developer - Java/Spring & SQL (m/f/d) 1 1 1 1 1 1 | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Porto, Portugal, PT"
      ]
     },
     "RTL Deutschland": {
-     "gesamt": 43,
+     "gesamt": 39,
      "passend": 0,
      "beispiele": [
-      "Werkstudent Treasury, Billing und Collection (m/w/d) | RTL Deutschland | Unterföhring, Medienallee 26, Germany",
+      "Jogi szakértő (Compliance and Governance) | RTL Deutschland | Budapest, Dózsa György út 84/A, Hungary",
       "Werkstudent Retention Planning und Performance (m/w/d) | RTL Deutschland | Unterföhring, Medienallee 26, Germany",
       "Internship Treasury Transformation (m/f) | RTL Deutschland | Luxembourg, 43, Boulevard Pierre Frieden, Luxembourg"
      ]
     },
     "UFA (mit UFA Show & Factual)": {
-     "gesamt": 7,
+     "gesamt": 5,
      "passend": 0,
      "beispiele": [
       "Ausbildung Mediengestaltende Bild & Ton (all genders) | UFA Serial Drama | Potsdam",
@@ -291,30 +291,30 @@
     }
    },
    "aussortiert": {
-    "titel passt zu keiner rolle": 983,
-    "ausgeschlossen (Titel: werkstudent)": 31,
-    "ausgeschlossen (Titel: online-marketing)": 5,
     "ausgeschlossen (Titel: praktik)": 188,
-    "ausgeschlossen (Titel: ausbildung)": 52,
+    "titel passt zu keiner rolle": 973,
+    "ausgeschlossen (Titel: werkstudent)": 33,
+    "ausgeschlossen (Titel: online-marketing)": 5,
+    "ausgeschlossen (Titel: ausbildung)": 50,
     "ausgeschlossen (Titel: trainee)": 9,
-    "ausgeschlossen (Titel: volontär)": 20,
+    "ausgeschlossen (Titel: volontär)": 19,
     "ausgeschlossen (Titel: volontariat)": 10,
     "ausgeschlossen (Titel: online marketing)": 27,
     "ausgeschlossen (Titel: social-media-manager)": 1,
     "ausgeschlossen (Titel: social media manager)": 17,
-    "ort passt nicht": 8,
+    "ort passt nicht": 7,
     "ausgeschlossen (Titel: content marketing)": 1,
     "ausgeschlossen (Titel: performance marketing)": 12,
     "ausgeschlossen (Titel: azubi)": 1,
     "ausgeschlossen (Titel: working student)": 2,
     "ausgeschlossen (Titel: influencer marketing)": 3,
     "ausgeschlossen (Titel: social media marketing)": 1,
-    "älter als 60 Tage": 36,
-    "ausgeschlossen (Titel: studentische)": 10,
+    "älter als 60 Tage": 37,
+    "ausgeschlossen (Titel: studentische)": 9,
     "ausgeschlossen (Titel: auszubildende)": 1,
     "ausgeschlossen (Titel: wahlstation)": 7,
     "ausgeschlossen (Titel: initiativbewerbung)": 9,
-    "ausgeschlossen (Titel: referendar)": 4,
+    "ausgeschlossen (Titel: referendar)": 3,
     "ausgeschlossen (Titel: aushilfe)": 1,
     "ausgeschlossen (Titel: duales studium)": 3,
     "ausgeschlossen (Titel: minijob)": 2
@@ -322,22 +322,22 @@
   },
   "arbeitsagentur": {
    "stellen": 5,
-   "gefunden": 805,
+   "gefunden": 804,
    "aufrufe": 76,
    "aussortiert": {
-    "titel passt zu keiner rolle oder ausgeschlossen": 648,
-    "ausgeschlossen (Beruf: ingenieur)": 70,
-    "ausgeschlossen (Beruf: helfer)": 36,
+    "titel passt zu keiner rolle oder ausgeschlossen": 655,
+    "ausgeschlossen (Beruf: ingenieur)": 67,
+    "ausgeschlossen (Beruf: helfer)": 30,
     "ausgeschlossen (Beruf: schausteller)": 2,
     "ausgeschlossen (Beruf: hausmeister)": 4,
     "ausgeschlossen (Beruf: animateur)": 3,
     "ausgeschlossen (Beruf: barmeister)": 1,
     "minijob": 3,
     "ausgeschlossen (Beruf: fmea)": 2,
-    "ausgeschlossen (Beruf: verkäufer)": 10,
+    "ausgeschlossen (Beruf: verkäufer)": 9,
     "ausgeschlossen (Beruf: informatiker)": 15,
     "ort passt nicht": 4,
-    "ausgeschlossen (Beruf: kundendienstberater)": 2
+    "ausgeschlossen (Beruf: kundendienstberater)": 4
    }
   }
  },
