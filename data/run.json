@@ -1,23 +1,23 @@
 {
- "datum": "2026-12-11",
- "gestartet": "2026-12-11T06:52:22+01:00",
- "dauerSekunden": 104,
- "offen": 15,
- "neuHeute": 0,
+ "datum": "2026-12-12",
+ "gestartet": "2026-12-12T06:42:34+01:00",
+ "dauerSekunden": 106,
+ "offen": 17,
+ "neuHeute": 2,
  "geschlossenHeute": 0,
  "geschlossenInDatei": 19,
  "offenProQuelle": {
   "Arbeitsagentur": 5,
+  "DWDL.de": 3,
   "newsroom.de": 3,
   "RADIOSZENE": 3,
-  "DWDL.de": 2,
-  "BR": 1,
+  "BR": 2,
   "NDR Karriere-Feed": 1
  },
  "offenProRolle": {
   "host": 5,
-  "leitung": 3,
-  "radio": 2,
+  "leitung": 4,
+  "radio": 3,
   "format": 2,
   "casting": 2,
   "musik": 1
@@ -54,16 +54,16 @@
  ],
  "quellen": {
   "firmen_und_feeds": {
-   "stellen": 10,
+   "stellen": 12,
    "aufrufe": 65,
    "pro_quelle": {
     "newsroom.de": {
      "gesamt": 1000,
      "passend": 3,
      "beispiele": [
-      "Praktikum People & Culture (m/w/d) | newsroom.de | Augsburg, München, Ulm, Bamberg, Ingolstadt, Würzburg, Erlangen, Heidelberg, Stuttgart, Berlin, Köln, Mittweida, remote",
-      "Marketing Assistant - Brand (m/w/d) | newsroom.de | Köln",
-      "Werkstudent Content und PR (m/w/d) | newsroom.de | Grabs, München"
+      "Praktikant*in Mercedes-Benz Kunden- und Wettbewerbsanalyse (Pflicht-Praktikum) | newsroom.de | Stuttgart",
+      "Vertriebsmitarbeiter (m/w/d) | newsroom.de | Baden-Württemberg",
+      "Marketing Assistant - Brand (m/w/d) | newsroom.de | Köln"
      ]
     },
     "RADIOSZENE": {
@@ -76,8 +76,8 @@
      ]
     },
     "DWDL.de": {
-     "gesamt": 79,
-     "passend": 2,
+     "gesamt": 81,
+     "passend": 3,
      "beispiele": [
       "Leitung Standortentwicklung (m/w/d) | nordmedia - Film- und Mediengesellschaft Niedersachsen/Bremen mbH | Hannover",
       "Programmliche Referent:in der Geschäftsführung (m/w/d) | ARD Degeto Film GmbH | Frankfurt am Main",
@@ -103,21 +103,21 @@
      ]
     },
     "BR": {
-     "gesamt": 23,
-     "passend": 1,
+     "gesamt": 25,
+     "passend": 2,
      "beispiele": [
-      "Assistenz (w/m/d) in der Redaktion BR24 Video mit Schwerpunkt Abendschau | BR | München - Freimann",
-      "Werkstudent (w/m/d) Bildmanagement | BR | München - Freimann",
-      "Praktikum (w/m/d) in der Redaktion BR Mainfranken | BR | Würzburg"
+      "Bauingenieur (w/m/d) Immobilienmanagement | BR | München - Freimann",
+      "Radiomoderation (w/m/d) bei Bayern 3 in freier Mitarbeit | BR | München - Freimann",
+      "Assistenz (w/m/d) in der Redaktion BR24 Video mit Schwerpunkt Abendschau | BR | München - Freimann"
      ]
     },
     "ZDF": {
-     "gesamt": 20,
+     "gesamt": 21,
      "passend": 0,
      "beispiele": [
-      "Praktikant*in Redaktion Kultur Berlin (08/2027 - 11/2027) | ZDF | Berlin",
-      "Praktikum Redaktion auslandsjournal (02/2027 - 07/2027) | ZDF | Mainz",
-      "Werkstudent*in Berlin (AID) | ZDF | Berlin"
+      "Referent*in Projektmanagement (Hauptabteilung Finanzen) | ZDF | Mainz",
+      "Wahlstation Redaktion Recht und Justiz (01/2028 - 12/2028) | ZDF | Mainz",
+      "Werkstudent*in (Personalrat in Berlin) | ZDF | Berlin"
      ]
     },
     "ZDF Digital": {
@@ -157,11 +157,10 @@
      ]
     },
     "Saarländischer Rundfunk": {
-     "gesamt": 3,
+     "gesamt": 2,
      "passend": 0,
      "beispiele": [
       "Referent/in der Personalleitung (m/w/d) | Saarländischer Rundfunk | Saarbrücken",
-      "Audioengineer (m/w/d) in der Außenübertragung | Saarländischer Rundfunk | Saarbrücken",
       "Verwaltungsstation/Wahlstation Rechtsanwaltsstation II für Rechtsreferendarinnen/Rechtsreferendare (m/w/d) | Saarländischer Rundfunk | Saarbrücken"
      ]
     },
@@ -220,25 +219,25 @@
      ]
     },
     "ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven)": {
-     "gesamt": 37,
+     "gesamt": 35,
      "passend": 0,
      "beispiele": [
-      "Praktikum Redaktion taff (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
-      "Praktikum Online Media taff (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
-      "Backend Developer - Java/Spring & SQL (m/f/d) 1 1 1 1 1 1 | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Porto, Portugal, PT"
+      "Senior Sales Manager - Podcast Network (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | ",
+      "Senior Sales Manager - News Podcast (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | ",
+      "Sales Manager Podcast - New Business (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | "
      ]
     },
     "RTL Deutschland": {
      "gesamt": 39,
      "passend": 0,
      "beispiele": [
-      "Jogi szakértő (Compliance and Governance) | RTL Deutschland | Budapest, Dózsa György út 84/A, Hungary",
-      "Werkstudent Retention Planning und Performance (m/w/d) | RTL Deutschland | Unterföhring, Medienallee 26, Germany",
-      "Internship Treasury Transformation (m/f) | RTL Deutschland | Luxembourg, 43, Boulevard Pierre Frieden, Luxembourg"
+      "Praktikant Redaktion Frankfurt (w/m/d) | RTL Deutschland | Frankfurt am Main, Solmsstraße 4, Germany",
+      "Werkstudent Video Living (w/m/d) | RTL Deutschland | Hamburg, Koreastrasse 7, Germany",
+      "Jogi szakértő (Compliance and Governance) | RTL Deutschland | Budapest, Dózsa György út 84/A, Hungary"
      ]
     },
     "UFA (mit UFA Show & Factual)": {
-     "gesamt": 5,
+     "gesamt": 6,
      "passend": 0,
      "beispiele": [
       "Ausbildung Mediengestaltende Bild & Ton (all genders) | UFA Serial Drama | Potsdam",
@@ -250,8 +249,8 @@
      "gesamt": 21,
      "passend": 0,
      "beispiele": [
-      "Initiativbewerbung (w/m/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
       "Marketing Manager:in (w/m/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
+      "Initiativbewerbung (w/m/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
       "Werkstattmitarbeiter(in)/Servicetechniker(in) im Bereich Veranstaltungstechnik (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Köln"
      ]
     },
@@ -291,28 +290,27 @@
     }
    },
    "aussortiert": {
-    "ausgeschlossen (Titel: praktik)": 188,
-    "titel passt zu keiner rolle": 973,
+    "ausgeschlossen (Titel: praktik)": 185,
+    "titel passt zu keiner rolle": 982,
+    "ort passt nicht": 9,
+    "ausgeschlossen (Titel: volontär)": 20,
     "ausgeschlossen (Titel: werkstudent)": 33,
     "ausgeschlossen (Titel: online-marketing)": 5,
     "ausgeschlossen (Titel: ausbildung)": 50,
     "ausgeschlossen (Titel: trainee)": 9,
-    "ausgeschlossen (Titel: volontär)": 19,
     "ausgeschlossen (Titel: volontariat)": 10,
-    "ausgeschlossen (Titel: online marketing)": 27,
+    "ausgeschlossen (Titel: online marketing)": 23,
     "ausgeschlossen (Titel: social-media-manager)": 1,
-    "ausgeschlossen (Titel: social media manager)": 17,
-    "ort passt nicht": 7,
+    "ausgeschlossen (Titel: social media manager)": 16,
     "ausgeschlossen (Titel: content marketing)": 1,
-    "ausgeschlossen (Titel: performance marketing)": 12,
+    "ausgeschlossen (Titel: performance marketing)": 10,
     "ausgeschlossen (Titel: azubi)": 1,
     "ausgeschlossen (Titel: working student)": 2,
-    "ausgeschlossen (Titel: influencer marketing)": 3,
+    "ausgeschlossen (Titel: influencer marketing)": 2,
     "ausgeschlossen (Titel: social media marketing)": 1,
     "älter als 60 Tage": 37,
     "ausgeschlossen (Titel: studentische)": 9,
-    "ausgeschlossen (Titel: auszubildende)": 1,
-    "ausgeschlossen (Titel: wahlstation)": 7,
+    "ausgeschlossen (Titel: wahlstation)": 8,
     "ausgeschlossen (Titel: initiativbewerbung)": 9,
     "ausgeschlossen (Titel: referendar)": 3,
     "ausgeschlossen (Titel: aushilfe)": 1,
@@ -322,14 +320,14 @@
   },
   "arbeitsagentur": {
    "stellen": 5,
-   "gefunden": 804,
+   "gefunden": 801,
    "aufrufe": 76,
    "aussortiert": {
-    "titel passt zu keiner rolle oder ausgeschlossen": 655,
-    "ausgeschlossen (Beruf: ingenieur)": 67,
-    "ausgeschlossen (Beruf: helfer)": 30,
+    "titel passt zu keiner rolle oder ausgeschlossen": 660,
+    "ausgeschlossen (Beruf: ingenieur)": 64,
+    "ausgeschlossen (Beruf: helfer)": 26,
     "ausgeschlossen (Beruf: schausteller)": 2,
-    "ausgeschlossen (Beruf: hausmeister)": 4,
+    "ausgeschlossen (Beruf: hausmeister)": 3,
     "ausgeschlossen (Beruf: animateur)": 3,
     "ausgeschlossen (Beruf: barmeister)": 1,
     "minijob": 3,

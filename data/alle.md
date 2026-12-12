@@ -1,8 +1,8 @@
-# Alle offenen Stellen (15)
+# Alle offenen Stellen (17)
 
-Stand: 11.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
+Stand: 12.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
 
-**Rollen:** [Moderation & Host vor der Kamera (5)](#moderation--host-vor-der-kamera-5) · [Castings, Werbung & Model (2)](#castings-werbung--model-2) · [Musik & Performance (1)](#musik--performance-1) · [Radio & Stimme (2)](#radio--stimme-2) · [Shows & Formate entwickeln (2)](#shows--formate-entwickeln-2) · [Leitung Redaktion / Show (3)](#leitung-redaktion--show-3)
+**Rollen:** [Moderation & Host vor der Kamera (5)](#moderation--host-vor-der-kamera-5) · [Castings, Werbung & Model (2)](#castings-werbung--model-2) · [Musik & Performance (1)](#musik--performance-1) · [Radio & Stimme (3)](#radio--stimme-3) · [Shows & Formate entwickeln (2)](#shows--formate-entwickeln-2) · [Leitung Redaktion / Show (4)](#leitung-redaktion--show-4)
 
 ## Moderation & Host vor der Kamera (5)
 
@@ -37,8 +37,11 @@ Stand: 11.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.m
   NDR Karriere-Feed · Hamburg
   <sub>Quelle: NDR Karriere-Feed · veröffentlicht 2025-06-17 · gefunden am 2026-11-14</sub>
 
-## Radio & Stimme (2)
+## Radio & Stimme (3)
 
+- **[Radiomoderation (w/m/d) bei Bayern 3 in freier Mitarbeit](https://jobs.br.de/Vacancies/1486/Description/1)** 🆕  
+  BR · München · Befristung: befristet
+  <sub>Quelle: BR · gefunden am 2026-12-12</sub>
 - **[Redaktionelle freie Mitarbeit (w/m/d) für Bayern 3 Morningshow & Tagesprogramm](https://jobs.br.de/Vacancies/1470/Description/1)**  
   BR · München · Befristung: befristet
   <sub>Quelle: BR · gefunden am 2026-12-02</sub>
@@ -55,11 +58,14 @@ Stand: 11.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.m
   FILMREIF TV GmbH · Hamburg
   <sub>Quelle: DWDL.de · gefunden am 2026-11-14</sub>
 
-## Leitung Redaktion / Show (3)
+## Leitung Redaktion / Show (4)
 
 - **[Head of Video (all genders)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208674023-S)**  
   HelloFresh SE · Berlin
   <sub>Quelle: Arbeitsagentur · veröffentlicht 2026-11-16 · gefunden am 2026-11-17</sub>
+- **[Executive Producer/in (m/w/d) Doku & Factual](https://www.dwdl.de/jobboerse/43654_constantinentertainmentgmbh.html)** 🆕  
+  Constantin Entertainment GmbH · München
+  <sub>Quelle: DWDL.de · gefunden am 2026-12-12</sub>
 - **[Chef vom Dienst (CvD) - Programmzeitschriften (m/w/d)](https://www.newsroom.de/jobs/aktuelle-jobs/journalistische-stellen-mit-leitungsfunktion-2/chef-vom-dienst-cvd-programmzeitschriften-mwd-572527/)**  
   newsroom.de · Hamburg
   <sub>Quelle: newsroom.de · veröffentlicht 2026-12-01 · gefunden am 2026-12-06</sub>

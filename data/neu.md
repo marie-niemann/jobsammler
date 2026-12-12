@@ -1,6 +1,18 @@
-# Neue Stellen vom 11.12.2026
+# Neue Stellen vom 12.12.2026
 
-Heute sind keine neuen passenden Stellen dazugekommen.
+**2 neue Stellen** (insgesamt 17 offene Stellen in [alle.md](alle.md)).
+
+## Radio & Stimme (1)
+
+- **[Radiomoderation (w/m/d) bei Bayern 3 in freier Mitarbeit](https://jobs.br.de/Vacancies/1486/Description/1)**  
+  BR · München · Befristung: befristet
+  <sub>Quelle: BR · gefunden am 2026-12-12</sub>
+
+## Leitung Redaktion / Show (1)
+
+- **[Executive Producer/in (m/w/d) Doku & Factual](https://www.dwdl.de/jobboerse/43654_constantinentertainmentgmbh.html)**  
+  Constantin Entertainment GmbH · München
+  <sub>Quelle: DWDL.de · gefunden am 2026-12-12</sub>
 
 ---
 
