@@ -1,7 +1,7 @@
 {
- "datum": "2026-12-14",
- "gestartet": "2026-12-14T07:00:27+01:00",
- "dauerSekunden": 286,
+ "datum": "2026-12-15",
+ "gestartet": "2026-12-15T06:55:16+01:00",
+ "dauerSekunden": 106,
  "offen": 17,
  "neuHeute": 0,
  "geschlossenHeute": 0,
@@ -49,15 +49,22 @@
   "ZDF Digital",
   "ZDF Karriere-Feed",
   "btf (bildundtonfabrik)",
+  "newsroom.de",
   "rbb"
  ],
  "quellen": {
   "firmen_und_feeds": {
-   "stellen": 9,
-   "aufrufe": 69,
+   "stellen": 12,
+   "aufrufe": 65,
    "pro_quelle": {
     "newsroom.de": {
-     "status": "Fehler"
+     "gesamt": 1000,
+     "passend": 3,
+     "beispiele": [
+      "HSE Manager Deutschland (m/w/d) | newsroom.de | Mendig, Hamburg, Köln, Wien",
+      "Factory Manager (m/w/d) | newsroom.de | Mendig",
+      "Senior Product Line Manager (m/w/d) | newsroom.de | Dortmund"
+     ]
     },
     "RADIOSZENE": {
      "gesamt": 50,
@@ -69,12 +76,12 @@
      ]
     },
     "DWDL.de": {
-     "gesamt": 82,
+     "gesamt": 78,
      "passend": 3,
      "beispiele": [
       "Leitung Standortentwicklung (m/w/d) | nordmedia - Film- und Mediengesellschaft Niedersachsen/Bremen mbH | Hannover",
-      "Programmliche Referent:in der Geschäftsführung (m/w/d) | ARD Degeto Film GmbH | Frankfurt am Main",
-      "Business Development Manager Brands & Content Creator (m/w/d) | AlwaysOn Production GmbH | Hamburg"
+      "Business Development Manager Brands & Content Creator (m/w/d) | AlwaysOn Production GmbH | Hamburg",
+      "Senior Sales Manager VoD (m/w/d) | ARD Plus GmbH | Köln"
      ]
     },
     "rbb": {
@@ -87,16 +94,16 @@
      ]
     },
     "NDR": {
-     "gesamt": 17,
+     "gesamt": 19,
      "passend": 0,
      "beispiele": [
-      "Redaktionsassistent*in | NDR | Berlin",
-      "Referent*in | NDR | Hamburg, hybrides Arbeiten möglich",
-      "Software-Lizenzmanager*in | NDR | Hamburg, hybrides Arbeiten möglich"
+      "Assistent*in der Schwerbehindertenvertretung | NDR | Hamburg, hybrides Arbeiten möglich",
+      "Studentische Aushilfe | NDR | Kiel",
+      "Talent Acquisition Specialist (m/w/d) | NDR | w"
      ]
     },
     "BR": {
-     "gesamt": 25,
+     "gesamt": 24,
      "passend": 2,
      "beispiele": [
       "Bauingenieur (w/m/d) Immobilienmanagement | BR | München - Freimann",
@@ -105,7 +112,7 @@
      ]
     },
     "ZDF": {
-     "gesamt": 20,
+     "gesamt": 17,
      "passend": 0,
      "beispiele": [
       "Referent*in Projektmanagement (Hauptabteilung Finanzen) | ZDF | Mainz",
@@ -114,12 +121,12 @@
      ]
     },
     "ZDF Digital": {
-     "gesamt": 13,
+     "gesamt": 12,
      "passend": 0,
      "beispiele": [
       "(Senior) Software Developer (m/w/d) | ZDF Digital | Mainz oder Berlin, Mobile Office",
-      "Content Spezialist*in Streaming Services Operations & Support (m/w/d) | ZDF Digital | Mainz, Mobile Office",
-      "Erste*r Motion Designer*in Social Media (m/w/d) | ZDF Digital | Mainz oder Berlin, Mobile Office"
+      "Community Manager*in News (m/w/d) | ZDF Digital | Mainz oder Berlin, Mobile Office",
+      "Content Spezialist*in Streaming Services Operations & Support (m/w/d) | ZDF Digital | Mainz, Mobile Office"
      ]
     },
     "Hessischer Rundfunk": {
@@ -144,8 +151,8 @@
      "gesamt": 4,
      "passend": 0,
      "beispiele": [
-      "Sekretär:in/Assistenz | Radio Bremen | Bremen",
       "Compliance-Beauftragte:r | Radio Bremen | Bremen",
+      "Sekretär:in/Assistenz | Radio Bremen | Bremen",
       "Journalistisches Volontariat | Radio Bremen | Bremen,, Bremerhaven"
      ]
     },
@@ -212,21 +219,21 @@
      ]
     },
     "ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven)": {
-     "gesamt": 35,
+     "gesamt": 32,
      "passend": 0,
      "beispiele": [
+      "Werkstudent Customer Relationship Management (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
       "Praktikum Equity Investments Team (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
-      "Sales Manager Podcast - New Business (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | ",
-      "Senior Sales Manager - Podcast Network (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | "
+      "Sales Manager Podcast - New Business (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | "
      ]
     },
     "RTL Deutschland": {
-     "gesamt": 39,
+     "gesamt": 40,
      "passend": 0,
      "beispiele": [
-      "Werkstudent Video Living (w/m/d) | RTL Deutschland | Hamburg, Koreastrasse 7, Germany",
-      "Praktikant Redaktion Frankfurt (w/m/d) | RTL Deutschland | Frankfurt am Main, Solmsstraße 4, Germany",
-      "Jogi szakértő (Compliance and Governance) | RTL Deutschland | Budapest, Dózsa György út 84/A, Hungary"
+      "Events and public relations internship – 6 months (m/f/d) | RTL Deutschland | Neuilly sur Seine, 157 Avenue Charles de Gaulle, France",
+      "Praktikum Content Management | RTL Deutschland | Köln, Picassoplatz 1, Germany",
+      "Werkstudent Video Living (w/m/d) | RTL Deutschland | Hamburg, Koreastrasse 7, Germany"
      ]
     },
     "UFA (mit UFA Show & Factual)": {
@@ -239,12 +246,12 @@
      ]
     },
     "Banijay Germany (mit Brainpool, Good Times)": {
-     "gesamt": 21,
+     "gesamt": 22,
      "passend": 0,
      "beispiele": [
+      "Teamassistenz (w/m/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
       "Sales & Business Development Manager (m/w/d) für TV- und Live-Events | Banijay Germany (mit Brainpool, Good Times) | Köln",
-      "Pflicht/-Orientierungspraktikant Redaktion (w/m/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
-      "Marketing Manager:in (w/m/d) | Banijay Germany (mit Brainpool, Good Times) | Köln"
+      "Pflicht/-Orientierungspraktikant Redaktion (w/m/d) | Banijay Germany (mit Brainpool, Good Times) | Köln"
      ]
     },
     "EndemolShine Germany": {
@@ -266,35 +273,43 @@
      ]
     },
     "btf (bildundtonfabrik)": {
-     "gesamt": 1,
+     "gesamt": 0,
      "passend": 0,
-     "beispiele": [
-      "Praktikant:in Szenenbild (all gender) | btf (bildundtonfabrik) | Köln"
-     ]
+     "beispiele": []
     },
     "ITV Studios Germany": {
-     "gesamt": 2,
+     "gesamt": 3,
      "passend": 0,
      "beispiele": [
       "Flexible Office Managament Aushilfe (all genders) als Minijob | ITV Studios Germany | Köln",
-      "Initiativbewerbung | ITV Studios Germany | Köln, Berlin Genthiner Str., Berlin Adlershof"
+      "Initiativbewerbung | ITV Studios Germany | Köln, Berlin Genthiner Str., Berlin Adlershof",
+      "Social Media Producer*in (all genders) | ITV Studios Germany | Köln"
      ]
     }
    },
    "aussortiert": {
-    "titel passt zu keiner rolle": 220,
-    "ausgeschlossen (Titel: volontär)": 10,
-    "älter als 60 Tage": 37,
-    "ausgeschlossen (Titel: praktik)": 79,
-    "ausgeschlossen (Titel: werkstudent)": 25,
-    "ausgeschlossen (Titel: studentische)": 9,
-    "ort passt nicht": 1,
-    "ausgeschlossen (Titel: ausbildung)": 17,
+    "titel passt zu keiner rolle": 970,
+    "ausgeschlossen (Titel: ausbildung)": 64,
+    "ausgeschlossen (Titel: trainee)": 12,
+    "ausgeschlossen (Titel: volontariat)": 11,
+    "ort passt nicht": 8,
+    "ausgeschlossen (Titel: content marketing)": 2,
+    "ausgeschlossen (Titel: online marketing)": 26,
+    "ausgeschlossen (Titel: werkstudent)": 28,
+    "ausgeschlossen (Titel: social media manager)": 19,
+    "ausgeschlossen (Titel: performance marketing)": 11,
+    "ausgeschlossen (Titel: praktik)": 165,
+    "ausgeschlossen (Titel: volontär)": 22,
+    "ausgeschlossen (Titel: online-marketing)": 6,
+    "ausgeschlossen (Titel: social-media-manager)": 1,
+    "ausgeschlossen (Titel: azubi)": 1,
+    "ausgeschlossen (Titel: working student)": 1,
+    "ausgeschlossen (Titel: influencer marketing)": 1,
+    "älter als 60 Tage": 38,
+    "ausgeschlossen (Titel: studentische)": 10,
     "ausgeschlossen (Titel: wahlstation)": 8,
     "ausgeschlossen (Titel: initiativbewerbung)": 9,
     "ausgeschlossen (Titel: referendar)": 3,
-    "ausgeschlossen (Titel: trainee)": 3,
-    "ausgeschlossen (Titel: volontariat)": 6,
     "ausgeschlossen (Titel: aushilfe)": 1,
     "ausgeschlossen (Titel: duales studium)": 3,
     "ausgeschlossen (Titel: minijob)": 2
@@ -302,26 +317,26 @@
   },
   "arbeitsagentur": {
    "stellen": 5,
-   "gefunden": 799,
+   "gefunden": 812,
    "aufrufe": 76,
    "aussortiert": {
-    "titel passt zu keiner rolle oder ausgeschlossen": 654,
+    "titel passt zu keiner rolle oder ausgeschlossen": 665,
     "ausgeschlossen (Beruf: ingenieur)": 66,
     "ausgeschlossen (Beruf: helfer)": 28,
-    "ausgeschlossen (Beruf: schausteller)": 1,
+    "ausgeschlossen (Beruf: schausteller)": 2,
     "ausgeschlossen (Beruf: hausmeister)": 3,
     "ausgeschlossen (Beruf: animateur)": 3,
     "ausgeschlossen (Beruf: barmeister)": 1,
     "minijob": 3,
     "ausgeschlossen (Beruf: fmea)": 2,
-    "ausgeschlossen (Beruf: verkäufer)": 10,
-    "ausgeschlossen (Beruf: informatiker)": 15,
+    "ausgeschlossen (Beruf: verkäufer)": 8,
+    "ausgeschlossen (Beruf: informatiker)": 18,
     "ort passt nicht": 4,
     "ausgeschlossen (Beruf: kundendienstberater)": 4
    }
   }
  },
  "fehler": [
-  "newsroom.de: Abruf fehlgeschlagen: HTTPSConnectionPool(host='www.newsroom.de', port=443): Max retries exceeded with url: /rss/jobs-feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.newsroom.de', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
+  "btf (bildundtonfabrik): keine einzige Stelle gelesen – Seite geändert? Bitte prüfen."
  ]
 }
