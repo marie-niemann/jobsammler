@@ -1,10 +1,10 @@
-# Alle offenen Stellen (17)
+# Alle offenen Stellen (18)
 
-Stand: 15.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
+Stand: 16.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
 
-**Rollen:** [Moderation & Host vor der Kamera (5)](#moderation--host-vor-der-kamera-5) · [Castings, Werbung & Model (2)](#castings-werbung--model-2) · [Musik & Performance (1)](#musik--performance-1) · [Radio & Stimme (3)](#radio--stimme-3) · [Shows & Formate entwickeln (2)](#shows--formate-entwickeln-2) · [Leitung Redaktion / Show (4)](#leitung-redaktion--show-4)
+**Rollen:** [Moderation & Host vor der Kamera (6)](#moderation--host-vor-der-kamera-6) · [Castings, Werbung & Model (2)](#castings-werbung--model-2) · [Musik & Performance (1)](#musik--performance-1) · [Radio & Stimme (3)](#radio--stimme-3) · [Shows & Formate entwickeln (2)](#shows--formate-entwickeln-2) · [Leitung Redaktion / Show (4)](#leitung-redaktion--show-4)
 
-## Moderation & Host vor der Kamera (5)
+## Moderation & Host vor der Kamera (6)
 
 - **[Jungmoderator/in (m/w/d) | Absolut Radio](https://www.radioszene.de/219068/antenne-deutschland-jungmoderator.html)**  
   Antenne Deutschland · München
@@ -18,6 +18,9 @@ Stand: 15.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.m
 - **[Morgenmoderator/-Redakteur (m/w/d)](https://www.radioszene.de/219215/antenne-muenster-morgenmoderator-redakteur.html)**  
   ANTENNE MÜNSTER · Ort unbekannt
   <sub>Quelle: RADIOSZENE · veröffentlicht 2026-11-13 · gefunden am 2026-11-14 · ⚠️ Ort prüfen</sub>
+- **[Spielleiter:in / Game Master (m/w/d) – Teilzeit 20 Std./Woche](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003802504-S)** 🆕  
+  AS EASY GmbH Duisburg · Duisburg
+  <sub>Quelle: Arbeitsagentur · veröffentlicht 2026-10-05 · gefunden am 2026-12-16 · ⚠️ anderer Ort, evtl. kurzer Einsatz (events)</sub>
 - **[Moderator für Veranstaltungen in weiterführenden Schulen (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1002494928-S)**  
   Ulrich & Martin Meyer GmbH & Co. KG · Bielefeld | Gütersloh · freie Mitarbeit / selbständig
   <sub>Quelle: Arbeitsagentur · veröffentlicht 2026-01-27 · gefunden am 2026-11-14 · ⚠️ anderer Ort, evtl. kurzer Einsatz (event)</sub>
@@ -26,7 +29,7 @@ Stand: 15.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.m
 
 - **[Künstler/Darsteller (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-HO4EHC-X2J-S)**  
   Movie Park Germany GmbH · Bottrop
-  <sub>Quelle: Arbeitsagentur · veröffentlicht 2026-12-01 · gefunden am 2026-11-18 · ⚠️ anderer Ort, evtl. kurzer Einsatz (event)</sub>
+  <sub>Quelle: Arbeitsagentur · veröffentlicht 2026-12-15 · gefunden am 2026-11-18 · ⚠️ anderer Ort, evtl. kurzer Einsatz (event)</sub>
 - **[Castingaufruf für Künstler/Darsteller (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208599164-S)**  
   Movie Park Germany GmbH Freizeitpark · Bottrop
   <sub>Quelle: Arbeitsagentur · veröffentlicht 2026-11-09 · gefunden am 2026-11-14 · ⚠️ anderer Ort, evtl. kurzer Einsatz (castingaufruf)</sub>

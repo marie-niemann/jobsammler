@@ -1,13 +1,13 @@
 {
- "datum": "2026-12-15",
- "gestartet": "2026-12-15T06:55:16+01:00",
- "dauerSekunden": 106,
- "offen": 17,
- "neuHeute": 0,
+ "datum": "2026-12-16",
+ "gestartet": "2026-12-16T16:23:35+01:00",
+ "dauerSekunden": 173,
+ "offen": 18,
+ "neuHeute": 1,
  "geschlossenHeute": 0,
  "geschlossenInDatei": 19,
  "offenProQuelle": {
-  "Arbeitsagentur": 5,
+  "Arbeitsagentur": 6,
   "DWDL.de": 3,
   "newsroom.de": 3,
   "RADIOSZENE": 3,
@@ -15,7 +15,7 @@
   "NDR Karriere-Feed": 1
  },
  "offenProRolle": {
-  "host": 5,
+  "host": 6,
   "leitung": 4,
   "radio": 3,
   "format": 2,
@@ -26,7 +26,6 @@
  "quellenOk": [
   "ARD Programmdirektion",
   "Arbeitsagentur",
-  "BR",
   "BR Karriere-Feed",
   "Banijay Germany (mit Brainpool, Good Times)",
   "DWDL.de",
@@ -35,7 +34,6 @@
   "Hessischer Rundfunk",
   "ITV Studios Germany",
   "MDR",
-  "NDR",
   "NDR Karriere-Feed",
   "ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven)",
   "RADIOSZENE",
@@ -49,94 +47,71 @@
   "ZDF Digital",
   "ZDF Karriere-Feed",
   "btf (bildundtonfabrik)",
-  "newsroom.de",
-  "rbb"
+  "newsroom.de"
  ],
  "quellen": {
   "firmen_und_feeds": {
-   "stellen": 12,
-   "aufrufe": 65,
+   "stellen": 10,
+   "aufrufe": 55,
    "pro_quelle": {
     "newsroom.de": {
      "gesamt": 1000,
      "passend": 3,
      "beispiele": [
-      "HSE Manager Deutschland (m/w/d) | newsroom.de | Mendig, Hamburg, Köln, Wien",
-      "Factory Manager (m/w/d) | newsroom.de | Mendig",
-      "Senior Product Line Manager (m/w/d) | newsroom.de | Dortmund"
+      "Praktikant*in Enterprise Tech-Kommunikation (Pflicht-Praktikum) | newsroom.de | Stuttgart",
+      "Documentation Engineer (m/w/d) / Technischer Redakteur (m/w/d) | newsroom.de | Berlin",
+      "Praktikum Marketing – SEO & Social Media (m/w/d) | newsroom.de | 40237 Düsseldorf"
      ]
     },
     "RADIOSZENE": {
      "gesamt": 50,
      "passend": 3,
      "beispiele": [
+      "Redakteur/in (w/m/d) als Teamleitung Wort bei DASDING vom SWR | SWR | ",
       "IT-SPECIALIST (f/m/d) | Funkhaus Südtirol | ",
-      "Freie/r Radiojournalist/in (m/w/d) für Thüringen: langfristiger Auftrag | RADIOSZENE | ",
-      "Radio 8 und Radio Galaxy Mittelfranken suchen Volontär*in (m/w/d) | RADIOSZENE | "
+      "Freie/r Radiojournalist/in (m/w/d) für Thüringen: langfristiger Auftrag | RADIOSZENE | "
      ]
     },
     "DWDL.de": {
-     "gesamt": 78,
+     "gesamt": 81,
      "passend": 3,
      "beispiele": [
-      "Leitung Standortentwicklung (m/w/d) | nordmedia - Film- und Mediengesellschaft Niedersachsen/Bremen mbH | Hannover",
-      "Business Development Manager Brands & Content Creator (m/w/d) | AlwaysOn Production GmbH | Hamburg",
-      "Senior Sales Manager VoD (m/w/d) | ARD Plus GmbH | Köln"
+      "Social Media Manager / Redakteur (m/w/d) | AlwaysOn Production GmbH | Hamburg",
+      "Artist Manager Social Media (m/f/d) | BWM Communications | Köln",
+      "TV-Redakteur / Autor (m/w/d) | KELVINFILM GmbH | Wiesbaden"
      ]
     },
     "rbb": {
-     "gesamt": 31,
-     "passend": 0,
-     "beispiele": [
-      "Studentische Aushilfen in freier Mitarbeit | rbb | Potsdam",
-      "Ausbildung zur/zum Kauffrau/-mann für Büromanagement | rbb | Ausbildung",
-      "Studentische Aushilfe in freier Mitarbeit für die Abteilung Versorgungstechnik (Bereich Gebäudetechnik) | rbb | Berlin"
-     ]
+     "status": "robots.txt verbietet"
     },
     "NDR": {
-     "gesamt": 19,
-     "passend": 0,
-     "beispiele": [
-      "Assistent*in der Schwerbehindertenvertretung | NDR | Hamburg, hybrides Arbeiten möglich",
-      "Studentische Aushilfe | NDR | Kiel",
-      "Talent Acquisition Specialist (m/w/d) | NDR | w"
-     ]
+     "status": "robots.txt verbietet"
     },
     "BR": {
-     "gesamt": 24,
-     "passend": 2,
-     "beispiele": [
-      "Bauingenieur (w/m/d) Immobilienmanagement | BR | München - Freimann",
-      "Radiomoderation (w/m/d) bei Bayern 3 in freier Mitarbeit | BR | München - Freimann",
-      "Assistenz (w/m/d) in der Redaktion BR24 Video mit Schwerpunkt Abendschau | BR | München - Freimann"
-     ]
+     "status": "robots.txt verbietet"
     },
     "ZDF": {
      "gesamt": 17,
      "passend": 0,
      "beispiele": [
+      "Werkstudent*in (Tagesmagazine Berlin) | ZDF | Berlin",
       "Referent*in Projektmanagement (Hauptabteilung Finanzen) | ZDF | Mainz",
-      "Wahlstation Redaktion Recht und Justiz (01/2028 - 12/2028) | ZDF | Mainz",
-      "Werkstudent*in (Personalrat in Berlin) | ZDF | Berlin"
+      "Wahlstation Redaktion Recht und Justiz (01/2028 - 12/2028) | ZDF | Mainz"
      ]
     },
     "ZDF Digital": {
-     "gesamt": 12,
+     "gesamt": 11,
      "passend": 0,
      "beispiele": [
       "(Senior) Software Developer (m/w/d) | ZDF Digital | Mainz oder Berlin, Mobile Office",
       "Community Manager*in News (m/w/d) | ZDF Digital | Mainz oder Berlin, Mobile Office",
-      "Content Spezialist*in Streaming Services Operations & Support (m/w/d) | ZDF Digital | Mainz, Mobile Office"
+      "Erste*r Motion Designer*in Social Media (m/w/d) | ZDF Digital | Mainz oder Berlin, Mobile Office"
      ]
     },
     "Hessischer Rundfunk": {
-     "gesamt": 10,
+     "gesamt": 0,
      "passend": 0,
-     "beispiele": [
-      "Praktikum in der hr-Dachmarken-Social-Media-Redaktion des Hessischen Rundfunks | Hessischer Rundfunk | Frankfurt am Main",
-      "Schulpraktika | Hessischer Rundfunk | Frankfurt am Main",
-      "Trainee Strategie- und Unternehmensentwicklung, Hessischer Rundfunk Frankfurt | Hessischer Rundfunk | Frankfurt am Main"
-     ]
+     "beispiele": []
     },
     "Deutschlandradio": {
      "gesamt": 3,
@@ -151,8 +126,8 @@
      "gesamt": 4,
      "passend": 0,
      "beispiele": [
-      "Compliance-Beauftragte:r | Radio Bremen | Bremen",
       "Sekretär:in/Assistenz | Radio Bremen | Bremen",
+      "Compliance-Beauftragte:r | Radio Bremen | Bremen",
       "Journalistisches Volontariat | Radio Bremen | Bremen,, Bremerhaven"
      ]
     },
@@ -219,39 +194,39 @@
      ]
     },
     "ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven)": {
-     "gesamt": 32,
+     "gesamt": 31,
      "passend": 0,
      "beispiele": [
-      "Werkstudent Customer Relationship Management (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
-      "Praktikum Equity Investments Team (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
-      "Sales Manager Podcast - New Business (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | "
+      "Steuerberater / Senior Manager Tax Advisory (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
+      "Marketing Manager - Live Entertainment (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Köln, DE, 50667",
+      "2. Aufnahmeleitung (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Unterföhring, DE, 85774"
      ]
     },
     "RTL Deutschland": {
-     "gesamt": 40,
+     "gesamt": 39,
      "passend": 0,
      "beispiele": [
+      "Ausbildung Mediengestaltung Bild und Ton (w/m/d) | RTL Deutschland | Berlin, Behrenstrasse 19, Germany",
       "Events and public relations internship – 6 months (m/f/d) | RTL Deutschland | Neuilly sur Seine, 157 Avenue Charles de Gaulle, France",
-      "Praktikum Content Management | RTL Deutschland | Köln, Picassoplatz 1, Germany",
-      "Werkstudent Video Living (w/m/d) | RTL Deutschland | Hamburg, Koreastrasse 7, Germany"
+      "Werkstudent Content Merchandising Research und Analytics (m/w/d) | RTL Deutschland | Unterföhring, Medienallee 26, Germany"
      ]
     },
     "UFA (mit UFA Show & Factual)": {
-     "gesamt": 6,
+     "gesamt": 4,
      "passend": 0,
      "beispiele": [
       "Ausbildung Mediengestaltende Bild & Ton (all genders) | UFA Serial Drama | Potsdam",
-      "Datentypist:in / Logger:in (all genders) / Köln | UFA Show & Factual | Köln",
-      "Group Head of Communication (all genders) | UFA | Berlin"
+      "Group Head of Communication (all genders) | UFA | Berlin",
+      "Mediengestalter:in Bild & Ton (all genders) / Köln | UFA Show & Factual | Berlin"
      ]
     },
     "Banijay Germany (mit Brainpool, Good Times)": {
-     "gesamt": 22,
+     "gesamt": 21,
      "passend": 0,
      "beispiele": [
+      "Fachkraft für Veranstaltungstechnik für Service- und Lagertätigkeiten (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
       "Teamassistenz (w/m/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
-      "Sales & Business Development Manager (m/w/d) für TV- und Live-Events | Banijay Germany (mit Brainpool, Good Times) | Köln",
-      "Pflicht/-Orientierungspraktikant Redaktion (w/m/d) | Banijay Germany (mit Brainpool, Good Times) | Köln"
+      "Sales & Business Development Manager (m/w/d) für TV- und Live-Events | Banijay Germany (mit Brainpool, Good Times) | Köln"
      ]
     },
     "EndemolShine Germany": {
@@ -273,9 +248,11 @@
      ]
     },
     "btf (bildundtonfabrik)": {
-     "gesamt": 0,
+     "gesamt": 1,
      "passend": 0,
-     "beispiele": []
+     "beispiele": [
+      "Motion Designer:in 2D & 3D (all gender) | btf (bildundtonfabrik) | Köln"
+     ]
     },
     "ITV Studios Germany": {
      "gesamt": 3,
@@ -288,55 +265,58 @@
     }
    },
    "aussortiert": {
-    "titel passt zu keiner rolle": 970,
-    "ausgeschlossen (Titel: ausbildung)": 64,
-    "ausgeschlossen (Titel: trainee)": 12,
-    "ausgeschlossen (Titel: volontariat)": 11,
-    "ort passt nicht": 8,
+    "ausgeschlossen (Titel: praktik)": 126,
+    "titel passt zu keiner rolle": 949,
+    "ort passt nicht": 9,
+    "ausgeschlossen (Titel: ausbildung)": 60,
+    "ausgeschlossen (Titel: trainee)": 11,
+    "ausgeschlossen (Titel: volontariat)": 9,
     "ausgeschlossen (Titel: content marketing)": 2,
     "ausgeschlossen (Titel: online marketing)": 26,
-    "ausgeschlossen (Titel: werkstudent)": 28,
+    "ausgeschlossen (Titel: werkstudent)": 26,
     "ausgeschlossen (Titel: social media manager)": 19,
-    "ausgeschlossen (Titel: performance marketing)": 11,
-    "ausgeschlossen (Titel: praktik)": 165,
-    "ausgeschlossen (Titel: volontär)": 22,
+    "ausgeschlossen (Titel: performance marketing)": 9,
+    "ausgeschlossen (Titel: volontär)": 20,
     "ausgeschlossen (Titel: online-marketing)": 6,
     "ausgeschlossen (Titel: social-media-manager)": 1,
     "ausgeschlossen (Titel: azubi)": 1,
     "ausgeschlossen (Titel: working student)": 1,
     "ausgeschlossen (Titel: influencer marketing)": 1,
     "älter als 60 Tage": 38,
-    "ausgeschlossen (Titel: studentische)": 10,
-    "ausgeschlossen (Titel: wahlstation)": 8,
-    "ausgeschlossen (Titel: initiativbewerbung)": 9,
-    "ausgeschlossen (Titel: referendar)": 3,
+    "ausgeschlossen (Titel: studentische)": 3,
+    "ausgeschlossen (Titel: wahlstation)": 5,
     "ausgeschlossen (Titel: aushilfe)": 1,
+    "ausgeschlossen (Titel: initiativbewerbung)": 8,
     "ausgeschlossen (Titel: duales studium)": 3,
-    "ausgeschlossen (Titel: minijob)": 2
+    "ausgeschlossen (Titel: minijob)": 2,
+    "ausgeschlossen (Titel: referendar)": 2
    }
   },
   "arbeitsagentur": {
-   "stellen": 5,
+   "stellen": 6,
    "gefunden": 812,
-   "aufrufe": 76,
+   "aufrufe": 78,
    "aussortiert": {
-    "titel passt zu keiner rolle oder ausgeschlossen": 665,
-    "ausgeschlossen (Beruf: ingenieur)": 66,
-    "ausgeschlossen (Beruf: helfer)": 28,
+    "titel passt zu keiner rolle oder ausgeschlossen": 664,
+    "ausgeschlossen (Beruf: ingenieur)": 62,
+    "ausgeschlossen (Beruf: helfer)": 29,
     "ausgeschlossen (Beruf: schausteller)": 2,
-    "ausgeschlossen (Beruf: hausmeister)": 3,
+    "ausgeschlossen (Beruf: hausmeister)": 2,
     "ausgeschlossen (Beruf: animateur)": 3,
     "ausgeschlossen (Beruf: barmeister)": 1,
     "minijob": 3,
     "ausgeschlossen (Beruf: fmea)": 2,
     "ausgeschlossen (Beruf: verkäufer)": 8,
-    "ausgeschlossen (Beruf: informatiker)": 18,
+    "ausgeschlossen (Beruf: informatiker)": 22,
     "ort passt nicht": 4,
     "ausgeschlossen (Beruf: kundendienstberater)": 4
    }
   }
  },
  "fehler": [
-  "btf (bildundtonfabrik): keine einzige Stelle gelesen – Seite geändert? Bitte prüfen."
+  "rbb: robots.txt erlaubt den Abruf nicht (https://recruitingapp-5154.de.umantis.com/Jobs/All) – übersprungen",
+  "NDR: robots.txt erlaubt den Abruf nicht (https://jobs.ndr.de/Jobs/All) – übersprungen",
+  "BR: robots.txt erlaubt den Abruf nicht (https://jobs.br.de/Jobs/All) – übersprungen",
+  "Hessischer Rundfunk: keine einzige Stelle gelesen – Seite geändert? Bitte prüfen."
  ]
 }
