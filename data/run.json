@@ -1,9 +1,9 @@
 {
- "datum": "2026-12-16",
- "gestartet": "2026-12-16T16:23:35+01:00",
- "dauerSekunden": 173,
+ "datum": "2026-12-17",
+ "gestartet": "2026-12-17T11:57:25+01:00",
+ "dauerSekunden": 108,
  "offen": 18,
- "neuHeute": 1,
+ "neuHeute": 0,
  "geschlossenHeute": 0,
  "geschlossenInDatei": 19,
  "offenProQuelle": {
@@ -52,7 +52,7 @@
  "quellen": {
   "firmen_und_feeds": {
    "stellen": 10,
-   "aufrufe": 55,
+   "aufrufe": 54,
    "pro_quelle": {
     "newsroom.de": {
      "gesamt": 1000,
@@ -73,7 +73,7 @@
      ]
     },
     "DWDL.de": {
-     "gesamt": 81,
+     "gesamt": 76,
      "passend": 3,
      "beispiele": [
       "Social Media Manager / Redakteur (m/w/d) | AlwaysOn Production GmbH | Hamburg",
@@ -109,15 +109,18 @@
      ]
     },
     "Hessischer Rundfunk": {
-     "gesamt": 0,
-     "passend": 0,
-     "beispiele": []
-    },
-    "Deutschlandradio": {
-     "gesamt": 3,
+     "gesamt": 10,
      "passend": 0,
      "beispiele": [
-      "Redakteur/in (m/w/d) | Deutschlandradio | Köln",
+      "Praktikum in der hr-Dachmarken-Social-Media-Redaktion des Hessischen Rundfunks | Hessischer Rundfunk | Frankfurt am Main",
+      "Schulpraktika | Hessischer Rundfunk | Frankfurt am Main",
+      "Trainee Strategie- und Unternehmensentwicklung, Hessischer Rundfunk Frankfurt | Hessischer Rundfunk | Frankfurt am Main"
+     ]
+    },
+    "Deutschlandradio": {
+     "gesamt": 2,
+     "passend": 0,
+     "beispiele": [
       "Praktikant/in (m/w/d) in der Abteilung Dokumentation und Archive | Deutschlandradio | Berlin,, Köln",
       "Aushilfen (m/w/d) Redaktions-Assistenz, Sekretariat oder Sachbearbeitung - Funkhaus Köln oder Berlin | Deutschlandradio | Berlin,, Köln"
      ]
@@ -194,21 +197,21 @@
      ]
     },
     "ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven)": {
-     "gesamt": 31,
+     "gesamt": 32,
      "passend": 0,
      "beispiele": [
-      "Steuerberater / Senior Manager Tax Advisory (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
-      "Marketing Manager - Live Entertainment (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Köln, DE, 50667",
-      "2. Aufnahmeleitung (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Unterföhring, DE, 85774"
+      "Category Manager - Technology / Broadcast (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
+      "2. Aufnahmeleitung (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Köln, DE, 50667",
+      "Steuerberater / Senior Manager Tax Advisory (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802"
      ]
     },
     "RTL Deutschland": {
      "gesamt": 39,
      "passend": 0,
      "beispiele": [
+      "Content Operációs Igazgató | RTL Deutschland | Budapest, Dózsa György út 84/A, Hungary",
       "Ausbildung Mediengestaltung Bild und Ton (w/m/d) | RTL Deutschland | Berlin, Behrenstrasse 19, Germany",
-      "Events and public relations internship – 6 months (m/f/d) | RTL Deutschland | Neuilly sur Seine, 157 Avenue Charles de Gaulle, France",
-      "Werkstudent Content Merchandising Research und Analytics (m/w/d) | RTL Deutschland | Unterföhring, Medienallee 26, Germany"
+      "Events and public relations internship – 6 months (m/f/d) | RTL Deutschland | Neuilly sur Seine, 157 Avenue Charles de Gaulle, France"
      ]
     },
     "UFA (mit UFA Show & Factual)": {
@@ -225,7 +228,7 @@
      "passend": 0,
      "beispiele": [
       "Fachkraft für Veranstaltungstechnik für Service- und Lagertätigkeiten (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
-      "Teamassistenz (w/m/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
+      "Mitarbeiter Lagerlogistik (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
       "Sales & Business Development Manager (m/w/d) für TV- und Live-Events | Banijay Germany (mit Brainpool, Good Times) | Köln"
      ]
     },
@@ -248,10 +251,11 @@
      ]
     },
     "btf (bildundtonfabrik)": {
-     "gesamt": 1,
+     "gesamt": 2,
      "passend": 0,
      "beispiele": [
-      "Motion Designer:in 2D & 3D (all gender) | btf (bildundtonfabrik) | Köln"
+      "Motion Designer:in 2D & 3D (all gender) | btf (bildundtonfabrik) | Köln",
+      "Post Production Producer:in mit Schwerpunkt Werbung (all gender) | btf (bildundtonfabrik) | Köln"
      ]
     },
     "ITV Studios Germany": {
@@ -265,17 +269,17 @@
     }
    },
    "aussortiert": {
-    "ausgeschlossen (Titel: praktik)": 126,
-    "titel passt zu keiner rolle": 949,
+    "ausgeschlossen (Titel: praktik)": 130,
+    "titel passt zu keiner rolle": 948,
     "ort passt nicht": 9,
-    "ausgeschlossen (Titel: ausbildung)": 60,
-    "ausgeschlossen (Titel: trainee)": 11,
-    "ausgeschlossen (Titel: volontariat)": 9,
+    "ausgeschlossen (Titel: ausbildung)": 62,
+    "ausgeschlossen (Titel: trainee)": 12,
+    "ausgeschlossen (Titel: volontariat)": 10,
     "ausgeschlossen (Titel: content marketing)": 2,
     "ausgeschlossen (Titel: online marketing)": 26,
-    "ausgeschlossen (Titel: werkstudent)": 26,
+    "ausgeschlossen (Titel: werkstudent)": 24,
     "ausgeschlossen (Titel: social media manager)": 19,
-    "ausgeschlossen (Titel: performance marketing)": 9,
+    "ausgeschlossen (Titel: performance marketing)": 10,
     "ausgeschlossen (Titel: volontär)": 20,
     "ausgeschlossen (Titel: online-marketing)": 6,
     "ausgeschlossen (Titel: social-media-manager)": 1,
@@ -295,18 +299,18 @@
   "arbeitsagentur": {
    "stellen": 6,
    "gefunden": 812,
-   "aufrufe": 78,
+   "aufrufe": 76,
    "aussortiert": {
-    "titel passt zu keiner rolle oder ausgeschlossen": 664,
-    "ausgeschlossen (Beruf: ingenieur)": 62,
-    "ausgeschlossen (Beruf: helfer)": 29,
+    "titel passt zu keiner rolle oder ausgeschlossen": 668,
+    "ausgeschlossen (Beruf: ingenieur)": 57,
+    "ausgeschlossen (Beruf: helfer)": 28,
     "ausgeschlossen (Beruf: schausteller)": 2,
     "ausgeschlossen (Beruf: hausmeister)": 2,
     "ausgeschlossen (Beruf: animateur)": 3,
     "ausgeschlossen (Beruf: barmeister)": 1,
     "minijob": 3,
     "ausgeschlossen (Beruf: fmea)": 2,
-    "ausgeschlossen (Beruf: verkäufer)": 8,
+    "ausgeschlossen (Beruf: verkäufer)": 10,
     "ausgeschlossen (Beruf: informatiker)": 22,
     "ort passt nicht": 4,
     "ausgeschlossen (Beruf: kundendienstberater)": 4
@@ -316,7 +320,6 @@
  "fehler": [
   "rbb: robots.txt erlaubt den Abruf nicht (https://recruitingapp-5154.de.umantis.com/Jobs/All) – übersprungen",
   "NDR: robots.txt erlaubt den Abruf nicht (https://jobs.ndr.de/Jobs/All) – übersprungen",
-  "BR: robots.txt erlaubt den Abruf nicht (https://jobs.br.de/Jobs/All) – übersprungen",
-  "Hessischer Rundfunk: keine einzige Stelle gelesen – Seite geändert? Bitte prüfen."
+  "BR: robots.txt erlaubt den Abruf nicht (https://jobs.br.de/Jobs/All) – übersprungen"
  ]
 }

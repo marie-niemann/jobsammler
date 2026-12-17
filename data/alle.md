@@ -1,6 +1,6 @@
 # Alle offenen Stellen (18)
 
-Stand: 16.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
+Stand: 17.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
 
 **Rollen:** [Moderation & Host vor der Kamera (6)](#moderation--host-vor-der-kamera-6) · [Castings, Werbung & Model (2)](#castings-werbung--model-2) · [Musik & Performance (1)](#musik--performance-1) · [Radio & Stimme (3)](#radio--stimme-3) · [Shows & Formate entwickeln (2)](#shows--formate-entwickeln-2) · [Leitung Redaktion / Show (4)](#leitung-redaktion--show-4)
 
@@ -18,7 +18,7 @@ Stand: 16.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.m
 - **[Morgenmoderator/-Redakteur (m/w/d)](https://www.radioszene.de/219215/antenne-muenster-morgenmoderator-redakteur.html)**  
   ANTENNE MÜNSTER · Ort unbekannt
   <sub>Quelle: RADIOSZENE · veröffentlicht 2026-11-13 · gefunden am 2026-11-14 · ⚠️ Ort prüfen</sub>
-- **[Spielleiter:in / Game Master (m/w/d) – Teilzeit 20 Std./Woche](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003802504-S)** 🆕  
+- **[Spielleiter:in / Game Master (m/w/d) – Teilzeit 20 Std./Woche](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003802504-S)**  
   AS EASY GmbH Duisburg · Duisburg
   <sub>Quelle: Arbeitsagentur · veröffentlicht 2026-10-05 · gefunden am 2026-12-16 · ⚠️ anderer Ort, evtl. kurzer Einsatz (events)</sub>
 - **[Moderator für Veranstaltungen in weiterführenden Schulen (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1002494928-S)**  
