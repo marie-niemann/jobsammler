@@ -1,7 +1,7 @@
 {
- "datum": "2026-12-17",
- "gestartet": "2026-12-17T11:57:25+01:00",
- "dauerSekunden": 108,
+ "datum": "2026-12-18",
+ "gestartet": "2026-12-18T11:32:26+01:00",
+ "dauerSekunden": 128,
  "offen": 18,
  "neuHeute": 0,
  "geschlossenHeute": 0,
@@ -22,7 +22,7 @@
   "casting": 2,
   "musik": 1
  },
- "zusammengefuehrt": 0,
+ "zusammengefuehrt": 2,
  "quellenOk": [
   "ARD Programmdirektion",
   "Arbeitsagentur",
@@ -46,22 +46,15 @@
   "ZDF",
   "ZDF Digital",
   "ZDF Karriere-Feed",
-  "btf (bildundtonfabrik)",
-  "newsroom.de"
+  "btf (bildundtonfabrik)"
  ],
  "quellen": {
   "firmen_und_feeds": {
-   "stellen": 10,
-   "aufrufe": 54,
+   "stellen": 7,
+   "aufrufe": 57,
    "pro_quelle": {
     "newsroom.de": {
-     "gesamt": 1000,
-     "passend": 3,
-     "beispiele": [
-      "Praktikant*in Enterprise Tech-Kommunikation (Pflicht-Praktikum) | newsroom.de | Stuttgart",
-      "Documentation Engineer (m/w/d) / Technischer Redakteur (m/w/d) | newsroom.de | Berlin",
-      "Praktikum Marketing – SEO & Social Media (m/w/d) | newsroom.de | 40237 Düsseldorf"
-     ]
+     "status": "Fehler"
     },
     "RADIOSZENE": {
      "gesamt": 50,
@@ -73,7 +66,7 @@
      ]
     },
     "DWDL.de": {
-     "gesamt": 76,
+     "gesamt": 81,
      "passend": 3,
      "beispiele": [
       "Social Media Manager / Redakteur (m/w/d) | AlwaysOn Production GmbH | Hamburg",
@@ -94,26 +87,26 @@
      "gesamt": 17,
      "passend": 0,
      "beispiele": [
+      "2027 - Auszubildende*r Büromanagement Berlin | ZDF | Mainz",
       "Werkstudent*in (Tagesmagazine Berlin) | ZDF | Berlin",
-      "Referent*in Projektmanagement (Hauptabteilung Finanzen) | ZDF | Mainz",
-      "Wahlstation Redaktion Recht und Justiz (01/2028 - 12/2028) | ZDF | Mainz"
+      "Referent*in Projektmanagement (Hauptabteilung Finanzen) | ZDF | Mainz"
      ]
     },
     "ZDF Digital": {
-     "gesamt": 11,
+     "gesamt": 10,
      "passend": 0,
      "beispiele": [
       "(Senior) Software Developer (m/w/d) | ZDF Digital | Mainz oder Berlin, Mobile Office",
-      "Community Manager*in News (m/w/d) | ZDF Digital | Mainz oder Berlin, Mobile Office",
-      "Erste*r Motion Designer*in Social Media (m/w/d) | ZDF Digital | Mainz oder Berlin, Mobile Office"
+      "Erste*r Motion Designer*in Social Media (m/w/d) | ZDF Digital | Mainz oder Berlin, Mobile Office",
+      "IT-Systemadministrator*in (m/w/d) | ZDF Digital | Mainz, Mobile Office"
      ]
     },
     "Hessischer Rundfunk": {
      "gesamt": 10,
      "passend": 0,
      "beispiele": [
-      "Praktikum in der hr-Dachmarken-Social-Media-Redaktion des Hessischen Rundfunks | Hessischer Rundfunk | Frankfurt am Main",
       "Schulpraktika | Hessischer Rundfunk | Frankfurt am Main",
+      "Praktikum in der hr-Dachmarken-Social-Media-Redaktion des Hessischen Rundfunks | Hessischer Rundfunk | Frankfurt am Main",
       "Trainee Strategie- und Unternehmensentwicklung, Hessischer Rundfunk Frankfurt | Hessischer Rundfunk | Frankfurt am Main"
      ]
     },
@@ -197,30 +190,30 @@
      ]
     },
     "ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven)": {
-     "gesamt": 32,
+     "gesamt": 31,
      "passend": 0,
      "beispiele": [
-      "Category Manager - Technology / Broadcast (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
-      "2. Aufnahmeleitung (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Köln, DE, 50667",
-      "Steuerberater / Senior Manager Tax Advisory (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802"
+      "Werkstudent Online-Redaktion (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
+      "Backend Developer - Java/Spring & SQL (m/f/d) 1 1 1 1 1 1 1 | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Porto, Portugal, PT",
+      "Praktikum Product Management Advanced TV (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802"
      ]
     },
     "RTL Deutschland": {
-     "gesamt": 39,
+     "gesamt": 42,
      "passend": 0,
      "beispiele": [
       "Content Operációs Igazgató | RTL Deutschland | Budapest, Dózsa György út 84/A, Hungary",
-      "Ausbildung Mediengestaltung Bild und Ton (w/m/d) | RTL Deutschland | Berlin, Behrenstrasse 19, Germany",
-      "Events and public relations internship – 6 months (m/f/d) | RTL Deutschland | Neuilly sur Seine, 157 Avenue Charles de Gaulle, France"
+      "Werkstudent Produktvermarktung & Kampagnenmanagement (m/w/d) | RTL Deutschland | Unterföhring, Medienallee 26, Germany",
+      "Werkstudent Licence Management (m/w/d) | RTL Deutschland | Unterföhring, Medienallee 26, Germany"
      ]
     },
     "UFA (mit UFA Show & Factual)": {
-     "gesamt": 4,
+     "gesamt": 3,
      "passend": 0,
      "beispiele": [
       "Ausbildung Mediengestaltende Bild & Ton (all genders) | UFA Serial Drama | Potsdam",
       "Group Head of Communication (all genders) | UFA | Berlin",
-      "Mediengestalter:in Bild & Ton (all genders) / Köln | UFA Show & Factual | Berlin"
+      "Zentrale Filmgeschäftsführung (all genders) | UFA | Berlin"
      ]
     },
     "Banijay Germany (mit Brainpool, Good Times)": {
@@ -262,33 +255,26 @@
      "gesamt": 3,
      "passend": 0,
      "beispiele": [
-      "Flexible Office Managament Aushilfe (all genders) als Minijob | ITV Studios Germany | Köln",
+      "Flexible Office Management Aushilfe (all genders) als Minijob | ITV Studios Germany | Köln",
       "Initiativbewerbung | ITV Studios Germany | Köln, Berlin Genthiner Str., Berlin Adlershof",
       "Social Media Producer*in (all genders) | ITV Studios Germany | Köln"
      ]
     }
    },
    "aussortiert": {
-    "ausgeschlossen (Titel: praktik)": 130,
-    "titel passt zu keiner rolle": 948,
-    "ort passt nicht": 9,
-    "ausgeschlossen (Titel: ausbildung)": 62,
-    "ausgeschlossen (Titel: trainee)": 12,
-    "ausgeschlossen (Titel: volontariat)": 10,
-    "ausgeschlossen (Titel: content marketing)": 2,
-    "ausgeschlossen (Titel: online marketing)": 26,
-    "ausgeschlossen (Titel: werkstudent)": 24,
-    "ausgeschlossen (Titel: social media manager)": 19,
-    "ausgeschlossen (Titel: performance marketing)": 10,
-    "ausgeschlossen (Titel: volontär)": 20,
-    "ausgeschlossen (Titel: online-marketing)": 6,
-    "ausgeschlossen (Titel: social-media-manager)": 1,
-    "ausgeschlossen (Titel: azubi)": 1,
-    "ausgeschlossen (Titel: working student)": 1,
-    "ausgeschlossen (Titel: influencer marketing)": 1,
+    "titel passt zu keiner rolle": 197,
+    "ausgeschlossen (Titel: volontär)": 8,
     "älter als 60 Tage": 38,
+    "ausgeschlossen (Titel: social media manager)": 1,
+    "ausgeschlossen (Titel: werkstudent)": 20,
+    "ausgeschlossen (Titel: praktik)": 37,
     "ausgeschlossen (Titel: studentische)": 3,
+    "ort passt nicht": 1,
+    "ausgeschlossen (Titel: auszubildende)": 1,
     "ausgeschlossen (Titel: wahlstation)": 5,
+    "ausgeschlossen (Titel: trainee)": 3,
+    "ausgeschlossen (Titel: volontariat)": 7,
+    "ausgeschlossen (Titel: ausbildung)": 15,
     "ausgeschlossen (Titel: aushilfe)": 1,
     "ausgeschlossen (Titel: initiativbewerbung)": 8,
     "ausgeschlossen (Titel: duales studium)": 3,
@@ -297,12 +283,12 @@
    }
   },
   "arbeitsagentur": {
-   "stellen": 6,
-   "gefunden": 812,
-   "aufrufe": 76,
+   "stellen": 8,
+   "gefunden": 809,
+   "aufrufe": 78,
    "aussortiert": {
-    "titel passt zu keiner rolle oder ausgeschlossen": 668,
-    "ausgeschlossen (Beruf: ingenieur)": 57,
+    "titel passt zu keiner rolle oder ausgeschlossen": 671,
+    "ausgeschlossen (Beruf: ingenieur)": 53,
     "ausgeschlossen (Beruf: helfer)": 28,
     "ausgeschlossen (Beruf: schausteller)": 2,
     "ausgeschlossen (Beruf: hausmeister)": 2,
@@ -310,14 +296,15 @@
     "ausgeschlossen (Beruf: barmeister)": 1,
     "minijob": 3,
     "ausgeschlossen (Beruf: fmea)": 2,
-    "ausgeschlossen (Beruf: verkäufer)": 10,
-    "ausgeschlossen (Beruf: informatiker)": 22,
+    "ausgeschlossen (Beruf: verkäufer)": 9,
+    "ausgeschlossen (Beruf: informatiker)": 19,
     "ort passt nicht": 4,
     "ausgeschlossen (Beruf: kundendienstberater)": 4
    }
   }
  },
  "fehler": [
+  "newsroom.de: Abruf fehlgeschlagen: HTTPSConnectionPool(host='www.newsroom.de', port=443): Max retries exceeded with url: /rss/jobs-feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.newsroom.de', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
   "rbb: robots.txt erlaubt den Abruf nicht (https://recruitingapp-5154.de.umantis.com/Jobs/All) – übersprungen",
   "NDR: robots.txt erlaubt den Abruf nicht (https://jobs.ndr.de/Jobs/All) – übersprungen",
   "BR: robots.txt erlaubt den Abruf nicht (https://jobs.br.de/Jobs/All) – übersprungen"
