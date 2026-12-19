@@ -1,15 +1,15 @@
 {
- "datum": "2026-12-18",
- "gestartet": "2026-12-18T11:32:26+01:00",
- "dauerSekunden": 128,
+ "datum": "2026-12-19",
+ "gestartet": "2026-12-19T11:01:38+01:00",
+ "dauerSekunden": 133,
  "offen": 18,
- "neuHeute": 0,
- "geschlossenHeute": 0,
- "geschlossenInDatei": 19,
+ "neuHeute": 1,
+ "geschlossenHeute": 1,
+ "geschlossenInDatei": 20,
  "offenProQuelle": {
   "Arbeitsagentur": 6,
-  "DWDL.de": 3,
   "newsroom.de": 3,
+  "DWDL.de": 3,
   "RADIOSZENE": 3,
   "BR": 2,
   "NDR Karriere-Feed": 1
@@ -46,27 +46,34 @@
   "ZDF",
   "ZDF Digital",
   "ZDF Karriere-Feed",
-  "btf (bildundtonfabrik)"
+  "btf (bildundtonfabrik)",
+  "newsroom.de"
  ],
  "quellen": {
   "firmen_und_feeds": {
-   "stellen": 7,
-   "aufrufe": 57,
+   "stellen": 10,
+   "aufrufe": 55,
    "pro_quelle": {
     "newsroom.de": {
-     "status": "Fehler"
+     "gesamt": 1000,
+     "passend": 3,
+     "beispiele": [
+      "Specialist (m/w/d) Public Relations | newsroom.de | Frankfurt am Main",
+      "Social Media Manager (m|w|d) | newsroom.de | Heidenheim",
+      "Praktikum im Bereich Online Marketing - Schwerpunkt E-Mail Marketing (m/w/d) | newsroom.de | München"
+     ]
     },
     "RADIOSZENE": {
      "gesamt": 50,
      "passend": 3,
      "beispiele": [
+      "Referent/-in Programm und Redaktionsassistenz (m/w/d) | bigFM | ",
       "Redakteur/in (w/m/d) als Teamleitung Wort bei DASDING vom SWR | SWR | ",
-      "IT-SPECIALIST (f/m/d) | Funkhaus Südtirol | ",
-      "Freie/r Radiojournalist/in (m/w/d) für Thüringen: langfristiger Auftrag | RADIOSZENE | "
+      "IT-SPECIALIST (f/m/d) | Funkhaus Südtirol | "
      ]
     },
     "DWDL.de": {
-     "gesamt": 81,
+     "gesamt": 86,
      "passend": 3,
      "beispiele": [
       "Social Media Manager / Redakteur (m/w/d) | AlwaysOn Production GmbH | Hamburg",
@@ -84,12 +91,12 @@
      "status": "robots.txt verbietet"
     },
     "ZDF": {
-     "gesamt": 17,
+     "gesamt": 15,
      "passend": 0,
      "beispiele": [
+      "Duale Studium Data Science & KI (B.Sc.) | ZDF | Mainz",
       "2027 - Auszubildende*r Büromanagement Berlin | ZDF | Mainz",
-      "Werkstudent*in (Tagesmagazine Berlin) | ZDF | Berlin",
-      "Referent*in Projektmanagement (Hauptabteilung Finanzen) | ZDF | Mainz"
+      "Werkstudent*in (Tagesmagazine Berlin) | ZDF | Berlin"
      ]
     },
     "ZDF Digital": {
@@ -202,9 +209,9 @@
      "gesamt": 42,
      "passend": 0,
      "beispiele": [
+      "Integrated Campaign Team Leader | RTL Deutschland | Budapest, Dózsa György út 84/A, Hungary",
       "Content Operációs Igazgató | RTL Deutschland | Budapest, Dózsa György út 84/A, Hungary",
-      "Werkstudent Produktvermarktung & Kampagnenmanagement (m/w/d) | RTL Deutschland | Unterföhring, Medienallee 26, Germany",
-      "Werkstudent Licence Management (m/w/d) | RTL Deutschland | Unterföhring, Medienallee 26, Germany"
+      "Praktikum SEO | RTL Deutschland | Köln, Picassoplatz 1, Germany"
      ]
     },
     "UFA (mit UFA Show & Factual)": {
@@ -217,12 +224,12 @@
      ]
     },
     "Banijay Germany (mit Brainpool, Good Times)": {
-     "gesamt": 21,
+     "gesamt": 22,
      "passend": 0,
      "beispiele": [
+      "(Studentische) Aushilfe Ticketing (w/m/d) – Event & Gästeservice | Banijay Germany (mit Brainpool, Good Times) | Leipzig",
       "Fachkraft für Veranstaltungstechnik für Service- und Lagertätigkeiten (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
-      "Mitarbeiter Lagerlogistik (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
-      "Sales & Business Development Manager (m/w/d) für TV- und Live-Events | Banijay Germany (mit Brainpool, Good Times) | Köln"
+      "Mitarbeiter Lagerlogistik (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Köln"
      ]
     },
     "EndemolShine Germany": {
@@ -262,19 +269,27 @@
     }
    },
    "aussortiert": {
-    "titel passt zu keiner rolle": 197,
-    "ausgeschlossen (Titel: volontär)": 8,
-    "älter als 60 Tage": 38,
-    "ausgeschlossen (Titel: social media manager)": 1,
-    "ausgeschlossen (Titel: werkstudent)": 20,
-    "ausgeschlossen (Titel: praktik)": 37,
-    "ausgeschlossen (Titel: studentische)": 3,
-    "ort passt nicht": 1,
+    "titel passt zu keiner rolle": 954,
+    "ausgeschlossen (Titel: social media manager)": 19,
+    "ausgeschlossen (Titel: online marketing)": 24,
+    "ausgeschlossen (Titel: online-marketing)": 7,
+    "ausgeschlossen (Titel: praktik)": 132,
+    "ausgeschlossen (Titel: ausbildung)": 57,
+    "ausgeschlossen (Titel: influencer marketing)": 1,
+    "ausgeschlossen (Titel: werkstudent)": 29,
+    "ausgeschlossen (Titel: volontär)": 20,
+    "ort passt nicht": 9,
+    "ausgeschlossen (Titel: trainee)": 12,
+    "ausgeschlossen (Titel: volontariat)": 11,
+    "ausgeschlossen (Titel: content marketing)": 2,
+    "ausgeschlossen (Titel: performance marketing)": 9,
+    "ausgeschlossen (Titel: social-media-manager)": 1,
+    "ausgeschlossen (Titel: azubi)": 1,
+    "ausgeschlossen (Titel: working student)": 1,
+    "älter als 60 Tage": 37,
+    "ausgeschlossen (Titel: studentische)": 5,
     "ausgeschlossen (Titel: auszubildende)": 1,
     "ausgeschlossen (Titel: wahlstation)": 5,
-    "ausgeschlossen (Titel: trainee)": 3,
-    "ausgeschlossen (Titel: volontariat)": 7,
-    "ausgeschlossen (Titel: ausbildung)": 15,
     "ausgeschlossen (Titel: aushilfe)": 1,
     "ausgeschlossen (Titel: initiativbewerbung)": 8,
     "ausgeschlossen (Titel: duales studium)": 3,
@@ -284,27 +299,26 @@
   },
   "arbeitsagentur": {
    "stellen": 8,
-   "gefunden": 809,
-   "aufrufe": 78,
+   "gefunden": 804,
+   "aufrufe": 77,
    "aussortiert": {
-    "titel passt zu keiner rolle oder ausgeschlossen": 671,
-    "ausgeschlossen (Beruf: ingenieur)": 53,
-    "ausgeschlossen (Beruf: helfer)": 28,
+    "titel passt zu keiner rolle oder ausgeschlossen": 672,
+    "ausgeschlossen (Beruf: ingenieur)": 49,
+    "ausgeschlossen (Beruf: helfer)": 27,
+    "ausgeschlossen (Beruf: animateur)": 4,
     "ausgeschlossen (Beruf: schausteller)": 2,
     "ausgeschlossen (Beruf: hausmeister)": 2,
-    "ausgeschlossen (Beruf: animateur)": 3,
     "ausgeschlossen (Beruf: barmeister)": 1,
     "minijob": 3,
     "ausgeschlossen (Beruf: fmea)": 2,
-    "ausgeschlossen (Beruf: verkäufer)": 9,
-    "ausgeschlossen (Beruf: informatiker)": 19,
-    "ort passt nicht": 4,
-    "ausgeschlossen (Beruf: kundendienstberater)": 4
+    "ausgeschlossen (Beruf: verkäufer)": 8,
+    "ausgeschlossen (Beruf: informatiker)": 18,
+    "ort passt nicht": 3,
+    "ausgeschlossen (Beruf: kundendienstberater)": 5
    }
   }
  },
  "fehler": [
-  "newsroom.de: Abruf fehlgeschlagen: HTTPSConnectionPool(host='www.newsroom.de', port=443): Max retries exceeded with url: /rss/jobs-feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.newsroom.de', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
   "rbb: robots.txt erlaubt den Abruf nicht (https://recruitingapp-5154.de.umantis.com/Jobs/All) – übersprungen",
   "NDR: robots.txt erlaubt den Abruf nicht (https://jobs.ndr.de/Jobs/All) – übersprungen",
   "BR: robots.txt erlaubt den Abruf nicht (https://jobs.br.de/Jobs/All) – übersprungen"
