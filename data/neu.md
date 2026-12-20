@@ -1,16 +1,16 @@
-# Neue Stellen vom 19.12.2026
+# Neue Stellen vom 20.12.2026
 
 **1 neue Stelle** (insgesamt 18 offene Stellen in [alle.md](alle.md)).
 
-## Leitung Redaktion / Show (1)
+## Castings, Werbung & Model (1)
 
-- **[Redaktionsmanager / Chef vom Dienst im Bereich Healthcare (m/w/d)](https://www.newsroom.de/jobs/aktuelle-jobs/journalistische-stellen-mit-leitungsfunktion-2/redaktionsmanager-chef-vom-dienst-im-bereich-healthcare-mwd-573134/)**  
-  newsroom.de · Hamburg
-  <sub>Quelle: newsroom.de · veröffentlicht 2026-12-14 · gefunden am 2026-12-19</sub>
+- **[Castingaufruf für Künstler/Darsteller (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209090632-S)**  
+  Movie Park Germany GmbH Freizeitpark · Bottrop
+  <sub>Quelle: Arbeitsagentur · veröffentlicht 2026-12-18 · gefunden am 2026-12-20 · ⚠️ anderer Ort, evtl. kurzer Einsatz (castingaufruf)</sub>
 
 ---
 
-ℹ️ Beim Abruf gab es 3 Hinweis(e), Details in [run.json](run.json).
+ℹ️ Beim Abruf gab es 4 Hinweis(e), Details in [run.json](run.json).
 
 ---
 

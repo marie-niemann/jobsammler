@@ -1,6 +1,6 @@
 # Alle offenen Stellen (18)
 
-Stand: 19.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
+Stand: 20.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
 
 **Rollen:** [Moderation & Host vor der Kamera (6)](#moderation--host-vor-der-kamera-6) · [Castings, Werbung & Model (2)](#castings-werbung--model-2) · [Musik & Performance (1)](#musik--performance-1) · [Radio & Stimme (3)](#radio--stimme-3) · [Shows & Formate entwickeln (2)](#shows--formate-entwickeln-2) · [Leitung Redaktion / Show (4)](#leitung-redaktion--show-4)
 
@@ -30,9 +30,9 @@ Stand: 19.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.m
 - **[Künstler/Darsteller (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-HO4EHC-CN9-S)**  
   Movie Park Germany GmbH · Bottrop
   <sub>Quelle: Arbeitsagentur · veröffentlicht 2026-12-18 · gefunden am 2026-11-18 · ⚠️ anderer Ort, evtl. kurzer Einsatz (event)</sub>
-- **[Castingaufruf für Künstler/Darsteller (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208599164-S)**  
+- **[Castingaufruf für Künstler/Darsteller (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209090632-S)** 🆕  
   Movie Park Germany GmbH Freizeitpark · Bottrop
-  <sub>Quelle: Arbeitsagentur · veröffentlicht 2026-11-09 · gefunden am 2026-11-14 · ⚠️ anderer Ort, evtl. kurzer Einsatz (castingaufruf)</sub>
+  <sub>Quelle: Arbeitsagentur · veröffentlicht 2026-12-18 · gefunden am 2026-12-20 · ⚠️ anderer Ort, evtl. kurzer Einsatz (castingaufruf)</sub>
 
 ## Musik & Performance (1)
 
@@ -72,6 +72,6 @@ Stand: 19.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.m
 - **[Chef vom Dienst (CvD) - Programmzeitschriften (m/w/d)](https://www.newsroom.de/jobs/aktuelle-jobs/journalistische-stellen-mit-leitungsfunktion-2/chef-vom-dienst-cvd-programmzeitschriften-mwd-572527/)**  
   newsroom.de · Hamburg
   <sub>Quelle: newsroom.de · veröffentlicht 2026-12-01 · gefunden am 2026-12-06</sub>
-- **[Redaktionsmanager / Chef vom Dienst im Bereich Healthcare (m/w/d)](https://www.newsroom.de/jobs/aktuelle-jobs/journalistische-stellen-mit-leitungsfunktion-2/redaktionsmanager-chef-vom-dienst-im-bereich-healthcare-mwd-573134/)** 🆕  
+- **[Redaktionsmanager / Chef vom Dienst im Bereich Healthcare (m/w/d)](https://www.newsroom.de/jobs/aktuelle-jobs/journalistische-stellen-mit-leitungsfunktion-2/redaktionsmanager-chef-vom-dienst-im-bereich-healthcare-mwd-573134/)**  
   newsroom.de · Hamburg
   <sub>Quelle: newsroom.de · veröffentlicht 2026-12-14 · gefunden am 2026-12-19</sub>
