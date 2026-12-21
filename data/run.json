@@ -1,10 +1,10 @@
 {
- "datum": "2026-12-20",
- "gestartet": "2026-12-20T11:07:53+01:00",
- "dauerSekunden": 310,
+ "datum": "2026-12-21",
+ "gestartet": "2026-12-21T12:47:57+01:00",
+ "dauerSekunden": 102,
  "offen": 18,
- "neuHeute": 1,
- "geschlossenHeute": 1,
+ "neuHeute": 0,
+ "geschlossenHeute": 0,
  "geschlossenInDatei": 21,
  "offenProQuelle": {
   "Arbeitsagentur": 6,
@@ -28,6 +28,7 @@
   "Arbeitsagentur",
   "BR Karriere-Feed",
   "Banijay Germany (mit Brainpool, Good Times)",
+  "DWDL.de",
   "Deutschlandradio",
   "EndemolShine Germany",
   "Hessischer Rundfunk",
@@ -50,16 +51,16 @@
  ],
  "quellen": {
   "firmen_und_feeds": {
-   "stellen": 7,
-   "aufrufe": 57,
+   "stellen": 10,
+   "aufrufe": 53,
    "pro_quelle": {
     "newsroom.de": {
      "gesamt": 1000,
      "passend": 3,
      "beispiele": [
-      "Specialist (m/w/d) Public Relations | newsroom.de | Frankfurt am Main",
-      "Praktikum Digital Marketing Communication | newsroom.de | Elchingen",
-      "Pflichtpraktikum im Bereich Unternehmenskommunikation – Schwerpunkt Grafikdesign, Print & Video | newsroom.de | Hildesheim"
+      "Praktikum im Bereich Segment Strategy General Transport & Market Research MB Trucks ab Oktober 2026 | newsroom.de | Leinfelden-Echterdingen",
+      "Designer (m/w/d) Marketing, Kommunikation und Digital Experience | newsroom.de | Dornstadt",
+      "Die Generalzolldirektion sucht für die Direktion X-Financial Intelligence Unit (FIU)-eine Referentin bzw. einen Referenten (m/w/d) für Pressearbeit am Dienstort Köln | newsroom.de | Köln"
      ]
     },
     "RADIOSZENE": {
@@ -72,7 +73,13 @@
      ]
     },
     "DWDL.de": {
-     "status": "Fehler"
+     "gesamt": 86,
+     "passend": 3,
+     "beispiele": [
+      "Social Media Manager / Redakteur (m/w/d) | AlwaysOn Production GmbH | Hamburg",
+      "Artist Manager Social Media (m/f/d) | BWM Communications | Köln",
+      "TV-Redakteur / Autor (m/w/d) | KELVINFILM GmbH | Wiesbaden"
+     ]
     },
     "rbb": {
      "status": "robots.txt verbietet"
@@ -84,12 +91,12 @@
      "status": "robots.txt verbietet"
     },
     "ZDF": {
-     "gesamt": 15,
+     "gesamt": 16,
      "passend": 0,
      "beispiele": [
-      "News-Redakteur*in mit Schwerpunkt Datenjournalismus | ZDF | Mainz",
-      "Duale Studium Data Science & KI (B.Sc.) | ZDF | Mainz",
-      "2027 - Auszubildende*r Büromanagement Berlin | ZDF | Mainz"
+      "Werkstudent*in Prozessmanagement und Organisationsentwicklung | ZDF | Mainz",
+      "Network Engineer / Netzwerkingenieur (m/w/d) | Cisco & Cloud Networking | ZDF | Mainz",
+      "News-Redakteur*in mit Schwerpunkt Datenjournalismus | ZDF | Mainz"
      ]
     },
     "ZDF Digital": {
@@ -190,30 +197,30 @@
      ]
     },
     "ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven)": {
-     "gesamt": 30,
+     "gesamt": 32,
      "passend": 0,
      "beispiele": [
-      "Backend Developer - Java/Spring & SQL (m/f/d) 1 1 1 1 1 1 1 | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Porto, Portugal, PT",
-      "Praktikum Joyn Analytics & Performance Steering (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
-      "Praktikum Product Management Advanced TV (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802"
+      "Produktionsleiter (m/w/d) Creator, Reality & Digital Entertainment | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Köln, DE, 50667",
+      "Executive Producer (m/w/d) Digital Entertainment | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Köln, DE, 50667",
+      "Backend Developer - Java/Spring & SQL (m/f/d) 1 1 1 1 1 1 1 | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Porto, Portugal, PT"
      ]
     },
     "RTL Deutschland": {
-     "gesamt": 42,
+     "gesamt": 46,
      "passend": 0,
      "beispiele": [
-      "Internship in Information Security Services | RTL Deutschland | Luxembourg, 43, Boulevard Pierre Frieden, Luxembourg",
-      "Integrated Campaign Team Leader | RTL Deutschland | Budapest, Dózsa György út 84/A, Hungary",
-      "Content Operációs Igazgató | RTL Deutschland | Budapest, Dózsa György út 84/A, Hungary"
+      "Volontariat Social Media | RTL Deutschland | Köln, Picassoplatz 1, Germany",
+      "Werkstudent Social Media (w/m/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany",
+      "Redakteur Produkttest (w/m/d) | RTL Deutschland | Hamburg, Koreastrasse 7, Germany"
      ]
     },
     "UFA (mit UFA Show & Factual)": {
-     "gesamt": 3,
+     "gesamt": 4,
      "passend": 0,
      "beispiele": [
       "Ausbildung Mediengestaltende Bild & Ton (all genders) | UFA Serial Drama | Potsdam",
-      "Group Head of Communication (all genders) | UFA | Berlin",
-      "Zentrale Filmgeschäftsführung (all genders) | UFA | Berlin"
+      "Corporate Development & Strategy Manager (all genders) | UFA | Berlin",
+      "Group Head of Communication (all genders) | UFA | Berlin"
      ]
     },
     "Banijay Germany (mit Brainpool, Good Times)": {
@@ -262,28 +269,28 @@
     }
    },
    "aussortiert": {
-    "titel passt zu keiner rolle": 892,
     "ausgeschlossen (Titel: praktik)": 116,
+    "titel passt zu keiner rolle": 974,
+    "ausgeschlossen (Titel: werkstudent)": 29,
+    "ausgeschlossen (Titel: volontariat)": 15,
+    "ausgeschlossen (Titel: volontär)": 20,
+    "ausgeschlossen (Titel: online marketing)": 24,
+    "ausgeschlossen (Titel: content marketing)": 3,
     "ausgeschlossen (Titel: influencer marketing)": 3,
-    "ausgeschlossen (Titel: social media manager)": 20,
-    "ausgeschlossen (Titel: online marketing)": 26,
-    "ausgeschlossen (Titel: online-marketing)": 8,
-    "ausgeschlossen (Titel: ausbildung)": 58,
-    "ausgeschlossen (Titel: performance marketing)": 11,
-    "ausgeschlossen (Titel: werkstudent)": 23,
-    "ausgeschlossen (Titel: volontär)": 16,
-    "ort passt nicht": 7,
+    "ausgeschlossen (Titel: social media manager)": 21,
+    "ausgeschlossen (Titel: online-marketing)": 7,
+    "ausgeschlossen (Titel: ausbildung)": 52,
+    "ausgeschlossen (Titel: performance marketing)": 10,
+    "ort passt nicht": 8,
     "ausgeschlossen (Titel: trainee)": 11,
-    "ausgeschlossen (Titel: volontariat)": 11,
-    "ausgeschlossen (Titel: content marketing)": 2,
     "ausgeschlossen (Titel: social-media-manager)": 1,
     "ausgeschlossen (Titel: azubi)": 1,
     "älter als 60 Tage": 38,
+    "ausgeschlossen (Titel: studentische)": 5,
     "ausgeschlossen (Titel: auszubildende)": 1,
     "ausgeschlossen (Titel: wahlstation)": 5,
     "ausgeschlossen (Titel: aushilfe)": 1,
     "ausgeschlossen (Titel: initiativbewerbung)": 8,
-    "ausgeschlossen (Titel: studentische)": 3,
     "ausgeschlossen (Titel: duales studium)": 3,
     "ausgeschlossen (Titel: minijob)": 2,
     "ausgeschlossen (Titel: referendar)": 2
@@ -291,27 +298,26 @@
   },
   "arbeitsagentur": {
    "stellen": 7,
-   "gefunden": 805,
-   "aufrufe": 77,
+   "gefunden": 796,
+   "aufrufe": 76,
    "aussortiert": {
-    "titel passt zu keiner rolle oder ausgeschlossen": 673,
-    "ausgeschlossen (Beruf: ingenieur)": 50,
-    "ausgeschlossen (Beruf: helfer)": 27,
-    "ausgeschlossen (Beruf: animateur)": 4,
+    "titel passt zu keiner rolle oder ausgeschlossen": 668,
+    "ausgeschlossen (Beruf: ingenieur)": 51,
+    "ausgeschlossen (Beruf: helfer)": 25,
+    "ausgeschlossen (Beruf: animateur)": 3,
     "ausgeschlossen (Beruf: schausteller)": 2,
     "ausgeschlossen (Beruf: hausmeister)": 2,
     "ausgeschlossen (Beruf: barmeister)": 1,
     "minijob": 3,
     "ausgeschlossen (Beruf: fmea)": 2,
-    "ausgeschlossen (Beruf: verkäufer)": 8,
-    "ausgeschlossen (Beruf: informatiker)": 18,
+    "ausgeschlossen (Beruf: verkäufer)": 7,
+    "ausgeschlossen (Beruf: informatiker)": 15,
     "ort passt nicht": 3,
-    "ausgeschlossen (Beruf: kundendienstberater)": 5
+    "ausgeschlossen (Beruf: kundendienstberater)": 7
    }
   }
  },
  "fehler": [
-  "DWDL.de: Abruf fehlgeschlagen: HTTPSConnectionPool(host='www.dwdl.de', port=443): Max retries exceeded with url: /jobboerse/alle-anzeigen.html?typ=alle (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.dwdl.de', port=443) at 0x7f07dec71b80>, 'Connection to www.dwdl.de timed out. (connect timeout=30)'))",
   "rbb: robots.txt erlaubt den Abruf nicht (https://recruitingapp-5154.de.umantis.com/Jobs/All) – übersprungen",
   "NDR: robots.txt erlaubt den Abruf nicht (https://jobs.ndr.de/Jobs/All) – übersprungen",
   "BR: robots.txt erlaubt den Abruf nicht (https://jobs.br.de/Jobs/All) – übersprungen"

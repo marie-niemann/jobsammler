@@ -1,16 +1,10 @@
-# Neue Stellen vom 20.12.2026
+# Neue Stellen vom 21.12.2026
 
-**1 neue Stelle** (insgesamt 18 offene Stellen in [alle.md](alle.md)).
-
-## Castings, Werbung & Model (1)
-
-- **[Castingaufruf für Künstler/Darsteller (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209090632-S)**  
-  Movie Park Germany GmbH Freizeitpark · Bottrop
-  <sub>Quelle: Arbeitsagentur · veröffentlicht 2026-12-18 · gefunden am 2026-12-20 · ⚠️ anderer Ort, evtl. kurzer Einsatz (castingaufruf)</sub>
+Heute sind keine neuen passenden Stellen dazugekommen.
 
 ---
 
-ℹ️ Beim Abruf gab es 4 Hinweis(e), Details in [run.json](run.json).
+ℹ️ Beim Abruf gab es 3 Hinweis(e), Details in [run.json](run.json).
 
 ---
 
