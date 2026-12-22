@@ -1,10 +1,10 @@
-# Alle offenen Stellen (18)
+# Alle offenen Stellen (20)
 
-Stand: 21.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
+Stand: 22.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
 
-**Rollen:** [Moderation & Host vor der Kamera (6)](#moderation--host-vor-der-kamera-6) · [Castings, Werbung & Model (2)](#castings-werbung--model-2) · [Musik & Performance (1)](#musik--performance-1) · [Radio & Stimme (3)](#radio--stimme-3) · [Shows & Formate entwickeln (2)](#shows--formate-entwickeln-2) · [Leitung Redaktion / Show (4)](#leitung-redaktion--show-4)
+**Rollen:** [Moderation & Host vor der Kamera (7)](#moderation--host-vor-der-kamera-7) · [Castings, Werbung & Model (2)](#castings-werbung--model-2) · [Musik & Performance (1)](#musik--performance-1) · [Radio & Stimme (4)](#radio--stimme-4) · [Shows & Formate entwickeln (2)](#shows--formate-entwickeln-2) · [Leitung Redaktion / Show (4)](#leitung-redaktion--show-4)
 
-## Moderation & Host vor der Kamera (6)
+## Moderation & Host vor der Kamera (7)
 
 - **[Jungmoderator/in (m/w/d) | Absolut Radio](https://www.radioszene.de/219068/antenne-deutschland-jungmoderator.html)**  
   Antenne Deutschland · München
@@ -12,6 +12,9 @@ Stand: 21.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.m
 - **[Delivery Driver /Logistics Specialist /Food (im Bereich Catering) Food Presenter (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004022510-S)**  
   Hagen Lindemann GbR · Hamburg
   <sub>Quelle: Arbeitsagentur · veröffentlicht 2026-11-16 · gefunden am 2026-11-17</sub>
+- **[Freie Mitarbeit - On-Air-Strategie Team von hr3](https://www.hr.de/karriere/alle-angebote/freie-mitarbeit/freie-mitarbeit---on-air-strategie-team-von-hr3-v1,freie-mitarbeit-hr-on-air-strategie-100.html)** 🆕  
+  Hessischer Rundfunk · Frankfurt
+  <sub>Quelle: Hessischer Rundfunk · gefunden am 2026-12-22</sub>
 - **[Radio-Moderator*in für Frühsendung](https://www.radioszene.de/218828/hr1-radio-moderatorin-fruehsendung.html)**  
   hr1 · Frankfurt
   <sub>Quelle: RADIOSZENE · veröffentlicht 2026-10-29 · gefunden am 2026-11-14 · ⚠️ Ort aus dem Anzeigentext</sub>
@@ -40,7 +43,7 @@ Stand: 21.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.m
   NDR Karriere-Feed · Hamburg
   <sub>Quelle: NDR Karriere-Feed · veröffentlicht 2025-06-17 · gefunden am 2026-11-14</sub>
 
-## Radio & Stimme (3)
+## Radio & Stimme (4)
 
 - **[Radiomoderation (w/m/d) bei Bayern 3 in freier Mitarbeit](https://jobs.br.de/Vacancies/1486/Description/1)**  
   BR · München · Befristung: befristet
@@ -48,6 +51,9 @@ Stand: 21.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.m
 - **[Redaktionelle freie Mitarbeit (w/m/d) für Bayern 3 Morningshow & Tagesprogramm](https://jobs.br.de/Vacancies/1470/Description/1)**  
   BR · München · Befristung: befristet
   <sub>Quelle: BR · gefunden am 2026-12-02</sub>
+- **[Radiomoderation (w/m/d) bei Bayern 3 in freier Mitarbeit](https://www.newsroom.de/jobs/aktuelle-jobs/film-tv-radio-10/radiomoderation-wmd-bei-bayern-3-in-freier-mitarbeit-573389/)** 🆕  
+  newsroom.de · München
+  <sub>Quelle: newsroom.de · veröffentlicht 2026-12-19 · gefunden am 2026-12-22</sub>
 - **[Redaktionelle Mitarbeit (w/m/d) für Bayern 3 Morningshow & Tagesprogramm](https://www.newsroom.de/jobs/aktuelle-jobs/film-tv-radio-10/redaktionelle-mitarbeit-wmd-fuer-bayern-3-morningshow-tagesprogramm-572754/)**  
   newsroom.de · München
   <sub>Quelle: newsroom.de · veröffentlicht 2026-12-03 · gefunden am 2026-12-08</sub>

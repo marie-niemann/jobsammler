@@ -1,0 +1,327 @@
+{
+ "datum": "2026-12-22",
+ "gestartet": "2026-12-22T12:35:23+01:00",
+ "dauerSekunden": 92,
+ "offen": 20,
+ "neuHeute": 2,
+ "geschlossenHeute": 0,
+ "geschlossenInDatei": 21,
+ "offenProQuelle": {
+  "Arbeitsagentur": 6,
+  "newsroom.de": 4,
+  "DWDL.de": 3,
+  "RADIOSZENE": 3,
+  "BR": 2,
+  "Hessischer Rundfunk": 1,
+  "NDR Karriere-Feed": 1
+ },
+ "offenProRolle": {
+  "host": 7,
+  "radio": 4,
+  "leitung": 4,
+  "casting": 2,
+  "format": 2,
+  "musik": 1
+ },
+ "zusammengefuehrt": 1,
+ "quellenOk": [
+  "ARD Programmdirektion",
+  "Arbeitsagentur",
+  "BR Karriere-Feed",
+  "Banijay Germany (mit Brainpool, Good Times)",
+  "DWDL.de",
+  "Deutschlandradio",
+  "EndemolShine Germany",
+  "Hessischer Rundfunk",
+  "ITV Studios Germany",
+  "MDR",
+  "NDR Karriere-Feed",
+  "ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven)",
+  "RADIOSZENE",
+  "RTL Deutschland",
+  "Radio Bremen",
+  "SWR und funk",
+  "Saarländischer Rundfunk",
+  "Seapoint Productions",
+  "UFA (mit UFA Show & Factual)",
+  "ZDF",
+  "ZDF Digital",
+  "ZDF Karriere-Feed",
+  "btf (bildundtonfabrik)",
+  "newsroom.de"
+ ],
+ "quellen": {
+  "firmen_und_feeds": {
+   "stellen": 12,
+   "aufrufe": 53,
+   "pro_quelle": {
+    "newsroom.de": {
+     "gesamt": 1000,
+     "passend": 4,
+     "beispiele": [
+      "Praktikum im Bereich Market Intelligence - Market Research bei Mercedes-Benz Trucks ab März 2027 | newsroom.de | Leinfelden-Echterdingen",
+      "Praktikant*in Marketing [all genders] | newsroom.de | Berlin",
+      "Praktikum im Bereich Market Intelligence - Internationale Wettbewerbsanalyse bei Mercedes-Benz Trucks ab April 2027 | newsroom.de | Leinfelden-Echterdingen"
+     ]
+    },
+    "RADIOSZENE": {
+     "gesamt": 50,
+     "passend": 3,
+     "beispiele": [
+      "Referent/-in Programm und Redaktionsassistenz (m/w/d) | bigFM | ",
+      "Redakteur/in (w/m/d) als Teamleitung Wort bei DASDING vom SWR | SWR | ",
+      "IT-SPECIALIST (f/m/d) | Funkhaus Südtirol | "
+     ]
+    },
+    "DWDL.de": {
+     "gesamt": 90,
+     "passend": 3,
+     "beispiele": [
+      "Digital Sales Manager (m/w/d) International Factual & Documentary Distribution | Autentic GmbH | Oberhaching bei München",
+      "Autor*innen für ein YouTube-Format zum Thema KI | Autentic GmbH | Oberhaching bei München",
+      "Social Media Manager / Redakteur (m/w/d) | AlwaysOn Production GmbH | Hamburg"
+     ]
+    },
+    "rbb": {
+     "status": "robots.txt verbietet"
+    },
+    "NDR": {
+     "status": "robots.txt verbietet"
+    },
+    "BR": {
+     "status": "robots.txt verbietet"
+    },
+    "ZDF": {
+     "gesamt": 18,
+     "passend": 0,
+     "beispiele": [
+      "Praktikum Landesstudio Hessen (04/2027 - 05/2027) | ZDF | Wiesbaden",
+      "Werkstudent*in (Requisitenhilfe / Fahrer*in) | ZDF | Mainz",
+      "Werkstudent*in | ZDF | Düsseldorf"
+     ]
+    },
+    "ZDF Digital": {
+     "gesamt": 10,
+     "passend": 0,
+     "beispiele": [
+      "(Senior) Software Developer (m/w/d) | ZDF Digital | Mainz oder Berlin, Mobile Office",
+      "Erste*r Motion Designer*in Social Media (m/w/d) | ZDF Digital | Mainz oder Berlin, Mobile Office",
+      "IT-Systemadministrator*in (m/w/d) | ZDF Digital | Mainz, Mobile Office"
+     ]
+    },
+    "Hessischer Rundfunk": {
+     "gesamt": 13,
+     "passend": 1,
+     "beispiele": [
+      "Controller*in | Hessischer Rundfunk | Frankfurt am Main",
+      "Freie Mitarbeit - On-Air-Strategie Team von hr3 | Hessischer Rundfunk | Frankfurt am Main",
+      "Assistent*in (Teilzeit – 20 Wochenstunden) | Hessischer Rundfunk | Frankfurt am Main"
+     ]
+    },
+    "Deutschlandradio": {
+     "gesamt": 2,
+     "passend": 0,
+     "beispiele": [
+      "Praktikant/in (m/w/d) in der Abteilung Dokumentation und Archive | Deutschlandradio | Berlin,, Köln",
+      "Aushilfen (m/w/d) Redaktions-Assistenz, Sekretariat oder Sachbearbeitung - Funkhaus Köln oder Berlin | Deutschlandradio | Berlin,, Köln"
+     ]
+    },
+    "Radio Bremen": {
+     "gesamt": 4,
+     "passend": 0,
+     "beispiele": [
+      "Sekretär:in/Assistenz | Radio Bremen | Bremen",
+      "Compliance-Beauftragte:r | Radio Bremen | Bremen",
+      "Journalistisches Volontariat | Radio Bremen | Bremen,, Bremerhaven"
+     ]
+    },
+    "Saarländischer Rundfunk": {
+     "gesamt": 4,
+     "passend": 0,
+     "beispiele": [
+      "Auszubildende/n zum Kaufmann/zur Kauffrau für Büromanagement (m/w/d) | Saarländischer Rundfunk | Saarbrücken",
+      "Auszubildende/n zum/zur Fachinformatiker/in (m/w/d) - Fachrichtung Systemintegration | Saarländischer Rundfunk | Saarbrücken",
+      "Referent/in der Personalleitung (m/w/d) | Saarländischer Rundfunk | Saarbrücken"
+     ]
+    },
+    "NDR Karriere-Feed": {
+     "gesamt": 12,
+     "passend": 1,
+     "beispiele": [
+      "Wir machen Medien. Gemeinsam mit dir. | NDR Karriere-Feed | Hamburg",
+      "Der NDR als Arbeitgeber | NDR Karriere-Feed | Hamburg",
+      "Unsere Benefits | NDR Karriere-Feed | Hamburg"
+     ]
+    },
+    "ZDF Karriere-Feed": {
+     "gesamt": 18,
+     "passend": 0,
+     "beispiele": [
+      "Ein ZDF für alle | ZDF Karriere-Feed | ",
+      "Trainee \"Medienrecherche\" oder \"Sport\" | ZDF Karriere-Feed | ",
+      "Schülerpraktika | ZDF Karriere-Feed | "
+     ]
+    },
+    "SWR und funk": {
+     "gesamt": 13,
+     "passend": 0,
+     "beispiele": [
+      "Betriebswirtschaft | Administration | SWR und funk | ",
+      "Handwerk | Medienproduktion | SWR und funk | ",
+      "IT | Technik | SWR und funk | "
+     ]
+    },
+    "MDR": {
+     "gesamt": 13,
+     "passend": 0,
+     "beispiele": [
+      "Das bietet der MDR als Arbeitgeber seinen Mitarbeitenden | MDR | Leipzig",
+      "Stellenangebote | MDR | Leipzig",
+      "Beschäftigungsangebote und Minijobs für Studierende und Aushilfen | MDR | Leipzig"
+     ]
+    },
+    "BR Karriere-Feed": {
+     "gesamt": 14,
+     "passend": 0,
+     "beispiele": [
+      "BR als Arbeitgeber: Aus Überzeugung beim BR | BR Karriere-Feed | München",
+      "Das bieten wir: Die Benefits des Bayerischen Rundfunks | BR Karriere-Feed | München",
+      "Der BR in Zahlen: Programme, Finanzen, Mitarbeitende und mehr | BR Karriere-Feed | München"
+     ]
+    },
+    "ARD Programmdirektion": {
+     "gesamt": 5,
+     "passend": 0,
+     "beispiele": [
+      "Freie Stellen in der ARD-Programmdirektion | ARD Programmdirektion | München",
+      "Karriere in der ARD – Ausbildungs-, Job- und Stellenangebote | ARD Programmdirektion | München",
+      "Kontakt zur ARD-Programmdirektion | ARD Programmdirektion | München"
+     ]
+    },
+    "ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven)": {
+     "gesamt": 31,
+     "passend": 0,
+     "beispiele": [
+      "Praktikum Live Communications - Eventmanagement (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
+      "Executive Producer (m/w/d) Digital Entertainment | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Köln, DE, 50667",
+      "Produktionsleiter (m/w/d) Creator, Reality & Digital Entertainment | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Köln, DE, 50667"
+     ]
+    },
+    "RTL Deutschland": {
+     "gesamt": 47,
+     "passend": 0,
+     "beispiele": [
+      "Ausbildung Mediengestaltung Bild und Ton (w/m/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany",
+      "Senior Backend Developer (w/m/d) | RTL Deutschland | Hamburg, Koreastrasse 7, Germany",
+      "Associate Group Controlling and Reporting (m/f/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany"
+     ]
+    },
+    "UFA (mit UFA Show & Factual)": {
+     "gesamt": 4,
+     "passend": 0,
+     "beispiele": [
+      "Ausbildung Mediengestaltende Bild & Ton (all genders) | UFA Serial Drama | Potsdam",
+      "Corporate Development & Strategy Manager (all genders) | UFA | Berlin",
+      "Group Head of Communication (all genders) | UFA | Berlin"
+     ]
+    },
+    "Banijay Germany (mit Brainpool, Good Times)": {
+     "gesamt": 22,
+     "passend": 0,
+     "beispiele": [
+      "(Studentische) Aushilfe Ticketing (w/m/d) – Event & Gästeservice | Banijay Germany (mit Brainpool, Good Times) | Leipzig",
+      "Fachkraft für Veranstaltungstechnik für Service- und Lagertätigkeiten (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
+      "Mitarbeiter Lagerlogistik (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Köln"
+     ]
+    },
+    "EndemolShine Germany": {
+     "gesamt": 3,
+     "passend": 0,
+     "beispiele": [
+      "Pflicht/-Orientierungspraktikant Redaktion (w/m/d) | EndemolShine Germany | Köln",
+      "Praktikum (w/m/d) Requisite | EndemolShine Germany | Köln",
+      "Initiativbewerbungen (w/m/d) | EndemolShine Germany | Köln"
+     ]
+    },
+    "Seapoint Productions": {
+     "gesamt": 3,
+     "passend": 0,
+     "beispiele": [
+      "AUSBILDUNG KAUFFRAU/- MANN FÜR AUDIOVISUELLE MEDIEN (m/w/d) | Seapoint Productions | Köln",
+      "PRAKTIKANT:IN POSTPRODUKTION SHOW (m/w/d) | Seapoint Productions | Köln",
+      "JOIN TEAM SEAPOINT (m/w/d) | Seapoint Productions | Köln"
+     ]
+    },
+    "btf (bildundtonfabrik)": {
+     "gesamt": 2,
+     "passend": 0,
+     "beispiele": [
+      "Motion Designer:in 2D & 3D (all gender) | btf (bildundtonfabrik) | Köln",
+      "Post Production Producer:in mit Schwerpunkt Werbung (all gender) | btf (bildundtonfabrik) | Köln"
+     ]
+    },
+    "ITV Studios Germany": {
+     "gesamt": 3,
+     "passend": 0,
+     "beispiele": [
+      "Flexible Office Management Aushilfe (all genders) als Minijob | ITV Studios Germany | Köln",
+      "Initiativbewerbung | ITV Studios Germany | Köln, Berlin Genthiner Str., Berlin Adlershof",
+      "Social Media Producer*in (all genders) | ITV Studios Germany | Köln"
+     ]
+    }
+   },
+   "aussortiert": {
+    "ausgeschlossen (Titel: praktik)": 122,
+    "titel passt zu keiner rolle": 973,
+    "ausgeschlossen (Titel: auszubildende)": 4,
+    "ausgeschlossen (Titel: influencer marketing)": 4,
+    "ausgeschlossen (Titel: werkstudent)": 34,
+    "ort passt nicht": 10,
+    "ausgeschlossen (Titel: online marketing)": 24,
+    "ausgeschlossen (Titel: volontariat)": 15,
+    "ausgeschlossen (Titel: volontär)": 20,
+    "ausgeschlossen (Titel: content marketing)": 3,
+    "ausgeschlossen (Titel: social media manager)": 16,
+    "ausgeschlossen (Titel: online-marketing)": 7,
+    "ausgeschlossen (Titel: ausbildung)": 50,
+    "ausgeschlossen (Titel: performance marketing)": 10,
+    "ausgeschlossen (Titel: trainee)": 11,
+    "ausgeschlossen (Titel: social-media-manager)": 1,
+    "ausgeschlossen (Titel: azubi)": 1,
+    "älter als 60 Tage": 38,
+    "ausgeschlossen (Titel: studentische)": 5,
+    "ausgeschlossen (Titel: wahlstation)": 5,
+    "ausgeschlossen (Titel: aushilfe)": 1,
+    "ausgeschlossen (Titel: initiativbewerbung)": 8,
+    "ausgeschlossen (Titel: duales studium)": 3,
+    "ausgeschlossen (Titel: minijob)": 2,
+    "ausgeschlossen (Titel: referendar)": 2
+   }
+  },
+  "arbeitsagentur": {
+   "stellen": 7,
+   "gefunden": 796,
+   "aufrufe": 77,
+   "aussortiert": {
+    "titel passt zu keiner rolle oder ausgeschlossen": 677,
+    "ausgeschlossen (Beruf: ingenieur)": 47,
+    "ausgeschlossen (Beruf: helfer)": 17,
+    "ausgeschlossen (Beruf: animateur)": 3,
+    "ausgeschlossen (Beruf: schausteller)": 2,
+    "ausgeschlossen (Beruf: hausmeister)": 2,
+    "ausgeschlossen (Beruf: barmeister)": 1,
+    "minijob": 3,
+    "ausgeschlossen (Beruf: fmea)": 2,
+    "ausgeschlossen (Beruf: verkäufer)": 7,
+    "ausgeschlossen (Beruf: informatiker)": 17,
+    "ort passt nicht": 4,
+    "ausgeschlossen (Beruf: kundendienstberater)": 7
+   }
+  }
+ },
+ "fehler": [
+  "rbb: robots.txt erlaubt den Abruf nicht (https://recruitingapp-5154.de.umantis.com/Jobs/All) – übersprungen",
+  "NDR: robots.txt erlaubt den Abruf nicht (https://jobs.ndr.de/Jobs/All) – übersprungen",
+  "BR: robots.txt erlaubt den Abruf nicht (https://jobs.br.de/Jobs/All) – übersprungen"
+ ]
+}

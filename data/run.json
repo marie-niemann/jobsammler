@@ -1,23 +1,24 @@
 {
- "datum": "2026-12-21",
- "gestartet": "2026-12-21T12:47:57+01:00",
- "dauerSekunden": 102,
- "offen": 18,
- "neuHeute": 0,
+ "datum": "2026-12-22",
+ "gestartet": "2026-12-22T12:35:23+01:00",
+ "dauerSekunden": 92,
+ "offen": 20,
+ "neuHeute": 2,
  "geschlossenHeute": 0,
  "geschlossenInDatei": 21,
  "offenProQuelle": {
   "Arbeitsagentur": 6,
-  "newsroom.de": 3,
+  "newsroom.de": 4,
   "DWDL.de": 3,
   "RADIOSZENE": 3,
   "BR": 2,
+  "Hessischer Rundfunk": 1,
   "NDR Karriere-Feed": 1
  },
  "offenProRolle": {
-  "host": 6,
+  "host": 7,
+  "radio": 4,
   "leitung": 4,
-  "radio": 3,
   "casting": 2,
   "format": 2,
   "musik": 1
@@ -51,16 +52,16 @@
  ],
  "quellen": {
   "firmen_und_feeds": {
-   "stellen": 10,
+   "stellen": 12,
    "aufrufe": 53,
    "pro_quelle": {
     "newsroom.de": {
      "gesamt": 1000,
-     "passend": 3,
+     "passend": 4,
      "beispiele": [
-      "Praktikum im Bereich Segment Strategy General Transport & Market Research MB Trucks ab Oktober 2026 | newsroom.de | Leinfelden-Echterdingen",
-      "Designer (m/w/d) Marketing, Kommunikation und Digital Experience | newsroom.de | Dornstadt",
-      "Die Generalzolldirektion sucht für die Direktion X-Financial Intelligence Unit (FIU)-eine Referentin bzw. einen Referenten (m/w/d) für Pressearbeit am Dienstort Köln | newsroom.de | Köln"
+      "Praktikum im Bereich Market Intelligence - Market Research bei Mercedes-Benz Trucks ab März 2027 | newsroom.de | Leinfelden-Echterdingen",
+      "Praktikant*in Marketing [all genders] | newsroom.de | Berlin",
+      "Praktikum im Bereich Market Intelligence - Internationale Wettbewerbsanalyse bei Mercedes-Benz Trucks ab April 2027 | newsroom.de | Leinfelden-Echterdingen"
      ]
     },
     "RADIOSZENE": {
@@ -73,12 +74,12 @@
      ]
     },
     "DWDL.de": {
-     "gesamt": 86,
+     "gesamt": 90,
      "passend": 3,
      "beispiele": [
-      "Social Media Manager / Redakteur (m/w/d) | AlwaysOn Production GmbH | Hamburg",
-      "Artist Manager Social Media (m/f/d) | BWM Communications | Köln",
-      "TV-Redakteur / Autor (m/w/d) | KELVINFILM GmbH | Wiesbaden"
+      "Digital Sales Manager (m/w/d) International Factual & Documentary Distribution | Autentic GmbH | Oberhaching bei München",
+      "Autor*innen für ein YouTube-Format zum Thema KI | Autentic GmbH | Oberhaching bei München",
+      "Social Media Manager / Redakteur (m/w/d) | AlwaysOn Production GmbH | Hamburg"
      ]
     },
     "rbb": {
@@ -91,12 +92,12 @@
      "status": "robots.txt verbietet"
     },
     "ZDF": {
-     "gesamt": 16,
+     "gesamt": 18,
      "passend": 0,
      "beispiele": [
-      "Werkstudent*in Prozessmanagement und Organisationsentwicklung | ZDF | Mainz",
-      "Network Engineer / Netzwerkingenieur (m/w/d) | Cisco & Cloud Networking | ZDF | Mainz",
-      "News-Redakteur*in mit Schwerpunkt Datenjournalismus | ZDF | Mainz"
+      "Praktikum Landesstudio Hessen (04/2027 - 05/2027) | ZDF | Wiesbaden",
+      "Werkstudent*in (Requisitenhilfe / Fahrer*in) | ZDF | Mainz",
+      "Werkstudent*in | ZDF | Düsseldorf"
      ]
     },
     "ZDF Digital": {
@@ -109,12 +110,12 @@
      ]
     },
     "Hessischer Rundfunk": {
-     "gesamt": 10,
-     "passend": 0,
+     "gesamt": 13,
+     "passend": 1,
      "beispiele": [
-      "Schulpraktika | Hessischer Rundfunk | Frankfurt am Main",
-      "Praktikum in der hr-Dachmarken-Social-Media-Redaktion des Hessischen Rundfunks | Hessischer Rundfunk | Frankfurt am Main",
-      "Trainee Strategie- und Unternehmensentwicklung, Hessischer Rundfunk Frankfurt | Hessischer Rundfunk | Frankfurt am Main"
+      "Controller*in | Hessischer Rundfunk | Frankfurt am Main",
+      "Freie Mitarbeit - On-Air-Strategie Team von hr3 | Hessischer Rundfunk | Frankfurt am Main",
+      "Assistent*in (Teilzeit – 20 Wochenstunden) | Hessischer Rundfunk | Frankfurt am Main"
      ]
     },
     "Deutschlandradio": {
@@ -135,11 +136,12 @@
      ]
     },
     "Saarländischer Rundfunk": {
-     "gesamt": 2,
+     "gesamt": 4,
      "passend": 0,
      "beispiele": [
-      "Referent/in der Personalleitung (m/w/d) | Saarländischer Rundfunk | Saarbrücken",
-      "Verwaltungsstation/Wahlstation Rechtsanwaltsstation II für Rechtsreferendarinnen/Rechtsreferendare (m/w/d) | Saarländischer Rundfunk | Saarbrücken"
+      "Auszubildende/n zum Kaufmann/zur Kauffrau für Büromanagement (m/w/d) | Saarländischer Rundfunk | Saarbrücken",
+      "Auszubildende/n zum/zur Fachinformatiker/in (m/w/d) - Fachrichtung Systemintegration | Saarländischer Rundfunk | Saarbrücken",
+      "Referent/in der Personalleitung (m/w/d) | Saarländischer Rundfunk | Saarbrücken"
      ]
     },
     "NDR Karriere-Feed": {
@@ -197,21 +199,21 @@
      ]
     },
     "ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven)": {
-     "gesamt": 32,
+     "gesamt": 31,
      "passend": 0,
      "beispiele": [
-      "Produktionsleiter (m/w/d) Creator, Reality & Digital Entertainment | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Köln, DE, 50667",
+      "Praktikum Live Communications - Eventmanagement (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
       "Executive Producer (m/w/d) Digital Entertainment | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Köln, DE, 50667",
-      "Backend Developer - Java/Spring & SQL (m/f/d) 1 1 1 1 1 1 1 | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Porto, Portugal, PT"
+      "Produktionsleiter (m/w/d) Creator, Reality & Digital Entertainment | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Köln, DE, 50667"
      ]
     },
     "RTL Deutschland": {
-     "gesamt": 46,
+     "gesamt": 47,
      "passend": 0,
      "beispiele": [
-      "Volontariat Social Media | RTL Deutschland | Köln, Picassoplatz 1, Germany",
-      "Werkstudent Social Media (w/m/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany",
-      "Redakteur Produkttest (w/m/d) | RTL Deutschland | Hamburg, Koreastrasse 7, Germany"
+      "Ausbildung Mediengestaltung Bild und Ton (w/m/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany",
+      "Senior Backend Developer (w/m/d) | RTL Deutschland | Hamburg, Koreastrasse 7, Germany",
+      "Associate Group Controlling and Reporting (m/f/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany"
      ]
     },
     "UFA (mit UFA Show & Factual)": {
@@ -269,25 +271,25 @@
     }
    },
    "aussortiert": {
-    "ausgeschlossen (Titel: praktik)": 116,
-    "titel passt zu keiner rolle": 974,
-    "ausgeschlossen (Titel: werkstudent)": 29,
+    "ausgeschlossen (Titel: praktik)": 122,
+    "titel passt zu keiner rolle": 973,
+    "ausgeschlossen (Titel: auszubildende)": 4,
+    "ausgeschlossen (Titel: influencer marketing)": 4,
+    "ausgeschlossen (Titel: werkstudent)": 34,
+    "ort passt nicht": 10,
+    "ausgeschlossen (Titel: online marketing)": 24,
     "ausgeschlossen (Titel: volontariat)": 15,
     "ausgeschlossen (Titel: volontär)": 20,
-    "ausgeschlossen (Titel: online marketing)": 24,
     "ausgeschlossen (Titel: content marketing)": 3,
-    "ausgeschlossen (Titel: influencer marketing)": 3,
-    "ausgeschlossen (Titel: social media manager)": 21,
+    "ausgeschlossen (Titel: social media manager)": 16,
     "ausgeschlossen (Titel: online-marketing)": 7,
-    "ausgeschlossen (Titel: ausbildung)": 52,
+    "ausgeschlossen (Titel: ausbildung)": 50,
     "ausgeschlossen (Titel: performance marketing)": 10,
-    "ort passt nicht": 8,
     "ausgeschlossen (Titel: trainee)": 11,
     "ausgeschlossen (Titel: social-media-manager)": 1,
     "ausgeschlossen (Titel: azubi)": 1,
     "älter als 60 Tage": 38,
     "ausgeschlossen (Titel: studentische)": 5,
-    "ausgeschlossen (Titel: auszubildende)": 1,
     "ausgeschlossen (Titel: wahlstation)": 5,
     "ausgeschlossen (Titel: aushilfe)": 1,
     "ausgeschlossen (Titel: initiativbewerbung)": 8,
@@ -299,11 +301,11 @@
   "arbeitsagentur": {
    "stellen": 7,
    "gefunden": 796,
-   "aufrufe": 76,
+   "aufrufe": 77,
    "aussortiert": {
-    "titel passt zu keiner rolle oder ausgeschlossen": 668,
-    "ausgeschlossen (Beruf: ingenieur)": 51,
-    "ausgeschlossen (Beruf: helfer)": 25,
+    "titel passt zu keiner rolle oder ausgeschlossen": 677,
+    "ausgeschlossen (Beruf: ingenieur)": 47,
+    "ausgeschlossen (Beruf: helfer)": 17,
     "ausgeschlossen (Beruf: animateur)": 3,
     "ausgeschlossen (Beruf: schausteller)": 2,
     "ausgeschlossen (Beruf: hausmeister)": 2,
@@ -311,8 +313,8 @@
     "minijob": 3,
     "ausgeschlossen (Beruf: fmea)": 2,
     "ausgeschlossen (Beruf: verkäufer)": 7,
-    "ausgeschlossen (Beruf: informatiker)": 15,
-    "ort passt nicht": 3,
+    "ausgeschlossen (Beruf: informatiker)": 17,
+    "ort passt nicht": 4,
     "ausgeschlossen (Beruf: kundendienstberater)": 7
    }
   }
