@@ -1,32 +1,33 @@
 {
- "datum": "2026-12-22",
- "gestartet": "2026-12-22T12:35:23+01:00",
- "dauerSekunden": 92,
- "offen": 20,
+ "datum": "2026-12-23",
+ "gestartet": "2026-12-23T12:28:04+01:00",
+ "dauerSekunden": 104,
+ "offen": 19,
  "neuHeute": 2,
- "geschlossenHeute": 0,
- "geschlossenInDatei": 21,
+ "geschlossenHeute": 2,
+ "geschlossenInDatei": 23,
  "offenProQuelle": {
-  "Arbeitsagentur": 6,
-  "newsroom.de": 4,
+  "Arbeitsagentur": 5,
+  "RADIOSZENE": 4,
+  "newsroom.de": 3,
   "DWDL.de": 3,
-  "RADIOSZENE": 3,
   "BR": 2,
   "Hessischer Rundfunk": 1,
   "NDR Karriere-Feed": 1
  },
  "offenProRolle": {
-  "host": 7,
-  "radio": 4,
-  "leitung": 4,
+  "host": 9,
+  "leitung": 3,
   "casting": 2,
+  "radio": 2,
   "format": 2,
   "musik": 1
  },
- "zusammengefuehrt": 1,
+ "zusammengefuehrt": 2,
  "quellenOk": [
   "ARD Programmdirektion",
   "Arbeitsagentur",
+  "BR",
   "BR Karriere-Feed",
   "Banijay Germany (mit Brainpool, Good Times)",
   "DWDL.de",
@@ -35,6 +36,7 @@
   "Hessischer Rundfunk",
   "ITV Studios Germany",
   "MDR",
+  "NDR",
   "NDR Karriere-Feed",
   "ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven)",
   "RADIOSZENE",
@@ -48,33 +50,34 @@
   "ZDF Digital",
   "ZDF Karriere-Feed",
   "btf (bildundtonfabrik)",
-  "newsroom.de"
+  "newsroom.de",
+  "rbb"
  ],
  "quellen": {
   "firmen_und_feeds": {
-   "stellen": 12,
-   "aufrufe": 53,
+   "stellen": 15,
+   "aufrufe": 63,
    "pro_quelle": {
     "newsroom.de": {
      "gesamt": 1000,
      "passend": 4,
      "beispiele": [
-      "Praktikum im Bereich Market Intelligence - Market Research bei Mercedes-Benz Trucks ab März 2027 | newsroom.de | Leinfelden-Echterdingen",
-      "Praktikant*in Marketing [all genders] | newsroom.de | Berlin",
-      "Praktikum im Bereich Market Intelligence - Internationale Wettbewerbsanalyse bei Mercedes-Benz Trucks ab April 2027 | newsroom.de | Leinfelden-Echterdingen"
+      "Pflichtpraktikum Illustration und interaktive Medien (m/w/d) | newsroom.de | München",
+      "Praktikant*in External Affairs – Market Intelligence, Trade & Geoeconomics (Pflicht-Praktikum) | newsroom.de | Stuttgart",
+      "Leitung Kommunikation und Kultur (m/w/d). | newsroom.de | Dresden"
      ]
     },
     "RADIOSZENE": {
      "gesamt": 50,
-     "passend": 3,
+     "passend": 4,
      "beispiele": [
-      "Referent/-in Programm und Redaktionsassistenz (m/w/d) | bigFM | ",
-      "Redakteur/in (w/m/d) als Teamleitung Wort bei DASDING vom SWR | SWR | ",
-      "IT-SPECIALIST (f/m/d) | Funkhaus Südtirol | "
+      "Das On-Air-Strategie-Team von hr3 WILL DICH! | RADIOSZENE | ",
+      "Redaktionsassistent/in (m/w/d) für bigFM | RADIOSZENE | ",
+      "Redakteur/in (w/m/d) als Teamleitung Wort bei DASDING vom SWR | SWR | "
      ]
     },
     "DWDL.de": {
-     "gesamt": 90,
+     "gesamt": 93,
      "passend": 3,
      "beispiele": [
       "Digital Sales Manager (m/w/d) International Factual & Documentary Distribution | Autentic GmbH | Oberhaching bei München",
@@ -83,21 +86,39 @@
      ]
     },
     "rbb": {
-     "status": "robots.txt verbietet"
+     "gesamt": 27,
+     "passend": 0,
+     "beispiele": [
+      "LEAD SAP HCM ARCHITECT MIT TEAMLEITUNG (W/M/D) | rbb | IVZ ARD",
+      "Studentische Aushilfen in freier Mitarbeit | rbb | Potsdam",
+      "Ausbildung zur/zum Kauffrau/-mann für Büromanagement | rbb | Ausbildung"
+     ]
     },
     "NDR": {
-     "status": "robots.txt verbietet"
-    },
-    "BR": {
-     "status": "robots.txt verbietet"
-    },
-    "ZDF": {
      "gesamt": 18,
      "passend": 0,
      "beispiele": [
+      "Ü-Wagenleiter*in | NDR | Hamburg",
+      "Programmvolontär*innen | NDR | wechselnde Einsatzorte",
+      "Assistent*in der Schwerbehindertenvertretung | NDR | Hamburg, hybrides Arbeiten möglich"
+     ]
+    },
+    "BR": {
+     "gesamt": 14,
+     "passend": 2,
+     "beispiele": [
+      "Praktikum (w/m/d) in der Redaktion Wirtschaft und Soziales | BR | München - Freimann",
+      "Praktikum (w/m/d) BR24 News-WG | BR | München - Freimann",
+      "Host (w/m/d) für den Sex- und Aufklärungspodcast „Im Namen der Hose\" bei BR Puls in freier Mitarbeit | BR | München - Freimann"
+     ]
+    },
+    "ZDF": {
+     "gesamt": 19,
+     "passend": 0,
+     "beispiele": [
       "Praktikum Landesstudio Hessen (04/2027 - 05/2027) | ZDF | Wiesbaden",
-      "Werkstudent*in (Requisitenhilfe / Fahrer*in) | ZDF | Mainz",
-      "Werkstudent*in | ZDF | Düsseldorf"
+      "Bildtechniker*in | ZDF | Mainz",
+      "IT-Systemadministrator*in (Linux / Filetransfer) | ZDF | Mainz"
      ]
     },
     "ZDF Digital": {
@@ -110,12 +131,12 @@
      ]
     },
     "Hessischer Rundfunk": {
-     "gesamt": 13,
+     "gesamt": 14,
      "passend": 1,
      "beispiele": [
+      "Business Analyst*in | Hessischer Rundfunk | Frankfurt am Main",
       "Controller*in | Hessischer Rundfunk | Frankfurt am Main",
-      "Freie Mitarbeit - On-Air-Strategie Team von hr3 | Hessischer Rundfunk | Frankfurt am Main",
-      "Assistent*in (Teilzeit – 20 Wochenstunden) | Hessischer Rundfunk | Frankfurt am Main"
+      "Freie Mitarbeit - On-Air-Strategie Team von hr3 | Hessischer Rundfunk | Frankfurt am Main"
      ]
     },
     "Deutschlandradio": {
@@ -127,12 +148,12 @@
      ]
     },
     "Radio Bremen": {
-     "gesamt": 4,
+     "gesamt": 5,
      "passend": 0,
      "beispiele": [
+      "Sekretär:in der Intendantin | Radio Bremen | Bremen",
       "Sekretär:in/Assistenz | Radio Bremen | Bremen",
-      "Compliance-Beauftragte:r | Radio Bremen | Bremen",
-      "Journalistisches Volontariat | Radio Bremen | Bremen,, Bremerhaven"
+      "Compliance-Beauftragte:r | Radio Bremen | Bremen"
      ]
     },
     "Saarländischer Rundfunk": {
@@ -199,21 +220,21 @@
      ]
     },
     "ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven)": {
-     "gesamt": 31,
+     "gesamt": 39,
      "passend": 0,
      "beispiele": [
-      "Praktikum Live Communications - Eventmanagement (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
-      "Executive Producer (m/w/d) Digital Entertainment | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Köln, DE, 50667",
-      "Produktionsleiter (m/w/d) Creator, Reality & Digital Entertainment | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Köln, DE, 50667"
+      "Senior Manager Tax Reporting (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
+      "Sales Executive (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Berlin, DE, 10117",
+      "Praktikum Sales / Marketing (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802"
      ]
     },
     "RTL Deutschland": {
      "gesamt": 47,
      "passend": 0,
      "beispiele": [
-      "Ausbildung Mediengestaltung Bild und Ton (w/m/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany",
       "Senior Backend Developer (w/m/d) | RTL Deutschland | Hamburg, Koreastrasse 7, Germany",
-      "Associate Group Controlling and Reporting (m/f/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany"
+      "Associate Group Controlling and Reporting (m/f/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany",
+      "Ausbildung Mediengestaltung Bild und Ton (w/m/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany"
      ]
     },
     "UFA (mit UFA Show & Factual)": {
@@ -271,57 +292,54 @@
     }
    },
    "aussortiert": {
-    "ausgeschlossen (Titel: praktik)": 122,
-    "titel passt zu keiner rolle": 973,
+    "ausgeschlossen (Titel: praktik)": 157,
+    "titel passt zu keiner rolle": 992,
+    "ort passt nicht": 11,
     "ausgeschlossen (Titel: auszubildende)": 4,
     "ausgeschlossen (Titel: influencer marketing)": 4,
-    "ausgeschlossen (Titel: werkstudent)": 34,
-    "ort passt nicht": 10,
+    "ausgeschlossen (Titel: werkstudent)": 35,
     "ausgeschlossen (Titel: online marketing)": 24,
     "ausgeschlossen (Titel: volontariat)": 15,
-    "ausgeschlossen (Titel: volontär)": 20,
+    "ausgeschlossen (Titel: volontär)": 22,
     "ausgeschlossen (Titel: content marketing)": 3,
     "ausgeschlossen (Titel: social media manager)": 16,
     "ausgeschlossen (Titel: online-marketing)": 7,
-    "ausgeschlossen (Titel: ausbildung)": 50,
+    "ausgeschlossen (Titel: ausbildung)": 52,
     "ausgeschlossen (Titel: performance marketing)": 10,
     "ausgeschlossen (Titel: trainee)": 11,
     "ausgeschlossen (Titel: social-media-manager)": 1,
     "ausgeschlossen (Titel: azubi)": 1,
-    "älter als 60 Tage": 38,
-    "ausgeschlossen (Titel: studentische)": 5,
-    "ausgeschlossen (Titel: wahlstation)": 5,
+    "älter als 60 Tage": 37,
+    "ausgeschlossen (Titel: studentische)": 11,
+    "ausgeschlossen (Titel: wahlstation)": 8,
+    "ausgeschlossen (Titel: initiativbewerbung)": 9,
+    "ausgeschlossen (Titel: referendar)": 3,
     "ausgeschlossen (Titel: aushilfe)": 1,
-    "ausgeschlossen (Titel: initiativbewerbung)": 8,
     "ausgeschlossen (Titel: duales studium)": 3,
-    "ausgeschlossen (Titel: minijob)": 2,
-    "ausgeschlossen (Titel: referendar)": 2
+    "ausgeschlossen (Titel: minijob)": 2
    }
   },
   "arbeitsagentur": {
-   "stellen": 7,
-   "gefunden": 796,
-   "aufrufe": 77,
+   "stellen": 6,
+   "gefunden": 799,
+   "aufrufe": 79,
    "aussortiert": {
-    "titel passt zu keiner rolle oder ausgeschlossen": 677,
-    "ausgeschlossen (Beruf: ingenieur)": 47,
-    "ausgeschlossen (Beruf: helfer)": 17,
+    "titel passt zu keiner rolle oder ausgeschlossen": 673,
+    "ausgeschlossen (Beruf: ingenieur)": 45,
+    "ausgeschlossen (Beruf: helfer)": 22,
     "ausgeschlossen (Beruf: animateur)": 3,
     "ausgeschlossen (Beruf: schausteller)": 2,
     "ausgeschlossen (Beruf: hausmeister)": 2,
     "ausgeschlossen (Beruf: barmeister)": 1,
     "minijob": 3,
+    "ort passt nicht": 6,
     "ausgeschlossen (Beruf: fmea)": 2,
-    "ausgeschlossen (Beruf: verkäufer)": 7,
-    "ausgeschlossen (Beruf: informatiker)": 17,
-    "ort passt nicht": 4,
-    "ausgeschlossen (Beruf: kundendienstberater)": 7
+    "ausgeschlossen (Beruf: verkäufer)": 11,
+    "ausgeschlossen (Beruf: informatiker)": 16,
+    "ausgeschlossen (Beruf: unternehmensberater)": 1,
+    "ausgeschlossen (Beruf: kundendienstberater)": 6
    }
   }
  },
- "fehler": [
-  "rbb: robots.txt erlaubt den Abruf nicht (https://recruitingapp-5154.de.umantis.com/Jobs/All) – übersprungen",
-  "NDR: robots.txt erlaubt den Abruf nicht (https://jobs.ndr.de/Jobs/All) – übersprungen",
-  "BR: robots.txt erlaubt den Abruf nicht (https://jobs.br.de/Jobs/All) – übersprungen"
- ]
+ "fehler": []
 }
