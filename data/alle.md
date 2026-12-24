@@ -1,15 +1,15 @@
-# Alle offenen Stellen (19)
+# Alle offenen Stellen (18)
 
-Stand: 23.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
+Stand: 24.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
 
-**Rollen:** [Moderation & Host vor der Kamera (9)](#moderation--host-vor-der-kamera-9) · [Castings, Werbung & Model (2)](#castings-werbung--model-2) · [Musik & Performance (1)](#musik--performance-1) · [Radio & Stimme (2)](#radio--stimme-2) · [Shows & Formate entwickeln (2)](#shows--formate-entwickeln-2) · [Leitung Redaktion / Show (3)](#leitung-redaktion--show-3)
+**Rollen:** [Moderation & Host vor der Kamera (9)](#moderation--host-vor-der-kamera-9) · [Castings, Werbung & Model (2)](#castings-werbung--model-2) · [Musik & Performance (1)](#musik--performance-1) · [Radio & Stimme (2)](#radio--stimme-2) · [Shows & Formate entwickeln (1)](#shows--formate-entwickeln-1) · [Leitung Redaktion / Show (3)](#leitung-redaktion--show-3)
 
 ## Moderation & Host vor der Kamera (9)
 
 - **[Jungmoderator/in (m/w/d) | Absolut Radio](https://www.radioszene.de/219068/antenne-deutschland-jungmoderator.html)**  
   Antenne Deutschland · München
   <sub>Quelle: RADIOSZENE · veröffentlicht 2026-11-06 · gefunden am 2026-11-14 · ⚠️ Ort aus dem Anzeigentext</sub>
-- **[Host (w/m/d) für den Sex- und Aufklärungspodcast „Im Namen der Hose" bei BR Puls in freier Mitarbeit](https://jobs.br.de/Vacancies/1495/Description/1)** 🆕  
+- **[Host (w/m/d) für den Sex- und Aufklärungspodcast „Im Namen der Hose" bei BR Puls in freier Mitarbeit](https://jobs.br.de/Vacancies/1495/Description/1)**  
   BR · München · Befristung: befristet
   <sub>Quelle: BR · gefunden am 2026-12-23</sub>
 - **[Delivery Driver /Logistics Specialist /Food (im Bereich Catering) Food Presenter (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004022510-S)**  
@@ -24,7 +24,7 @@ Stand: 23.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.m
 - **[Morgenmoderator/-Redakteur (m/w/d)](https://www.radioszene.de/219215/antenne-muenster-morgenmoderator-redakteur.html)**  
   ANTENNE MÜNSTER · Ort unbekannt
   <sub>Quelle: RADIOSZENE · veröffentlicht 2026-11-13 · gefunden am 2026-11-14 · ⚠️ Ort prüfen</sub>
-- **[Das On-Air-Strategie-Team von hr3 WILL DICH!](https://www.radioszene.de/220531/hr3-on-air-strategie-team.html)** 🆕  
+- **[Das On-Air-Strategie-Team von hr3 WILL DICH!](https://www.radioszene.de/220531/hr3-on-air-strategie-team.html)**  
   RADIOSZENE · Ort unbekannt
   <sub>Quelle: RADIOSZENE · veröffentlicht 2026-12-22 · gefunden am 2026-12-23 · ⚠️ Ort prüfen</sub>
 - **[Spielleiter:in / Game Master (m/w/d) – Teilzeit 20 Std./Woche](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003802504-S)**  
@@ -58,11 +58,8 @@ Stand: 23.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.m
   newsroom.de · München
   <sub>Quelle: newsroom.de · veröffentlicht 2026-12-03 · gefunden am 2026-12-08</sub>
 
-## Shows & Formate entwickeln (2)
+## Shows & Formate entwickeln (1)
 
-- **[Development Producer (m/w/d)](https://www.dwdl.de/jobboerse/43602_nordpolarisgmbh.html)**  
-  NORDPOLARIS GmbH · München
-  <sub>Quelle: DWDL.de · gefunden am 2026-11-26</sub>
 - **[Executive Producer:in Development (m/w/d)](https://www.dwdl.de/jobboerse/43499_filmreiftvgmbh.html)**  
   FILMREIF TV GmbH · Hamburg
   <sub>Quelle: DWDL.de · gefunden am 2026-11-14</sub>

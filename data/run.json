@@ -1,17 +1,17 @@
 {
- "datum": "2026-12-23",
- "gestartet": "2026-12-23T12:28:04+01:00",
- "dauerSekunden": 104,
- "offen": 19,
- "neuHeute": 2,
- "geschlossenHeute": 2,
- "geschlossenInDatei": 23,
+ "datum": "2026-12-24",
+ "gestartet": "2026-12-24T12:28:41+01:00",
+ "dauerSekunden": 105,
+ "offen": 18,
+ "neuHeute": 0,
+ "geschlossenHeute": 1,
+ "geschlossenInDatei": 24,
  "offenProQuelle": {
   "Arbeitsagentur": 5,
   "RADIOSZENE": 4,
   "newsroom.de": 3,
-  "DWDL.de": 3,
   "BR": 2,
+  "DWDL.de": 2,
   "Hessischer Rundfunk": 1,
   "NDR Karriere-Feed": 1
  },
@@ -20,10 +20,10 @@
   "leitung": 3,
   "casting": 2,
   "radio": 2,
-  "format": 2,
+  "format": 1,
   "musik": 1
  },
- "zusammengefuehrt": 2,
+ "zusammengefuehrt": 1,
  "quellenOk": [
   "ARD Programmdirektion",
   "Arbeitsagentur",
@@ -55,7 +55,7 @@
  ],
  "quellen": {
   "firmen_und_feeds": {
-   "stellen": 15,
+   "stellen": 14,
    "aufrufe": 63,
    "pro_quelle": {
     "newsroom.de": {
@@ -71,14 +71,14 @@
      "gesamt": 50,
      "passend": 4,
      "beispiele": [
+      "Redakteur/in (m/w/d) News Desk in Oberhausen | RADIO NRW | ",
       "Das On-Air-Strategie-Team von hr3 WILL DICH! | RADIOSZENE | ",
-      "Redaktionsassistent/in (m/w/d) für bigFM | RADIOSZENE | ",
-      "Redakteur/in (w/m/d) als Teamleitung Wort bei DASDING vom SWR | SWR | "
+      "Redaktionsassistent/in (m/w/d) für bigFM | RADIOSZENE | "
      ]
     },
     "DWDL.de": {
-     "gesamt": 93,
-     "passend": 3,
+     "gesamt": 87,
+     "passend": 2,
      "beispiele": [
       "Digital Sales Manager (m/w/d) International Factual & Documentary Distribution | Autentic GmbH | Oberhaching bei München",
       "Autor*innen für ein YouTube-Format zum Thema KI | Autentic GmbH | Oberhaching bei München",
@@ -86,12 +86,12 @@
      ]
     },
     "rbb": {
-     "gesamt": 27,
+     "gesamt": 29,
      "passend": 0,
      "beispiele": [
-      "LEAD SAP HCM ARCHITECT MIT TEAMLEITUNG (W/M/D) | rbb | IVZ ARD",
-      "Studentische Aushilfen in freier Mitarbeit | rbb | Potsdam",
-      "Ausbildung zur/zum Kauffrau/-mann für Büromanagement | rbb | Ausbildung"
+      "TRAINEE MARKETING (W/M/D) | rbb | Potsdam",
+      "LAYOUTER*IN | rbb | Berlin",
+      "LEAD SAP HCM ARCHITECT MIT TEAMLEITUNG (W/M/D) | rbb | IVZ ARD"
      ]
     },
     "NDR": {
@@ -220,20 +220,20 @@
      ]
     },
     "ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven)": {
-     "gesamt": 39,
+     "gesamt": 38,
      "passend": 0,
      "beispiele": [
       "Senior Manager Tax Reporting (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
-      "Sales Executive (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Berlin, DE, 10117",
-      "Praktikum Sales / Marketing (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802"
+      "Praktikum Sales / Marketing (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
+      "Sales Executive (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Berlin, DE, 10117"
      ]
     },
     "RTL Deutschland": {
-     "gesamt": 47,
+     "gesamt": 46,
      "passend": 0,
      "beispiele": [
-      "Senior Backend Developer (w/m/d) | RTL Deutschland | Hamburg, Koreastrasse 7, Germany",
-      "Associate Group Controlling and Reporting (m/f/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany",
+      "Praktikum Redaktion (w/m/d) | RTL Deutschland | Bremen, Konsul-Smidt-Strasse 8m, Germany",
+      "Director AI Transformation (m/f/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany",
       "Ausbildung Mediengestaltung Bild und Ton (w/m/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany"
      ]
     },
@@ -292,27 +292,27 @@
     }
    },
    "aussortiert": {
-    "ausgeschlossen (Titel: praktik)": 157,
-    "titel passt zu keiner rolle": 992,
+    "ausgeschlossen (Titel: praktik)": 155,
+    "titel passt zu keiner rolle": 989,
+    "ausgeschlossen (Titel: auszubildende)": 5,
+    "ausgeschlossen (Titel: initiativbewerbung)": 10,
     "ort passt nicht": 11,
-    "ausgeschlossen (Titel: auszubildende)": 4,
     "ausgeschlossen (Titel: influencer marketing)": 4,
-    "ausgeschlossen (Titel: werkstudent)": 35,
+    "ausgeschlossen (Titel: werkstudent)": 34,
     "ausgeschlossen (Titel: online marketing)": 24,
     "ausgeschlossen (Titel: volontariat)": 15,
-    "ausgeschlossen (Titel: volontär)": 22,
+    "ausgeschlossen (Titel: volontär)": 21,
     "ausgeschlossen (Titel: content marketing)": 3,
     "ausgeschlossen (Titel: social media manager)": 16,
     "ausgeschlossen (Titel: online-marketing)": 7,
     "ausgeschlossen (Titel: ausbildung)": 52,
     "ausgeschlossen (Titel: performance marketing)": 10,
-    "ausgeschlossen (Titel: trainee)": 11,
+    "ausgeschlossen (Titel: trainee)": 12,
     "ausgeschlossen (Titel: social-media-manager)": 1,
     "ausgeschlossen (Titel: azubi)": 1,
-    "älter als 60 Tage": 37,
+    "älter als 60 Tage": 36,
     "ausgeschlossen (Titel: studentische)": 11,
     "ausgeschlossen (Titel: wahlstation)": 8,
-    "ausgeschlossen (Titel: initiativbewerbung)": 9,
     "ausgeschlossen (Titel: referendar)": 3,
     "ausgeschlossen (Titel: aushilfe)": 1,
     "ausgeschlossen (Titel: duales studium)": 3,
@@ -320,12 +320,12 @@
    }
   },
   "arbeitsagentur": {
-   "stellen": 6,
-   "gefunden": 799,
-   "aufrufe": 79,
+   "stellen": 5,
+   "gefunden": 796,
+   "aufrufe": 78,
    "aussortiert": {
     "titel passt zu keiner rolle oder ausgeschlossen": 673,
-    "ausgeschlossen (Beruf: ingenieur)": 45,
+    "ausgeschlossen (Beruf: ingenieur)": 46,
     "ausgeschlossen (Beruf: helfer)": 22,
     "ausgeschlossen (Beruf: animateur)": 3,
     "ausgeschlossen (Beruf: schausteller)": 2,
@@ -335,8 +335,7 @@
     "ort passt nicht": 6,
     "ausgeschlossen (Beruf: fmea)": 2,
     "ausgeschlossen (Beruf: verkäufer)": 11,
-    "ausgeschlossen (Beruf: informatiker)": 16,
-    "ausgeschlossen (Beruf: unternehmensberater)": 1,
+    "ausgeschlossen (Beruf: informatiker)": 14,
     "ausgeschlossen (Beruf: kundendienstberater)": 6
    }
   }

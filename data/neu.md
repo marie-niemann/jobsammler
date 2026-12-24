@@ -1,15 +1,6 @@
-# Neue Stellen vom 23.12.2026
+# Neue Stellen vom 24.12.2026
 
-**2 neue Stellen** (insgesamt 19 offene Stellen in [alle.md](alle.md)).
-
-## Moderation & Host vor der Kamera (2)
-
-- **[Host (w/m/d) für den Sex- und Aufklärungspodcast „Im Namen der Hose" bei BR Puls in freier Mitarbeit](https://jobs.br.de/Vacancies/1495/Description/1)**  
-  BR · München · Befristung: befristet
-  <sub>Quelle: BR · gefunden am 2026-12-23</sub>
-- **[Das On-Air-Strategie-Team von hr3 WILL DICH!](https://www.radioszene.de/220531/hr3-on-air-strategie-team.html)**  
-  RADIOSZENE · Ort unbekannt
-  <sub>Quelle: RADIOSZENE · veröffentlicht 2026-12-22 · gefunden am 2026-12-23 · ⚠️ Ort prüfen</sub>
+Heute sind keine neuen passenden Stellen dazugekommen.
 
 ---
 
