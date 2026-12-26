@@ -1,9 +1,9 @@
 {
- "datum": "2026-12-25",
- "gestartet": "2026-12-25T12:31:09+01:00",
- "dauerSekunden": 107,
+ "datum": "2026-12-26",
+ "gestartet": "2026-12-26T11:58:09+01:00",
+ "dauerSekunden": 105,
  "offen": 19,
- "neuHeute": 1,
+ "neuHeute": 0,
  "geschlossenHeute": 0,
  "geschlossenInDatei": 24,
  "offenProQuelle": {
@@ -62,9 +62,9 @@
      "gesamt": 1000,
      "passend": 5,
      "beispiele": [
-      "Pflichtpraktikum Illustration und interaktive Medien (m/w/d) | newsroom.de | München",
-      "Working Student Digital Marketing (f/m/d) | newsroom.de | Köln, Köln",
-      "Produkt Manager - Customer Value & Analytics (m/w/d) | newsroom.de | Berlin"
+      "Pressereferent/in (m/w/d) Schwerpunkt: Video, Audio und Social Media | newsroom.de | Essen",
+      "Praktikant*in Mercedes-Benz Cars Global Communication (Pflicht-Praktikum) | newsroom.de | Stuttgart",
+      "Technischer Redakteur (m/w/d) | newsroom.de | Hamburg"
      ]
     },
     "RADIOSZENE": {
@@ -77,7 +77,7 @@
      ]
     },
     "DWDL.de": {
-     "gesamt": 87,
+     "gesamt": 88,
      "passend": 2,
      "beispiele": [
       "Digital Sales Manager (m/w/d) International Factual & Documentary Distribution | Autentic GmbH | Oberhaching bei München",
@@ -104,7 +104,7 @@
      ]
     },
     "BR": {
-     "gesamt": 14,
+     "gesamt": 13,
      "passend": 2,
      "beispiele": [
       "Praktikum (w/m/d) in der Redaktion Wirtschaft und Soziales | BR | München - Freimann",
@@ -113,7 +113,7 @@
      ]
     },
     "ZDF": {
-     "gesamt": 17,
+     "gesamt": 15,
      "passend": 0,
      "beispiele": [
       "Praktikum Landesstudio Hessen (04/2027 - 05/2027) | ZDF | Wiesbaden",
@@ -292,24 +292,24 @@
     }
    },
    "aussortiert": {
-    "ausgeschlossen (Titel: praktik)": 153,
+    "titel passt zu keiner rolle": 978,
+    "ausgeschlossen (Titel: praktik)": 155,
+    "ausgeschlossen (Titel: ausbildung)": 51,
+    "ausgeschlossen (Titel: online marketing)": 26,
+    "ausgeschlossen (Titel: online-marketing)": 8,
+    "ausgeschlossen (Titel: social media manager)": 18,
+    "ausgeschlossen (Titel: social-media-manager)": 2,
     "ausgeschlossen (Titel: working student)": 1,
-    "titel passt zu keiner rolle": 988,
     "ort passt nicht": 13,
     "ausgeschlossen (Titel: auszubildende)": 5,
     "ausgeschlossen (Titel: initiativbewerbung)": 10,
     "ausgeschlossen (Titel: influencer marketing)": 4,
-    "ausgeschlossen (Titel: werkstudent)": 34,
-    "ausgeschlossen (Titel: online marketing)": 24,
+    "ausgeschlossen (Titel: werkstudent)": 33,
     "ausgeschlossen (Titel: volontariat)": 15,
-    "ausgeschlossen (Titel: volontär)": 21,
+    "ausgeschlossen (Titel: volontär)": 22,
     "ausgeschlossen (Titel: content marketing)": 3,
-    "ausgeschlossen (Titel: social media manager)": 16,
-    "ausgeschlossen (Titel: online-marketing)": 7,
-    "ausgeschlossen (Titel: ausbildung)": 51,
     "ausgeschlossen (Titel: performance marketing)": 9,
     "ausgeschlossen (Titel: trainee)": 12,
-    "ausgeschlossen (Titel: social-media-manager)": 1,
     "älter als 60 Tage": 36,
     "ausgeschlossen (Titel: studentische)": 11,
     "ausgeschlossen (Titel: wahlstation)": 8,
@@ -321,12 +321,12 @@
   },
   "arbeitsagentur": {
    "stellen": 5,
-   "gefunden": 797,
+   "gefunden": 792,
    "aufrufe": 78,
    "aussortiert": {
-    "titel passt zu keiner rolle oder ausgeschlossen": 671,
-    "ausgeschlossen (Beruf: ingenieur)": 47,
-    "ausgeschlossen (Beruf: helfer)": 24,
+    "titel passt zu keiner rolle oder ausgeschlossen": 670,
+    "ausgeschlossen (Beruf: ingenieur)": 46,
+    "ausgeschlossen (Beruf: helfer)": 22,
     "ausgeschlossen (Beruf: animateur)": 3,
     "ausgeschlossen (Beruf: schausteller)": 2,
     "ausgeschlossen (Beruf: barmeister)": 1,
@@ -334,7 +334,7 @@
     "ort passt nicht": 6,
     "ausgeschlossen (Beruf: fmea)": 2,
     "ausgeschlossen (Beruf: verkäufer)": 11,
-    "ausgeschlossen (Beruf: informatiker)": 15,
+    "ausgeschlossen (Beruf: informatiker)": 14,
     "ausgeschlossen (Beruf: kundendienstberater)": 6,
     "ausgeschlossen (Beruf: hausmeister)": 1
    }

@@ -1,6 +1,6 @@
 # Alle offenen Stellen (19)
 
-Stand: 25.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
+Stand: 26.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
 
 **Rollen:** [Moderation & Host vor der Kamera (9)](#moderation--host-vor-der-kamera-9) · [Castings, Werbung & Model (2)](#castings-werbung--model-2) · [Musik & Performance (1)](#musik--performance-1) · [Radio & Stimme (2)](#radio--stimme-2) · [Shows & Formate entwickeln (1)](#shows--formate-entwickeln-1) · [Leitung Redaktion / Show (4)](#leitung-redaktion--show-4)
 
@@ -69,7 +69,7 @@ Stand: 25.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.m
 - **[Executive Producer/in (m/w/d) Doku & Factual](https://www.dwdl.de/jobboerse/43654_constantinentertainmentgmbh.html)**  
   Constantin Entertainment GmbH · München
   <sub>Quelle: DWDL.de · gefunden am 2026-12-12</sub>
-- **[Executive Producer/ in (m/w/d) Doku & Factual](https://www.newsroom.de/jobs/aktuelle-jobs/film-tv-radio-10/executive-producer-in-mwd-doku-factual-573405/)** 🆕  
+- **[Executive Producer/ in (m/w/d) Doku & Factual](https://www.newsroom.de/jobs/aktuelle-jobs/film-tv-radio-10/executive-producer-in-mwd-doku-factual-573405/)**  
   newsroom.de · München
   <sub>Quelle: newsroom.de · veröffentlicht 2026-12-21 · gefunden am 2026-12-25</sub>
 - **[Chef vom Dienst (CvD) - Programmzeitschriften (m/w/d)](https://www.newsroom.de/jobs/aktuelle-jobs/journalistische-stellen-mit-leitungsfunktion-2/chef-vom-dienst-cvd-programmzeitschriften-mwd-572527/)**  
