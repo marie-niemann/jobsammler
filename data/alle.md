@@ -1,6 +1,6 @@
 # Alle offenen Stellen (19)
 
-Stand: 26.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
+Stand: 27.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
 
 **Rollen:** [Moderation & Host vor der Kamera (9)](#moderation--host-vor-der-kamera-9) · [Castings, Werbung & Model (2)](#castings-werbung--model-2) · [Musik & Performance (1)](#musik--performance-1) · [Radio & Stimme (2)](#radio--stimme-2) · [Shows & Formate entwickeln (1)](#shows--formate-entwickeln-1) · [Leitung Redaktion / Show (4)](#leitung-redaktion--show-4)
 

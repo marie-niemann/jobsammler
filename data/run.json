@@ -1,7 +1,7 @@
 {
- "datum": "2026-12-26",
- "gestartet": "2026-12-26T11:58:09+01:00",
- "dauerSekunden": 105,
+ "datum": "2026-12-27",
+ "gestartet": "2026-12-27T12:09:18+01:00",
+ "dauerSekunden": 103,
  "offen": 19,
  "neuHeute": 0,
  "geschlossenHeute": 0,
@@ -62,9 +62,9 @@
      "gesamt": 1000,
      "passend": 5,
      "beispiele": [
-      "Pressereferent/in (m/w/d) Schwerpunkt: Video, Audio und Social Media | newsroom.de | Essen",
-      "Praktikant*in Mercedes-Benz Cars Global Communication (Pflicht-Praktikum) | newsroom.de | Stuttgart",
-      "Technischer Redakteur (m/w/d) | newsroom.de | Hamburg"
+      "Market Analytics Specialist (m/w/d) | newsroom.de | Heidelberg",
+      "Praktikant Marktforschung - Brands, Consumer & Innovations (w/m/d) | newsroom.de | Frankfurt am Main",
+      "Assistenz im Bereich Kommunikation und Marketing (m/w/d) | newsroom.de | Berlin"
      ]
     },
     "RADIOSZENE": {
@@ -223,18 +223,18 @@
      "gesamt": 38,
      "passend": 0,
      "beispiele": [
+      "Treasury Analyst (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
       "Event Manager (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Köln, DE, 50667",
-      "Senior Manager Tax Reporting (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
-      "Sales Executive (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Berlin, DE, 10117"
+      "Senior Manager Tax Reporting (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802"
      ]
     },
     "RTL Deutschland": {
      "gesamt": 46,
      "passend": 0,
      "beispiele": [
+      "Solution Consultant (m/f/d) | RTL Deutschland | Milan, Viale Luigi Majno, 17, Italy",
       "Ausbildung Kaufleute für Büromanagement (w/m/d) | RTL Deutschland | Hamburg, Strassenbahnring 18, Germany",
-      "Director AI Transformation (m/f/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany",
-      "Praktikum Redaktion (w/m/d) | RTL Deutschland | Bremen, Konsul-Smidt-Strasse 8m, Germany"
+      "Director AI Transformation (m/f/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany"
      ]
     },
     "UFA (mit UFA Show & Factual)": {
@@ -250,18 +250,18 @@
      "gesamt": 22,
      "passend": 0,
      "beispiele": [
-      "(Studentische) Aushilfe Ticketing (w/m/d) – Event & Gästeservice | Banijay Germany (mit Brainpool, Good Times) | Leipzig",
-      "Fachkraft für Veranstaltungstechnik für Service- und Lagertätigkeiten (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
-      "Mitarbeiter Lagerlogistik (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Köln"
+      "Assistant Artist Manager (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Münster",
+      "Praktikum (w/m/d) Requisite | Banijay Germany (mit Brainpool, Good Times) | Köln",
+      "(Studentische) Aushilfe Ticketing (w/m/d) – Event & Gästeservice | Banijay Germany (mit Brainpool, Good Times) | Leipzig"
      ]
     },
     "EndemolShine Germany": {
      "gesamt": 3,
      "passend": 0,
      "beispiele": [
+      "Praktikum (w/m/d) Requisite | EndemolShine Germany | Köln",
       "Initiativbewerbungen (w/m/d) | EndemolShine Germany | Köln",
-      "Pflicht/-Orientierungspraktikant Redaktion (w/m/d) | EndemolShine Germany | Köln",
-      "Praktikum (w/m/d) Requisite | EndemolShine Germany | Köln"
+      "Pflicht/-Orientierungspraktikant Redaktion (w/m/d) | EndemolShine Germany | Köln"
      ]
     },
     "Seapoint Productions": {
@@ -292,12 +292,13 @@
     }
    },
    "aussortiert": {
-    "titel passt zu keiner rolle": 978,
-    "ausgeschlossen (Titel: praktik)": 155,
-    "ausgeschlossen (Titel: ausbildung)": 51,
-    "ausgeschlossen (Titel: online marketing)": 26,
+    "titel passt zu keiner rolle": 974,
+    "ausgeschlossen (Titel: praktik)": 151,
+    "ausgeschlossen (Titel: volontär)": 24,
+    "ausgeschlossen (Titel: ausbildung)": 60,
+    "ausgeschlossen (Titel: social media manager)": 19,
+    "ausgeschlossen (Titel: online marketing)": 25,
     "ausgeschlossen (Titel: online-marketing)": 8,
-    "ausgeschlossen (Titel: social media manager)": 18,
     "ausgeschlossen (Titel: social-media-manager)": 2,
     "ausgeschlossen (Titel: working student)": 1,
     "ort passt nicht": 13,
@@ -306,9 +307,8 @@
     "ausgeschlossen (Titel: influencer marketing)": 4,
     "ausgeschlossen (Titel: werkstudent)": 33,
     "ausgeschlossen (Titel: volontariat)": 15,
-    "ausgeschlossen (Titel: volontär)": 22,
     "ausgeschlossen (Titel: content marketing)": 3,
-    "ausgeschlossen (Titel: performance marketing)": 9,
+    "ausgeschlossen (Titel: performance marketing)": 6,
     "ausgeschlossen (Titel: trainee)": 12,
     "älter als 60 Tage": 36,
     "ausgeschlossen (Titel: studentische)": 11,
@@ -321,22 +321,22 @@
   },
   "arbeitsagentur": {
    "stellen": 5,
-   "gefunden": 792,
+   "gefunden": 797,
    "aufrufe": 78,
    "aussortiert": {
-    "titel passt zu keiner rolle oder ausgeschlossen": 670,
-    "ausgeschlossen (Beruf: ingenieur)": 46,
-    "ausgeschlossen (Beruf: helfer)": 22,
+    "titel passt zu keiner rolle oder ausgeschlossen": 663,
+    "ausgeschlossen (Beruf: ingenieur)": 48,
+    "ausgeschlossen (Beruf: helfer)": 30,
     "ausgeschlossen (Beruf: animateur)": 3,
     "ausgeschlossen (Beruf: schausteller)": 2,
+    "ausgeschlossen (Beruf: hausmeister)": 2,
     "ausgeschlossen (Beruf: barmeister)": 1,
     "minijob": 3,
     "ort passt nicht": 6,
     "ausgeschlossen (Beruf: fmea)": 2,
-    "ausgeschlossen (Beruf: verkäufer)": 11,
+    "ausgeschlossen (Beruf: verkäufer)": 12,
     "ausgeschlossen (Beruf: informatiker)": 14,
-    "ausgeschlossen (Beruf: kundendienstberater)": 6,
-    "ausgeschlossen (Beruf: hausmeister)": 1
+    "ausgeschlossen (Beruf: kundendienstberater)": 6
    }
   }
  },
