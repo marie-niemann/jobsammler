@@ -1,6 +1,10 @@
-# Neue Stellen vom 27.12.2026
+# Neue Stellen vom 28.12.2026
 
 Heute sind keine neuen passenden Stellen dazugekommen.
+
+---
+
+ℹ️ Beim Abruf gab es 1 Hinweis(e), Details in [run.json](run.json).
 
 ---
 

@@ -1,7 +1,7 @@
 {
- "datum": "2026-12-27",
- "gestartet": "2026-12-27T12:09:18+01:00",
- "dauerSekunden": 103,
+ "datum": "2026-12-28",
+ "gestartet": "2026-12-28T14:04:47+01:00",
+ "dauerSekunden": 320,
  "offen": 19,
  "neuHeute": 0,
  "geschlossenHeute": 0,
@@ -30,7 +30,6 @@
   "BR",
   "BR Karriere-Feed",
   "Banijay Germany (mit Brainpool, Good Times)",
-  "DWDL.de",
   "Deutschlandradio",
   "EndemolShine Germany",
   "Hessischer Rundfunk",
@@ -55,16 +54,16 @@
  ],
  "quellen": {
   "firmen_und_feeds": {
-   "stellen": 15,
-   "aufrufe": 63,
+   "stellen": 13,
+   "aufrufe": 67,
    "pro_quelle": {
     "newsroom.de": {
      "gesamt": 1000,
      "passend": 5,
      "beispiele": [
+      "Online Marketing Manager:in | newsroom.de | Hamburg",
       "Market Analytics Specialist (m/w/d) | newsroom.de | Heidelberg",
-      "Praktikant Marktforschung - Brands, Consumer & Innovations (w/m/d) | newsroom.de | Frankfurt am Main",
-      "Assistenz im Bereich Kommunikation und Marketing (m/w/d) | newsroom.de | Berlin"
+      "Praktikant Marktforschung - Brands, Consumer & Innovations (w/m/d) | newsroom.de | Frankfurt am Main"
      ]
     },
     "RADIOSZENE": {
@@ -77,16 +76,10 @@
      ]
     },
     "DWDL.de": {
-     "gesamt": 88,
-     "passend": 2,
-     "beispiele": [
-      "Digital Sales Manager (m/w/d) International Factual & Documentary Distribution | Autentic GmbH | Oberhaching bei München",
-      "Autor*innen für ein YouTube-Format zum Thema KI | Autentic GmbH | Oberhaching bei München",
-      "Social Media Manager / Redakteur (m/w/d) | AlwaysOn Production GmbH | Hamburg"
-     ]
+     "status": "Fehler"
     },
     "rbb": {
-     "gesamt": 29,
+     "gesamt": 27,
      "passend": 0,
      "beispiele": [
       "TRAINEE MARKETING (W/M/D) | rbb | Potsdam",
@@ -104,12 +97,12 @@
      ]
     },
     "BR": {
-     "gesamt": 13,
+     "gesamt": 14,
      "passend": 2,
      "beispiele": [
+      "Projektassistenz (m/w/d) Planung Produktionstechnologie | BR | München - Funkhaus , München - Freimann",
       "Praktikum (w/m/d) in der Redaktion Wirtschaft und Soziales | BR | München - Freimann",
-      "Praktikum (w/m/d) BR24 News-WG | BR | München - Freimann",
-      "Host (w/m/d) für den Sex- und Aufklärungspodcast „Im Namen der Hose\" bei BR Puls in freier Mitarbeit | BR | München - Freimann"
+      "Praktikum (w/m/d) BR24 News-WG | BR | München - Freimann"
      ]
     },
     "ZDF": {
@@ -220,7 +213,7 @@
      ]
     },
     "ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven)": {
-     "gesamt": 38,
+     "gesamt": 36,
      "passend": 0,
      "beispiele": [
       "Treasury Analyst (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
@@ -232,9 +225,9 @@
      "gesamt": 46,
      "passend": 0,
      "beispiele": [
-      "Solution Consultant (m/f/d) | RTL Deutschland | Milan, Viale Luigi Majno, 17, Italy",
-      "Ausbildung Kaufleute für Büromanagement (w/m/d) | RTL Deutschland | Hamburg, Strassenbahnring 18, Germany",
-      "Director AI Transformation (m/f/d) | RTL Deutschland | Köln, Picassoplatz 1, Germany"
+      "Ausbildung Kaufleute für audiovisuelle Medien | RTL Deutschland | Köln, Picassoplatz 1, Germany",
+      "Rechtsreferendare (w/m/d) Schwerpunkt Arbeitsrecht | RTL Deutschland | Köln, Picassoplatz 1, Germany",
+      "Solution Consultant (m/f/d) | RTL Deutschland | Milan, Viale Luigi Majno, 17, Italy"
      ]
     },
     "UFA (mit UFA Show & Factual)": {
@@ -274,11 +267,12 @@
      ]
     },
     "btf (bildundtonfabrik)": {
-     "gesamt": 2,
+     "gesamt": 3,
      "passend": 0,
      "beispiele": [
       "Motion Designer:in 2D & 3D (all gender) | btf (bildundtonfabrik) | Köln",
-      "Post Production Producer:in mit Schwerpunkt Werbung (all gender) | btf (bildundtonfabrik) | Köln"
+      "Post Production Producer:in mit Schwerpunkt Werbung (all gender) | btf (bildundtonfabrik) | Köln",
+      "Lohnbuchhalter:in / Payroll Specialist (all gender) | btf (bildundtonfabrik) | Köln"
      ]
     },
     "ITV Studios Germany": {
@@ -292,26 +286,26 @@
     }
    },
    "aussortiert": {
-    "titel passt zu keiner rolle": 974,
-    "ausgeschlossen (Titel: praktik)": 151,
-    "ausgeschlossen (Titel: volontär)": 24,
+    "ausgeschlossen (Titel: online marketing)": 26,
+    "titel passt zu keiner rolle": 904,
+    "ausgeschlossen (Titel: praktik)": 142,
+    "ausgeschlossen (Titel: online-marketing)": 9,
+    "ausgeschlossen (Titel: volontär)": 22,
     "ausgeschlossen (Titel: ausbildung)": 60,
-    "ausgeschlossen (Titel: social media manager)": 19,
-    "ausgeschlossen (Titel: online marketing)": 25,
-    "ausgeschlossen (Titel: online-marketing)": 8,
+    "ausgeschlossen (Titel: social media manager)": 18,
     "ausgeschlossen (Titel: social-media-manager)": 2,
     "ausgeschlossen (Titel: working student)": 1,
-    "ort passt nicht": 13,
+    "ort passt nicht": 11,
     "ausgeschlossen (Titel: auszubildende)": 5,
     "ausgeschlossen (Titel: initiativbewerbung)": 10,
     "ausgeschlossen (Titel: influencer marketing)": 4,
-    "ausgeschlossen (Titel: werkstudent)": 33,
+    "ausgeschlossen (Titel: werkstudent)": 29,
     "ausgeschlossen (Titel: volontariat)": 15,
     "ausgeschlossen (Titel: content marketing)": 3,
     "ausgeschlossen (Titel: performance marketing)": 6,
     "ausgeschlossen (Titel: trainee)": 12,
     "älter als 60 Tage": 36,
-    "ausgeschlossen (Titel: studentische)": 11,
+    "ausgeschlossen (Titel: studentische)": 9,
     "ausgeschlossen (Titel: wahlstation)": 8,
     "ausgeschlossen (Titel: referendar)": 3,
     "ausgeschlossen (Titel: aushilfe)": 1,
@@ -321,11 +315,11 @@
   },
   "arbeitsagentur": {
    "stellen": 5,
-   "gefunden": 797,
+   "gefunden": 795,
    "aufrufe": 78,
    "aussortiert": {
-    "titel passt zu keiner rolle oder ausgeschlossen": 663,
-    "ausgeschlossen (Beruf: ingenieur)": 48,
+    "titel passt zu keiner rolle oder ausgeschlossen": 659,
+    "ausgeschlossen (Beruf: ingenieur)": 51,
     "ausgeschlossen (Beruf: helfer)": 30,
     "ausgeschlossen (Beruf: animateur)": 3,
     "ausgeschlossen (Beruf: schausteller)": 2,
@@ -335,10 +329,12 @@
     "ort passt nicht": 6,
     "ausgeschlossen (Beruf: fmea)": 2,
     "ausgeschlossen (Beruf: verkäufer)": 12,
-    "ausgeschlossen (Beruf: informatiker)": 14,
+    "ausgeschlossen (Beruf: informatiker)": 13,
     "ausgeschlossen (Beruf: kundendienstberater)": 6
    }
   }
  },
- "fehler": []
+ "fehler": [
+  "DWDL.de: Abruf fehlgeschlagen: HTTPSConnectionPool(host='www.dwdl.de', port=443): Max retries exceeded with url: /jobboerse/alle-anzeigen.html?typ=alle (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.dwdl.de', port=443) at 0x7f8a97f71700>, 'Connection to www.dwdl.de timed out. (connect timeout=30)'))"
+ ]
 }
