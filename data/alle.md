@@ -1,10 +1,10 @@
-# Alle offenen Stellen (19)
+# Alle offenen Stellen (17)
 
-Stand: 28.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
+Stand: 29.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
 
-**Rollen:** [Moderation & Host vor der Kamera (9)](#moderation--host-vor-der-kamera-9) · [Castings, Werbung & Model (2)](#castings-werbung--model-2) · [Musik & Performance (1)](#musik--performance-1) · [Radio & Stimme (2)](#radio--stimme-2) · [Shows & Formate entwickeln (1)](#shows--formate-entwickeln-1) · [Leitung Redaktion / Show (4)](#leitung-redaktion--show-4)
+**Rollen:** [Moderation & Host vor der Kamera (8)](#moderation--host-vor-der-kamera-8) · [Castings, Werbung & Model (2)](#castings-werbung--model-2) · [Musik & Performance (1)](#musik--performance-1) · [Radio & Stimme (2)](#radio--stimme-2) · [Leitung Redaktion / Show (4)](#leitung-redaktion--show-4)
 
-## Moderation & Host vor der Kamera (9)
+## Moderation & Host vor der Kamera (8)
 
 - **[Jungmoderator/in (m/w/d) | Absolut Radio](https://www.radioszene.de/219068/antenne-deutschland-jungmoderator.html)**  
   Antenne Deutschland · München
@@ -18,9 +18,6 @@ Stand: 28.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.m
 - **[Freie Mitarbeit - On-Air-Strategie Team von hr3](https://www.hr.de/karriere/alle-angebote/freie-mitarbeit/freie-mitarbeit---on-air-strategie-team-von-hr3-v1,freie-mitarbeit-hr-on-air-strategie-100.html)**  
   Hessischer Rundfunk · Frankfurt
   <sub>Quelle: Hessischer Rundfunk · gefunden am 2026-12-22</sub>
-- **[Radio-Moderator*in für Frühsendung](https://www.radioszene.de/218828/hr1-radio-moderatorin-fruehsendung.html)**  
-  hr1 · Frankfurt
-  <sub>Quelle: RADIOSZENE · veröffentlicht 2026-10-29 · gefunden am 2026-11-14 · ⚠️ Ort aus dem Anzeigentext</sub>
 - **[Morgenmoderator/-Redakteur (m/w/d)](https://www.radioszene.de/219215/antenne-muenster-morgenmoderator-redakteur.html)**  
   ANTENNE MÜNSTER · Ort unbekannt
   <sub>Quelle: RADIOSZENE · veröffentlicht 2026-11-13 · gefunden am 2026-11-14 · ⚠️ Ort prüfen</sub>
@@ -57,12 +54,6 @@ Stand: 28.12.2026 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.m
 - **[Redaktionelle Mitarbeit (w/m/d) für Bayern 3 Morningshow & Tagesprogramm](https://www.newsroom.de/jobs/aktuelle-jobs/film-tv-radio-10/redaktionelle-mitarbeit-wmd-fuer-bayern-3-morningshow-tagesprogramm-572754/)**  
   newsroom.de · München
   <sub>Quelle: newsroom.de · veröffentlicht 2026-12-03 · gefunden am 2026-12-08</sub>
-
-## Shows & Formate entwickeln (1)
-
-- **[Executive Producer:in Development (m/w/d)](https://www.dwdl.de/jobboerse/43499_filmreiftvgmbh.html)**  
-  FILMREIF TV GmbH · Hamburg
-  <sub>Quelle: DWDL.de · gefunden am 2026-11-14</sub>
 
 ## Leitung Redaktion / Show (4)
 

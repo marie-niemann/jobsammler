@@ -1,26 +1,25 @@
 {
- "datum": "2026-12-28",
- "gestartet": "2026-12-28T14:04:47+01:00",
- "dauerSekunden": 320,
- "offen": 19,
+ "datum": "2026-12-29",
+ "gestartet": "2026-12-29T13:31:35+01:00",
+ "dauerSekunden": 107,
+ "offen": 17,
  "neuHeute": 0,
- "geschlossenHeute": 0,
- "geschlossenInDatei": 24,
+ "geschlossenHeute": 2,
+ "geschlossenInDatei": 26,
  "offenProQuelle": {
   "Arbeitsagentur": 5,
   "newsroom.de": 4,
-  "RADIOSZENE": 4,
+  "RADIOSZENE": 3,
   "BR": 2,
-  "DWDL.de": 2,
   "Hessischer Rundfunk": 1,
+  "DWDL.de": 1,
   "NDR Karriere-Feed": 1
  },
  "offenProRolle": {
-  "host": 9,
+  "host": 8,
   "leitung": 4,
   "casting": 2,
   "radio": 2,
-  "format": 1,
   "musik": 1
  },
  "zusammengefuehrt": 1,
@@ -30,6 +29,7 @@
   "BR",
   "BR Karriere-Feed",
   "Banijay Germany (mit Brainpool, Good Times)",
+  "DWDL.de",
   "Deutschlandradio",
   "EndemolShine Germany",
   "Hessischer Rundfunk",
@@ -55,20 +55,20 @@
  "quellen": {
   "firmen_und_feeds": {
    "stellen": 13,
-   "aufrufe": 67,
+   "aufrufe": 63,
    "pro_quelle": {
     "newsroom.de": {
      "gesamt": 1000,
      "passend": 5,
      "beispiele": [
+      "Technischer Redakteur / ILS-Spezialist (w/m/d) | newsroom.de | deutschlandweit",
       "Online Marketing Manager:in | newsroom.de | Hamburg",
-      "Market Analytics Specialist (m/w/d) | newsroom.de | Heidelberg",
-      "Praktikant Marktforschung - Brands, Consumer & Innovations (w/m/d) | newsroom.de | Frankfurt am Main"
+      "Market Analytics Specialist (m/w/d) | newsroom.de | Heidelberg"
      ]
     },
     "RADIOSZENE": {
      "gesamt": 50,
-     "passend": 4,
+     "passend": 3,
      "beispiele": [
       "Redakteur/in (m/w/d) News Desk in Oberhausen | RADIO NRW | ",
       "Das On-Air-Strategie-Team von hr3 WILL DICH! | RADIOSZENE | ",
@@ -76,7 +76,13 @@
      ]
     },
     "DWDL.de": {
-     "status": "Fehler"
+     "gesamt": 82,
+     "passend": 1,
+     "beispiele": [
+      "Lohnbuchhalter:in / Payroll Specialist (all gender) | btf GmbH bildundtonfabrik | Köln",
+      "Digital Sales Manager (m/w/d) International Factual & Documentary Distribution | Autentic GmbH | Oberhaching bei München",
+      "Autor*innen für ein YouTube-Format zum Thema KI | Autentic GmbH | Oberhaching bei München"
+     ]
     },
     "rbb": {
      "gesamt": 27,
@@ -97,16 +103,16 @@
      ]
     },
     "BR": {
-     "gesamt": 14,
+     "gesamt": 15,
      "passend": 2,
      "beispiele": [
+      "Technologieentwickler / Medieningenieur / Projektingenieur (w/m/d) mit Schwerpunkt Technologieentwicklung | BR | München - Funkhaus , München - Freimann",
       "Projektassistenz (m/w/d) Planung Produktionstechnologie | BR | München - Funkhaus , München - Freimann",
-      "Praktikum (w/m/d) in der Redaktion Wirtschaft und Soziales | BR | München - Freimann",
-      "Praktikum (w/m/d) BR24 News-WG | BR | München - Freimann"
+      "Praktikum (w/m/d) in der Redaktion Wirtschaft und Soziales | BR | München - Freimann"
      ]
     },
     "ZDF": {
-     "gesamt": 15,
+     "gesamt": 16,
      "passend": 0,
      "beispiele": [
       "Praktikum Landesstudio Hessen (04/2027 - 05/2027) | ZDF | Wiesbaden",
@@ -115,12 +121,12 @@
      ]
     },
     "ZDF Digital": {
-     "gesamt": 10,
+     "gesamt": 8,
      "passend": 0,
      "beispiele": [
       "(Senior) Software Developer (m/w/d) | ZDF Digital | Mainz oder Berlin, Mobile Office",
-      "Erste*r Motion Designer*in Social Media (m/w/d) | ZDF Digital | Mainz oder Berlin, Mobile Office",
-      "IT-Systemadministrator*in (m/w/d) | ZDF Digital | Mainz, Mobile Office"
+      "IT-Systemadministrator*in (m/w/d) | ZDF Digital | Mainz, Mobile Office",
+      "Motion Designer*in (m/w/d) | ZDF Digital | Mainz oder Berlin, Mobile Office"
      ]
     },
     "Hessischer Rundfunk": {
@@ -216,18 +222,18 @@
      "gesamt": 36,
      "passend": 0,
      "beispiele": [
-      "Treasury Analyst (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
-      "Event Manager (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Köln, DE, 50667",
-      "Senior Manager Tax Reporting (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802"
+      "Praktikum Marketing & Content Management (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
+      "Werkstudent Content Controlling & Analytics (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
+      "Treasury Analyst (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802"
      ]
     },
     "RTL Deutschland": {
-     "gesamt": 46,
+     "gesamt": 47,
      "passend": 0,
      "beispiele": [
-      "Ausbildung Kaufleute für audiovisuelle Medien | RTL Deutschland | Köln, Picassoplatz 1, Germany",
+      "Praktikum Digital Design und Animation | RTL Deutschland | Hamburg, Koreastrasse 7, Germany",
       "Rechtsreferendare (w/m/d) Schwerpunkt Arbeitsrecht | RTL Deutschland | Köln, Picassoplatz 1, Germany",
-      "Solution Consultant (m/f/d) | RTL Deutschland | Milan, Viale Luigi Majno, 17, Italy"
+      "Ausbildung Kaufleute für audiovisuelle Medien | RTL Deutschland | Köln, Picassoplatz 1, Germany"
      ]
     },
     "UFA (mit UFA Show & Factual)": {
@@ -286,26 +292,26 @@
     }
    },
    "aussortiert": {
+    "titel passt zu keiner rolle": 971,
     "ausgeschlossen (Titel: online marketing)": 26,
-    "titel passt zu keiner rolle": 904,
-    "ausgeschlossen (Titel: praktik)": 142,
+    "ausgeschlossen (Titel: praktik)": 146,
     "ausgeschlossen (Titel: online-marketing)": 9,
-    "ausgeschlossen (Titel: volontär)": 22,
-    "ausgeschlossen (Titel: ausbildung)": 60,
-    "ausgeschlossen (Titel: social media manager)": 18,
+    "ausgeschlossen (Titel: volontär)": 24,
+    "ausgeschlossen (Titel: ausbildung)": 61,
+    "ausgeschlossen (Titel: social media manager)": 19,
     "ausgeschlossen (Titel: social-media-manager)": 2,
     "ausgeschlossen (Titel: working student)": 1,
-    "ort passt nicht": 11,
+    "ort passt nicht": 13,
     "ausgeschlossen (Titel: auszubildende)": 5,
     "ausgeschlossen (Titel: initiativbewerbung)": 10,
     "ausgeschlossen (Titel: influencer marketing)": 4,
-    "ausgeschlossen (Titel: werkstudent)": 29,
+    "ausgeschlossen (Titel: werkstudent)": 32,
     "ausgeschlossen (Titel: volontariat)": 15,
     "ausgeschlossen (Titel: content marketing)": 3,
     "ausgeschlossen (Titel: performance marketing)": 6,
     "ausgeschlossen (Titel: trainee)": 12,
-    "älter als 60 Tage": 36,
-    "ausgeschlossen (Titel: studentische)": 9,
+    "älter als 60 Tage": 37,
+    "ausgeschlossen (Titel: studentische)": 11,
     "ausgeschlossen (Titel: wahlstation)": 8,
     "ausgeschlossen (Titel: referendar)": 3,
     "ausgeschlossen (Titel: aushilfe)": 1,
@@ -315,26 +321,24 @@
   },
   "arbeitsagentur": {
    "stellen": 5,
-   "gefunden": 795,
+   "gefunden": 786,
    "aufrufe": 78,
    "aussortiert": {
-    "titel passt zu keiner rolle oder ausgeschlossen": 659,
-    "ausgeschlossen (Beruf: ingenieur)": 51,
+    "titel passt zu keiner rolle oder ausgeschlossen": 648,
+    "ausgeschlossen (Beruf: ingenieur)": 56,
     "ausgeschlossen (Beruf: helfer)": 30,
     "ausgeschlossen (Beruf: animateur)": 3,
-    "ausgeschlossen (Beruf: schausteller)": 2,
-    "ausgeschlossen (Beruf: hausmeister)": 2,
+    "ausgeschlossen (Beruf: schausteller)": 1,
+    "ausgeschlossen (Beruf: hausmeister)": 1,
     "ausgeschlossen (Beruf: barmeister)": 1,
     "minijob": 3,
     "ort passt nicht": 6,
     "ausgeschlossen (Beruf: fmea)": 2,
-    "ausgeschlossen (Beruf: verkäufer)": 12,
+    "ausgeschlossen (Beruf: verkäufer)": 11,
     "ausgeschlossen (Beruf: informatiker)": 13,
     "ausgeschlossen (Beruf: kundendienstberater)": 6
    }
   }
  },
- "fehler": [
-  "DWDL.de: Abruf fehlgeschlagen: HTTPSConnectionPool(host='www.dwdl.de', port=443): Max retries exceeded with url: /jobboerse/alle-anzeigen.html?typ=alle (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.dwdl.de', port=443) at 0x7f8a97f71700>, 'Connection to www.dwdl.de timed out. (connect timeout=30)'))"
- ]
+ "fehler": []
 }
