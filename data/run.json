@@ -1,7 +1,7 @@
 {
- "datum": "2026-12-30",
- "gestartet": "2026-12-30T12:52:51+01:00",
- "dauerSekunden": 105,
+ "datum": "2026-12-31",
+ "gestartet": "2026-12-31T13:18:48+01:00",
+ "dauerSekunden": 104,
  "offen": 17,
  "neuHeute": 0,
  "geschlossenHeute": 0,
@@ -61,9 +61,9 @@
      "gesamt": 1000,
      "passend": 5,
      "beispiele": [
-      "Technischer Redakteur / ILS-Spezialist (w/m/d) | newsroom.de | deutschlandweit",
-      "Online Marketing Manager:in | newsroom.de | Hamburg",
-      "Market Analytics Specialist (m/w/d) | newsroom.de | Heidelberg"
+      "Technischer Redakteur (w/m/d) | newsroom.de | Salzgitter",
+      "Senior Technischer Redakteur (m/w/d) | newsroom.de | Hamburg",
+      "Technischer Redakteur / ILS-Spezialist (w/m/d) | newsroom.de | deutschlandweit"
      ]
     },
     "RADIOSZENE": {
@@ -76,7 +76,7 @@
      ]
     },
     "DWDL.de": {
-     "gesamt": 82,
+     "gesamt": 81,
      "passend": 1,
      "beispiele": [
       "Lohnbuchhalter:in / Payroll Specialist (all gender) | btf GmbH bildundtonfabrik | Köln",
@@ -94,12 +94,12 @@
      ]
     },
     "NDR": {
-     "gesamt": 17,
+     "gesamt": 11,
      "passend": 0,
      "beispiele": [
-      "Ü-Wagenleiter*in | NDR | Hamburg",
       "Programmvolontär*innen | NDR | wechselnde Einsatzorte",
-      "Studentische Aushilfe | NDR | Kiel"
+      "Studentische Aushilfe | NDR | Kiel",
+      "Talent Acquisition Specialist (m/w/d) | NDR | w"
      ]
     },
     "BR": {
@@ -112,7 +112,7 @@
      ]
     },
     "ZDF": {
-     "gesamt": 15,
+     "gesamt": 14,
      "passend": 0,
      "beispiele": [
       "Wahlstation Justitiariat (01/2027 - 12/2027) | ZDF | Mainz",
@@ -222,9 +222,9 @@
      "gesamt": 36,
      "passend": 0,
      "beispiele": [
-      "Werkstudent Content Controlling & Analytics (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
+      "Werkstudent Campaign Analytics | Live Entertainment (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Berlin, DE, 10117",
       "Praktikum Marketing & Content Management (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
-      "Treasury Analyst (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802"
+      "Werkstudent Content Controlling & Analytics (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802"
      ]
     },
     "RTL Deutschland": {
@@ -249,9 +249,9 @@
      "gesamt": 22,
      "passend": 0,
      "beispiele": [
-      "Assistant Artist Manager (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Münster",
-      "Praktikum (w/m/d) Requisite | Banijay Germany (mit Brainpool, Good Times) | Köln",
-      "(Studentische) Aushilfe Ticketing (w/m/d) – Event & Gästeservice | Banijay Germany (mit Brainpool, Good Times) | Leipzig"
+      "Ausbildung zum/zur Mediengestalter/in Digital und Print (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
+      "Initiativbewerbung | Banijay Germany (mit Brainpool, Good Times) | Köln",
+      "Freelancer (Licht/Ton/Rigging) im Bereich Veranstaltungstechnik (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Köln"
      ]
     },
     "EndemolShine Germany": {
@@ -292,9 +292,9 @@
     }
    },
    "aussortiert": {
-    "titel passt zu keiner rolle": 970,
+    "titel passt zu keiner rolle": 969,
     "ausgeschlossen (Titel: online marketing)": 26,
-    "ausgeschlossen (Titel: praktik)": 145,
+    "ausgeschlossen (Titel: praktik)": 139,
     "ausgeschlossen (Titel: online-marketing)": 9,
     "ausgeschlossen (Titel: volontär)": 24,
     "ausgeschlossen (Titel: ausbildung)": 61,
@@ -305,7 +305,7 @@
     "ausgeschlossen (Titel: auszubildende)": 5,
     "ausgeschlossen (Titel: initiativbewerbung)": 10,
     "ausgeschlossen (Titel: influencer marketing)": 4,
-    "ausgeschlossen (Titel: werkstudent)": 30,
+    "ausgeschlossen (Titel: werkstudent)": 29,
     "ausgeschlossen (Titel: volontariat)": 14,
     "ausgeschlossen (Titel: content marketing)": 3,
     "ausgeschlossen (Titel: performance marketing)": 6,
@@ -324,9 +324,9 @@
    "gefunden": 801,
    "aufrufe": 78,
    "aussortiert": {
-    "titel passt zu keiner rolle oder ausgeschlossen": 656,
-    "ausgeschlossen (Beruf: ingenieur)": 59,
-    "ausgeschlossen (Beruf: helfer)": 31,
+    "titel passt zu keiner rolle oder ausgeschlossen": 659,
+    "ausgeschlossen (Beruf: ingenieur)": 58,
+    "ausgeschlossen (Beruf: helfer)": 29,
     "ausgeschlossen (Beruf: animateur)": 4,
     "ausgeschlossen (Beruf: schausteller)": 2,
     "ausgeschlossen (Beruf: hausmeister)": 1,
