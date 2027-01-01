@@ -1,13 +1,13 @@
 {
- "datum": "2026-12-31",
- "gestartet": "2026-12-31T13:18:48+01:00",
- "dauerSekunden": 104,
- "offen": 17,
- "neuHeute": 0,
+ "datum": "2027-01-01",
+ "gestartet": "2027-01-01T13:47:37+01:00",
+ "dauerSekunden": 103,
+ "offen": 18,
+ "neuHeute": 1,
  "geschlossenHeute": 0,
  "geschlossenInDatei": 26,
  "offenProQuelle": {
-  "Arbeitsagentur": 5,
+  "Arbeitsagentur": 6,
   "newsroom.de": 4,
   "RADIOSZENE": 3,
   "BR": 2,
@@ -16,7 +16,7 @@
   "NDR Karriere-Feed": 1
  },
  "offenProRolle": {
-  "host": 8,
+  "host": 9,
   "leitung": 4,
   "casting": 2,
   "radio": 2,
@@ -61,9 +61,9 @@
      "gesamt": 1000,
      "passend": 5,
      "beispiele": [
-      "Technischer Redakteur (w/m/d) | newsroom.de | Salzgitter",
-      "Senior Technischer Redakteur (m/w/d) | newsroom.de | Hamburg",
-      "Technischer Redakteur / ILS-Spezialist (w/m/d) | newsroom.de | deutschlandweit"
+      "Redakteur d/m/w für Peine, Gifhorn und Wolfsburg | newsroom.de | Gifhorn, Peine, Wolfsburg",
+      "Reporter d/m/w für Fallersleben und Vorsfelde | newsroom.de | Wolfsburg",
+      "Produktionsassistenz/Aufnahmeleitung TV-Produktion | newsroom.de | Berlin"
      ]
     },
     "RADIOSZENE": {
@@ -94,12 +94,12 @@
      ]
     },
     "NDR": {
-     "gesamt": 11,
+     "gesamt": 17,
      "passend": 0,
      "beispiele": [
-      "Programmvolontär*innen | NDR | wechselnde Einsatzorte",
-      "Studentische Aushilfe | NDR | Kiel",
-      "Talent Acquisition Specialist (m/w/d) | NDR | w"
+      "Schulpraktikum mit fachlichem Fokus im Programmbereich Kultur in Hamburg | NDR | Hamburg",
+      "Schulpraktikum mit fachlichem Fokus in der Postproduktion und der Studio- und Liveproduktion in Hamburg | NDR | Hamburg",
+      "Schulpraktikum mit fachlichem Fokus Studiobau und Lichttechnik in der Veranstaltungstechnik in Hamburg | NDR | Hamburg"
      ]
     },
     "BR": {
@@ -112,12 +112,12 @@
      ]
     },
     "ZDF": {
-     "gesamt": 14,
+     "gesamt": 13,
      "passend": 0,
      "beispiele": [
       "Wahlstation Justitiariat (01/2027 - 12/2027) | ZDF | Mainz",
-      "Bildtechniker*in | ZDF | Mainz",
-      "IT-Systemadministrator*in (Linux / Filetransfer) | ZDF | Mainz"
+      "IT-Systemadministrator*in (Linux / Filetransfer) | ZDF | Mainz",
+      "Bildtechniker*in | ZDF | Mainz"
      ]
     },
     "ZDF Digital": {
@@ -219,30 +219,30 @@
      ]
     },
     "ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven)": {
-     "gesamt": 36,
+     "gesamt": 38,
      "passend": 0,
      "beispiele": [
       "Werkstudent Campaign Analytics | Live Entertainment (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Berlin, DE, 10117",
-      "Praktikum Marketing & Content Management (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802",
-      "Werkstudent Content Controlling & Analytics (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | München, DE, 80802"
+      "Backend Developer - Java/Spring & SQL (m/f/d) 1 1 1 1 1 1 1 1 | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Porto, Portugal, PT",
+      "Backend Developer - Java/Spring & SQL (m/f/d) 1 1 1 1 1 1 1 1 1 | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Porto, Portugal, PT"
      ]
     },
     "RTL Deutschland": {
-     "gesamt": 44,
+     "gesamt": 43,
      "passend": 0,
      "beispiele": [
+      "CRM & Salesforce Specialist | RTL Deutschland | Budapest, Dózsa György út 84/A, Hungary",
       "Ausbildung Medienkaufleute Digital und Print | RTL Deutschland | Hamburg, Koreastrasse 7, Germany",
-      "Payroll Officer (m/f) | RTL Deutschland | Luxembourg, 43, Boulevard Pierre Frieden, Luxembourg",
-      "Praktikum Digital Design und Animation | RTL Deutschland | Hamburg, Koreastrasse 7, Germany"
+      "Payroll Officer (m/f) | RTL Deutschland | Luxembourg, 43, Boulevard Pierre Frieden, Luxembourg"
      ]
     },
     "UFA (mit UFA Show & Factual)": {
-     "gesamt": 4,
+     "gesamt": 3,
      "passend": 0,
      "beispiele": [
-      "Ausbildung Mediengestaltende Bild & Ton (all genders) | UFA Serial Drama | Potsdam",
       "Corporate Development & Strategy Manager (all genders) | UFA | Berlin",
-      "Group Head of Communication (all genders) | UFA | Berlin"
+      "Group Head of Communication (all genders) | UFA | Berlin",
+      "Zentrale Filmgeschäftsführung (all genders) | UFA | Berlin"
      ]
     },
     "Banijay Germany (mit Brainpool, Good Times)": {
@@ -292,12 +292,14 @@
     }
    },
    "aussortiert": {
-    "titel passt zu keiner rolle": 969,
-    "ausgeschlossen (Titel: online marketing)": 26,
-    "ausgeschlossen (Titel: praktik)": 139,
-    "ausgeschlossen (Titel: online-marketing)": 9,
-    "ausgeschlossen (Titel: volontär)": 24,
-    "ausgeschlossen (Titel: ausbildung)": 61,
+    "titel passt zu keiner rolle": 968,
+    "ausgeschlossen (Titel: praktik)": 145,
+    "ausgeschlossen (Titel: volontär)": 26,
+    "ausgeschlossen (Titel: volontariat)": 15,
+    "ausgeschlossen (Titel: werkstudent)": 29,
+    "ausgeschlossen (Titel: online marketing)": 25,
+    "ausgeschlossen (Titel: online-marketing)": 8,
+    "ausgeschlossen (Titel: ausbildung)": 60,
     "ausgeschlossen (Titel: social media manager)": 19,
     "ausgeschlossen (Titel: social-media-manager)": 2,
     "ausgeschlossen (Titel: working student)": 1,
@@ -305,8 +307,6 @@
     "ausgeschlossen (Titel: auszubildende)": 5,
     "ausgeschlossen (Titel: initiativbewerbung)": 10,
     "ausgeschlossen (Titel: influencer marketing)": 4,
-    "ausgeschlossen (Titel: werkstudent)": 29,
-    "ausgeschlossen (Titel: volontariat)": 14,
     "ausgeschlossen (Titel: content marketing)": 3,
     "ausgeschlossen (Titel: performance marketing)": 6,
     "ausgeschlossen (Titel: trainee)": 12,
@@ -320,12 +320,12 @@
    }
   },
   "arbeitsagentur": {
-   "stellen": 5,
-   "gefunden": 801,
-   "aufrufe": 78,
+   "stellen": 6,
+   "gefunden": 804,
+   "aufrufe": 79,
    "aussortiert": {
-    "titel passt zu keiner rolle oder ausgeschlossen": 659,
-    "ausgeschlossen (Beruf: ingenieur)": 58,
+    "titel passt zu keiner rolle oder ausgeschlossen": 658,
+    "ausgeschlossen (Beruf: ingenieur)": 61,
     "ausgeschlossen (Beruf: helfer)": 29,
     "ausgeschlossen (Beruf: animateur)": 4,
     "ausgeschlossen (Beruf: schausteller)": 2,
@@ -333,9 +333,9 @@
     "ausgeschlossen (Beruf: barmeister)": 1,
     "minijob": 3,
     "ort passt nicht": 6,
+    "ausgeschlossen (Beruf: informatiker)": 12,
     "ausgeschlossen (Beruf: fmea)": 2,
     "ausgeschlossen (Beruf: verkäufer)": 12,
-    "ausgeschlossen (Beruf: informatiker)": 12,
     "ausgeschlossen (Beruf: kundendienstberater)": 7
    }
   }
