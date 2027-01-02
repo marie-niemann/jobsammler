@@ -1,12 +1,6 @@
-# Neue Stellen vom 01.01.2027
+# Neue Stellen vom 02.01.2027
 
-**1 neue Stelle** (insgesamt 18 offene Stellen in [alle.md](alle.md)).
-
-## Moderation & Host vor der Kamera (1)
-
-- **[Stuntshow Moderator (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-WZLH8B-Z6K-S)**  
-  Movie Park Germany GmbH · Bottrop
-  <sub>Quelle: Arbeitsagentur · veröffentlicht 2027-01-01 · gefunden am 2027-01-01 · ⚠️ anderer Ort, evtl. kurzer Einsatz (event)</sub>
+Heute sind keine neuen passenden Stellen dazugekommen.
 
 ---
 

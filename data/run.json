@@ -1,13 +1,13 @@
 {
- "datum": "2027-01-01",
- "gestartet": "2027-01-01T13:47:37+01:00",
- "dauerSekunden": 103,
- "offen": 18,
- "neuHeute": 1,
- "geschlossenHeute": 0,
- "geschlossenInDatei": 26,
+ "datum": "2027-01-02",
+ "gestartet": "2027-01-02T12:28:54+01:00",
+ "dauerSekunden": 107,
+ "offen": 17,
+ "neuHeute": 0,
+ "geschlossenHeute": 1,
+ "geschlossenInDatei": 27,
  "offenProQuelle": {
-  "Arbeitsagentur": 6,
+  "Arbeitsagentur": 5,
   "newsroom.de": 4,
   "RADIOSZENE": 3,
   "BR": 2,
@@ -16,7 +16,7 @@
   "NDR Karriere-Feed": 1
  },
  "offenProRolle": {
-  "host": 9,
+  "host": 8,
   "leitung": 4,
   "casting": 2,
   "radio": 2,
@@ -55,15 +55,15 @@
  "quellen": {
   "firmen_und_feeds": {
    "stellen": 13,
-   "aufrufe": 63,
+   "aufrufe": 64,
    "pro_quelle": {
     "newsroom.de": {
      "gesamt": 1000,
      "passend": 5,
      "beispiele": [
-      "Redakteur d/m/w für Peine, Gifhorn und Wolfsburg | newsroom.de | Gifhorn, Peine, Wolfsburg",
-      "Reporter d/m/w für Fallersleben und Vorsfelde | newsroom.de | Wolfsburg",
-      "Produktionsassistenz/Aufnahmeleitung TV-Produktion | newsroom.de | Berlin"
+      "Praktikum Innovationsmanagement & Marktanalyse (m/w/d) | newsroom.de | Unterföhring (bei München)",
+      "Mitarbeiter (m/w/d) Marketing und PR | newsroom.de | München",
+      "Assistent (m/w/d) Marketing/ Öffentlichkeitsarbeit | newsroom.de | Leipzig"
      ]
     },
     "RADIOSZENE": {
@@ -116,8 +116,8 @@
      "passend": 0,
      "beispiele": [
       "Wahlstation Justitiariat (01/2027 - 12/2027) | ZDF | Mainz",
-      "IT-Systemadministrator*in (Linux / Filetransfer) | ZDF | Mainz",
-      "Bildtechniker*in | ZDF | Mainz"
+      "Bildtechniker*in | ZDF | Mainz",
+      "IT-Systemadministrator*in (Linux / Filetransfer) | ZDF | Mainz"
      ]
     },
     "ZDF Digital": {
@@ -223,17 +223,17 @@
      "passend": 0,
      "beispiele": [
       "Werkstudent Campaign Analytics | Live Entertainment (m/w/d) | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Berlin, DE, 10117",
-      "Backend Developer - Java/Spring & SQL (m/f/d) 1 1 1 1 1 1 1 1 | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Porto, Portugal, PT",
-      "Backend Developer - Java/Spring & SQL (m/f/d) 1 1 1 1 1 1 1 1 1 | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Porto, Portugal, PT"
+      "Backend Developer - Java/Spring & SQL (m/f/d) 1 1 1 1 1 1 1 1 1 | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Porto, Portugal, PT",
+      "Backend Developer - Java/Spring & SQL (m/f/d) 1 1 1 1 1 1 1 1 | ProSiebenSat.1 (mit Joyn, Seven.One, Studio71, Redseven) | Porto, Portugal, PT"
      ]
     },
     "RTL Deutschland": {
      "gesamt": 43,
      "passend": 0,
      "beispiele": [
+      "Stratégiai és működési szakértő | RTL Deutschland | Budapest, Dózsa György út 84/A, Hungary",
       "CRM & Salesforce Specialist | RTL Deutschland | Budapest, Dózsa György út 84/A, Hungary",
-      "Ausbildung Medienkaufleute Digital und Print | RTL Deutschland | Hamburg, Koreastrasse 7, Germany",
-      "Payroll Officer (m/f) | RTL Deutschland | Luxembourg, 43, Boulevard Pierre Frieden, Luxembourg"
+      "Ausbildung Medienkaufleute Digital und Print | RTL Deutschland | Hamburg, Koreastrasse 7, Germany"
      ]
     },
     "UFA (mit UFA Show & Factual)": {
@@ -249,9 +249,9 @@
      "gesamt": 22,
      "passend": 0,
      "beispiele": [
+      "Initiativbewerbung (w/m/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
       "Ausbildung zum/zur Mediengestalter/in Digital und Print (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Köln",
-      "Initiativbewerbung | Banijay Germany (mit Brainpool, Good Times) | Köln",
-      "Freelancer (Licht/Ton/Rigging) im Bereich Veranstaltungstechnik (m/w/d) | Banijay Germany (mit Brainpool, Good Times) | Köln"
+      "Initiativbewerbung | Banijay Germany (mit Brainpool, Good Times) | Köln"
      ]
     },
     "EndemolShine Germany": {
@@ -292,15 +292,15 @@
     }
    },
    "aussortiert": {
-    "titel passt zu keiner rolle": 968,
-    "ausgeschlossen (Titel: praktik)": 145,
-    "ausgeschlossen (Titel: volontär)": 26,
-    "ausgeschlossen (Titel: volontariat)": 15,
+    "ausgeschlossen (Titel: praktik)": 147,
+    "titel passt zu keiner rolle": 966,
+    "ausgeschlossen (Titel: volontariat)": 16,
+    "ausgeschlossen (Titel: social media manager)": 20,
+    "ausgeschlossen (Titel: volontär)": 27,
     "ausgeschlossen (Titel: werkstudent)": 29,
     "ausgeschlossen (Titel: online marketing)": 25,
     "ausgeschlossen (Titel: online-marketing)": 8,
     "ausgeschlossen (Titel: ausbildung)": 60,
-    "ausgeschlossen (Titel: social media manager)": 19,
     "ausgeschlossen (Titel: social-media-manager)": 2,
     "ausgeschlossen (Titel: working student)": 1,
     "ort passt nicht": 13,
@@ -309,7 +309,7 @@
     "ausgeschlossen (Titel: influencer marketing)": 4,
     "ausgeschlossen (Titel: content marketing)": 3,
     "ausgeschlossen (Titel: performance marketing)": 6,
-    "ausgeschlossen (Titel: trainee)": 12,
+    "ausgeschlossen (Titel: trainee)": 9,
     "älter als 60 Tage": 37,
     "ausgeschlossen (Titel: studentische)": 11,
     "ausgeschlossen (Titel: wahlstation)": 8,
@@ -320,12 +320,12 @@
    }
   },
   "arbeitsagentur": {
-   "stellen": 6,
-   "gefunden": 804,
-   "aufrufe": 79,
+   "stellen": 5,
+   "gefunden": 799,
+   "aufrufe": 78,
    "aussortiert": {
-    "titel passt zu keiner rolle oder ausgeschlossen": 658,
-    "ausgeschlossen (Beruf: ingenieur)": 61,
+    "titel passt zu keiner rolle oder ausgeschlossen": 653,
+    "ausgeschlossen (Beruf: ingenieur)": 62,
     "ausgeschlossen (Beruf: helfer)": 29,
     "ausgeschlossen (Beruf: animateur)": 4,
     "ausgeschlossen (Beruf: schausteller)": 2,

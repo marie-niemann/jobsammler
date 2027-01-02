@@ -1,10 +1,10 @@
-# Alle offenen Stellen (18)
+# Alle offenen Stellen (17)
 
-Stand: 01.01.2027 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
+Stand: 02.01.2027 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.md)
 
-**Rollen:** [Moderation & Host vor der Kamera (9)](#moderation--host-vor-der-kamera-9) · [Castings, Werbung & Model (2)](#castings-werbung--model-2) · [Musik & Performance (1)](#musik--performance-1) · [Radio & Stimme (2)](#radio--stimme-2) · [Leitung Redaktion / Show (4)](#leitung-redaktion--show-4)
+**Rollen:** [Moderation & Host vor der Kamera (8)](#moderation--host-vor-der-kamera-8) · [Castings, Werbung & Model (2)](#castings-werbung--model-2) · [Musik & Performance (1)](#musik--performance-1) · [Radio & Stimme (2)](#radio--stimme-2) · [Leitung Redaktion / Show (4)](#leitung-redaktion--show-4)
 
-## Moderation & Host vor der Kamera (9)
+## Moderation & Host vor der Kamera (8)
 
 - **[Jungmoderator/in (m/w/d) | Absolut Radio](https://www.radioszene.de/219068/antenne-deutschland-jungmoderator.html)**  
   Antenne Deutschland · München
@@ -27,12 +27,9 @@ Stand: 01.01.2027 · 🆕 = heute neu · Nur die neuen des Tages: [neu.md](neu.m
 - **[Spielleiter:in / Game Master (m/w/d) – Teilzeit 20 Std./Woche](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003802504-S)**  
   AS EASY GmbH Duisburg · Duisburg
   <sub>Quelle: Arbeitsagentur · veröffentlicht 2026-10-05 · gefunden am 2026-12-16 · ⚠️ anderer Ort, evtl. kurzer Einsatz (events)</sub>
-- **[Stuntshow Moderator (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-WZLH8B-Z6K-S)** 🆕  
+- **[Stuntshow Moderator (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-WZLH8B-Z6K-S)**  
   Movie Park Germany GmbH · Bottrop
   <sub>Quelle: Arbeitsagentur · veröffentlicht 2027-01-01 · gefunden am 2027-01-01 · ⚠️ anderer Ort, evtl. kurzer Einsatz (event)</sub>
-- **[Moderator für Veranstaltungen in weiterführenden Schulen (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1002494928-S)**  
-  Ulrich & Martin Meyer GmbH & Co. KG · Bielefeld | Gütersloh · freie Mitarbeit / selbständig
-  <sub>Quelle: Arbeitsagentur · veröffentlicht 2026-01-27 · gefunden am 2026-11-14 · ⚠️ anderer Ort, evtl. kurzer Einsatz (event)</sub>
 
 ## Castings, Werbung & Model (2)
 
